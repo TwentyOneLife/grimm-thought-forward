@@ -122,7 +122,7 @@ export default defineConfig({
     const url = absolute(alt[lang])
     const title = pageData.title || t.siteTitle
     const description = pageData.description || t.siteDescription
-    const image = absolute(p.image ?? '/bilder/vorschau.png')
+    const image = absolute(p.image ?? '/bilder/vorschau-start.png')
     const head: any[] = [
       ['link', { rel: 'canonical', href: url }],
       ...LANGS.map((l) => ['link', { rel: 'alternate', hreflang: l, href: absolute(alt[l]) }]),
@@ -133,6 +133,11 @@ export default defineConfig({
       ['meta', { property: 'og:description', content: description }],
       ['meta', { property: 'og:url', content: url }],
       ['meta', { property: 'og:image', content: image }],
+      ['meta', { property: 'og:image:type', content: 'image/png' }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { property: 'og:image:alt', content: title }],
+      ['meta', { name: 'twitter:image', content: image }],
       ['meta', { property: 'og:locale', content: LOCALE[lang].replace('-', '_') }],
       ...LANGS.filter((l) => l !== lang).map((l) => ['meta', { property: 'og:locale:alternate', content: LOCALE[l].replace('-', '_') }]),
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],

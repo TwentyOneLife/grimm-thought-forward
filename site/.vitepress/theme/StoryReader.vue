@@ -27,6 +27,15 @@ let sentences: HTMLElement[] = []
 let idx = 0
 let token = 0 // increases on every stop, so late "end" events of cancelled utterances are ignored
 
+// Diagnostics: open a tale page with ?debug=voice to see which voice is used and every speech event (for phone tests).
+const debug = ref(false)
+const log = ref<string[]>([])
+let t0 = 0
+const note = (m: string) => { if (debug.value) log.value = [...log.value.slice(-40), `${((performance.now() - t0) / 1000).toFixed(1)}s ${m}`] }
+// iPhone and iPad (every browser there uses WebKit): speech follows the silent switch, words light up but stay silent.
+const ios = ref(false)
+let fallback = false // set when the chosen voice failed once, then the browser default voice is used
+
 const fmt = (s: string, n: number, m?: number) => s.replace('{n}', String(n)).replace('{m}', String(m ?? ''))
 
 function loadVoices() {
@@ -36,6 +45,7 @@ function loadVoices() {
   const score = (v: SpeechSynthesisVoice) => (/natural|neural|online|premium|enhanced/i.test(v.name) ? 4 : 0)
     + (/google/i.test(v.name) ? 2 : 0) + (v.lang.replace('_', '-') === LOCALE[lang.value] ? 1 : 0)
   voices.value = mine.sort((a, b) => score(b) - score(a))
+  note(`voices: ${all.length} total, ${mine.length} for ${lang.value}`)
   // The voice chosen on the voices page wins, then the best scored one.
   const pref = preferredVoice(lang.value)
   if (pref && voices.value.find((v) => v.name === pref) && !voiceName.value) voiceName.value = pref
@@ -44,7 +54,11 @@ function loadVoices() {
 
 onMounted(() => {
   supported.value = 'speechSynthesis' in window
-  if (!supported.value) return
+  debug.value = new URLSearchParams(location.search).get('debug') === 'voice'
+  ios.value = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.userAgent.includes('Macintosh') && navigator.maxTouchPoints > 1)
+  t0 = performance.now()
+  note(`${navigator.userAgent}`)
+  if (!supported.value) { note('no speechSynthesis'); return }
   loadVoices()
   window.speechSynthesis.addEventListener('voiceschanged', loadVoices)
   spreads.value = [...document.querySelectorAll<HTMLElement>('.sg-kids .sg-spread')].map((el) => {
@@ -91,13 +105,22 @@ function speakAt(i: number) {
   el.scrollIntoView({ block: book.value ? 'nearest' : 'center', behavior: 'smooth' })
   const u = new SpeechSynthesisUtterance((el.textContent || '').replace(/\s+/g, ' ').trim())
   u.lang = LOCALE[lang.value]
-  const v = voices.value.find((x) => x.name === voiceName.value)
+  const v = fallback ? undefined : voices.value.find((x) => x.name === voiceName.value)
   if (v) u.voice = v
+  let words = 0
+  u.onstart = () => note(`start #${i} voice=${v ? `${v.name} (${v.lang}, ${v.localService ? 'local' : 'online'})` : 'browser default'}`)
   u.rate = age.value === 'klein' ? 0.85 : 0.95
-  u.onboundary = (e: SpeechSynthesisEvent) => { if (my === token && e.name === 'word') markWord(el, e.charIndex, (e as any).charLength) }
-  u.onend = () => { if (my === token) setTimeout(() => my === token && speakAt(i + 1), 250) }
-  u.onerror = () => { if (my === token) { playing.value = false } }
+  u.onboundary = (e: SpeechSynthesisEvent) => { if (!words++) note(`first ${e.name} boundary`); if (my === token && e.name === 'word') markWord(el, e.charIndex, (e as any).charLength) }
+  u.onend = () => { note(`end #${i}, ${words} boundaries`); if (my === token) setTimeout(() => my === token && speakAt(i + 1), 250) }
+  u.onerror = (e: SpeechSynthesisErrorEvent) => {
+    note(`error #${i}: ${e.error}`)
+    if (my !== token || e.error === 'interrupted' || e.error === 'canceled') return
+    // The chosen voice failed (some phones list voices they cannot play): try once more with the browser default.
+    if (v && !fallback) { fallback = true; window.speechSynthesis.cancel(); setTimeout(() => my === token && speakAt(i), 100); return }
+    playing.value = false
+  }
   window.speechSynthesis.speak(u)
+  note(`speak #${i}: speaking=${window.speechSynthesis.speaking} pending=${window.speechSynthesis.pending} paused=${window.speechSynthesis.paused}`)
 }
 
 // In the picture book, reading stops at the end of a spread and turns the page; on the page it reads to the end.
@@ -127,7 +150,7 @@ function toggle() {
   if (playing.value) { stop(); started.value = true; return } // pause = stop, resume restarts the sentence
   startHere(started.value ? idx : 0)
 }
-function restart() { stop(); started.value = false }
+function restart() { stop(); started.value = false; fallback = false }
 
 // ---------- full-screen picture book ----------
 async function openBook(start = 0) {
@@ -180,6 +203,8 @@ const current = computed(() => spreads.value[spreadIdx.value])
     </label>
     <a v-if="supported" class="sg-read-small" :href="link('/voices')">{{ t.voicesLink }}</a>
     <p v-if="supported && !voices.length" class="sg-reader-note">{{ t.readerNoVoice }}</p>
+    <p v-if="supported && ios && started" class="sg-reader-note">{{ t.readerNoSoundIos }}</p>
+    <pre v-if="debug" class="sg-reader-log">{{ log.join('\n') }}</pre>
 
     <Teleport to="body">
       <div v-if="book && current" ref="overlay" class="sg-book" tabindex="-1" role="dialog" aria-modal="true" :aria-label="t.readingMode" @keydown="key">
@@ -191,6 +216,7 @@ const current = computed(() => spreads.value[spreadIdx.value])
         <div class="sg-book-bar">
           <button type="button" :disabled="spreadIdx === 0" :aria-label="t.readerPrev" @click="go(-1)">◀</button>
           <button v-if="supported && voices.length" type="button" class="play" @click="toggle">{{ playing ? '⏸ ' + t.readPause : '▶ ' + t.readMe }}</button>
+          <span v-if="ios && playing" class="count">{{ t.readerNoSoundIos }}</span>
           <span class="count">{{ fmt(t.readerSpread, spreadIdx + 1, spreads.length) }}</span>
           <button type="button" :disabled="spreadIdx === spreads.length - 1" :aria-label="t.readerNext" @click="go(1)">▶</button>
           <button type="button" class="close" :aria-label="t.readerClose" @click="closeBook">✕</button>

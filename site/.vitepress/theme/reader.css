@@ -133,3 +133,6 @@ ol.sg-refs li { margin: 6px 0 !important; scroll-margin-top: 90px; }
 ol.sg-refs li:target { background: var(--vp-c-brand-soft); border-radius: 6px; }
 .sg-ref-host { font-size: 12px; color: var(--vp-c-text-3); }
 .sg-ref-note { font-size: 13px; color: var(--vp-c-text-2); }
+
+/* ?debug=voice: speech event log for phone tests */
+.sg-reader-log { flex-basis: 100%; max-height: 14rem; overflow: auto; font-size: .72rem; line-height: 1.35; white-space: pre-wrap; word-break: break-word; background: var(--vp-c-bg-soft); border-radius: 8px; padding: .5rem .7rem; margin: .4rem 0 0; }

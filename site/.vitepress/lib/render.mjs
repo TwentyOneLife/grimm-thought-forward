@@ -49,14 +49,14 @@ export function short(text, n = 160) {
   const dot = cut.lastIndexOf('. ')
   return dot > 80 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(' ')) + ' …'
 }
-// Preview image for social links: PNG per tale if present, else the site default.
-const preview = (tale) => existsSync(join(root, 'site', 'public', 'bilder', tale.slug, 'vorschau.png')) ? `/bilder/${tale.slug}/vorschau.png` : '/bilder/vorschau.png'
+// Preview image for social links: PNG per tale and language (tools/art/build-previews.mjs), else the site default.
+const preview = (tale, lang) => existsSync(join(root, 'site', 'public', 'bilder', tale.slug, `vorschau-${lang}.png`)) ? `/bilder/${tale.slug}/vorschau-${lang}.png` : '/bilder/vorschau-start.png'
 function seo(tale, lang) {
   return {
     kind: 'tale',
     title: tale[lang].title,
     description: short(tale[lang].intro || tale[lang].lesson),
-    image: preview(tale),
+    image: preview(tale, lang),
     band: tale.band ?? null,
     khm: tale.num,
     // Same tale in every language, for the language switch and hreflang links.

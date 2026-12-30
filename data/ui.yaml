@@ -124,6 +124,7 @@ de:
   readStop: Stopp
   readingMode: Bilderbuch im Vollbild
   readerNoVoice: Dieser Browser hat keine deutsche Vorlesestimme. Unter Windows lässt sie sich in den Spracheinstellungen hinzufügen.
+  readerNoSoundIos: Kein Ton? Am iPhone oder iPad den Stummschalter ausschalten und die Lautstärke erhöhen.
   readerVoice: Stimme
   readerPrev: Zurück
   readerNext: Weiter
@@ -289,6 +290,7 @@ en:
   readStop: Stop
   readingMode: Picture book, full screen
   readerNoVoice: This browser has no English reading voice. On Windows you can add one in the language settings.
+  readerNoSoundIos: No sound? On iPhone or iPad, turn off silent mode and turn up the volume.
   readerVoice: Voice
   readerPrev: Back
   readerNext: Next
