@@ -1,0 +1,2084 @@
+[
+ {
+  "id": "M1",
+  "family": "M",
+  "slug": "m1",
+  "en": {
+   "name": "Scarcity, hard cap",
+   "adult": "Fixed supply (21 million) protects value",
+   "child": "There is only so much, and nobody can make more",
+   "tooltip": "Scarcity means the supply of a good cannot grow at will. For money, a fixed cap protects savers from having their share of the whole diluted. Bitcoin is the best-known example, its supply is capped at 21 million by the protocol. Sweet Porridge shows the opposite, a pot without a limit floods the whole town."
+  },
+  "de": {
+   "name": "Knappheit, feste Obergrenze",
+   "adult": "Eine feste Geldmenge (21 Millionen) schützt den Wert.",
+   "child": "Es gibt nur so viel, und niemand kann mehr davon machen.",
+   "tooltip": "Knappheit bedeutet, dass die Menge eines Guts nicht nach Belieben wachsen kann. Bei Geld schützt eine feste Obergrenze die Sparer davor, dass ihr Anteil am Ganzen verwässert wird. Bitcoin ist das bekannteste Beispiel, seine Menge ist im Protokoll auf 21 Millionen begrenzt. In „Der süße Brei“ zeigt sich das Gegenteil, ein Topf ohne Grenze überflutet die ganze Stadt."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-2",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 2,
+    "en": {
+     "note": "Once you see how inflation eats purchasing power, the value of a supply nobody can expand becomes clear.",
+     "text": "You understand how inflation erodes purchasing power over the years, and you start learning about Bitcoin."
+    },
+    "de": {
+     "note": "Wer versteht, wie Inflation Kaufkraft frisst, erkennt den Wert einer Menge, die niemand vermehren kann.",
+     "text": "Du verstehst, wie Inflation über die Jahre deine Kaufkraft auffrisst, und fängst an, dich mit Bitcoin zu beschäftigen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM103"
+  ],
+  "supporting": [
+   "KHM50"
+  ],
+  "weak": [
+   "KHM44",
+   "KHM176"
+  ]
+ },
+ {
+  "id": "M2",
+  "family": "M",
+  "slug": "m2",
+  "en": {
+   "name": "Money from nothing",
+   "adult": "Fiat creation without cost or limit",
+   "child": "What is made from nothing is worth nothing",
+   "tooltip": "Money from nothing appears when an issuer can create new units without spending anything real. Because creation costs nothing, there is no natural brake, and value rests only on trust in the issuer. In Rumpelstiltskin straw is spun into gold, and the price for that gold is collected later."
+  },
+  "de": {
+   "name": "Geld aus dem Nichts",
+   "adult": "Fiatgeld wird ohne Kosten und ohne Grenze geschaffen.",
+   "child": "Was aus nichts gemacht wird, ist nichts wert.",
+   "tooltip": "Geld aus dem Nichts entsteht, wenn eine Stelle neue Einheiten schaffen kann, ohne dafür etwas Reales aufzuwenden. Weil die Herstellung nichts kostet, fehlt jede natürliche Bremse, und der Wert hängt allein am Vertrauen in die ausgebende Stelle. In „Rumpelstilzchen“ soll Stroh zu Gold gesponnen werden, und der Preis für dieses Gold wird später eingefordert."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "Savings in fiat money lose value because the money supply can grow without limit.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Ersparnisse in Fiatgeld verlieren Wert, weil die Geldmenge ohne Grenze wachsen kann.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   }
+  ],
+  "lead": [
+   "KHM19",
+   "KHM36",
+   "KHM55",
+   "KHM103"
+  ],
+  "supporting": [
+   "KHM14",
+   "KHM125"
+  ],
+  "weak": [
+   "KHM99",
+   "KHM101",
+   "KHM158"
+  ]
+ },
+ {
+  "id": "M3",
+  "family": "M",
+  "slug": "m3",
+  "en": {
+   "name": "Inflation, rising prices",
+   "adult": "Debasement erodes purchasing power and savings",
+   "child": "When there is too much, each piece buys less",
+   "tooltip": "Inflation is the gradual debasement of money, usually driven by a growing money supply. It acts like a silent tax, because the same savings buy less year after year. In Hans in Luck a lump of gold loses value trade by trade until Hans is left with empty hands."
+  },
+  "de": {
+   "name": "Inflation, Teuerung",
+   "adult": "Geldentwertung frisst Kaufkraft und Ersparnisse auf.",
+   "child": "Wenn es zu viel davon gibt, kann man mit jedem Stück weniger kaufen.",
+   "tooltip": "Inflation ist die schleichende Entwertung von Geld, meist ausgelöst durch eine wachsende Geldmenge. Sie wirkt wie eine stille Steuer, denn wer spart, kann mit demselben Betrag Jahr für Jahr weniger kaufen. In „Hans im Glück“ wird ein Goldklumpen Tausch für Tausch weniger wert, bis Hans mit leeren Händen dasteht."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "This is where inflation works unnoticed, fiat savings lose value year after year.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Hier wirkt Inflation unbemerkt, Ersparnisse in Fiatgeld verlieren Jahr für Jahr an Wert.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   },
+   {
+    "card": "c-personal-money-2",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 2,
+    "en": {
+     "note": "The first step is understanding how inflation erodes purchasing power over the years.",
+     "text": "You understand how inflation erodes purchasing power over the years, and you start learning about Bitcoin."
+    },
+    "de": {
+     "note": "Der erste Schritt ist zu verstehen, wie Inflation die Kaufkraft über die Jahre aushöhlt.",
+     "text": "Du verstehst, wie Inflation über die Jahre deine Kaufkraft auffrisst, und fängst an, dich mit Bitcoin zu beschäftigen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM15",
+   "KHM83",
+   "KHM103"
+  ],
+  "supporting": [],
+  "weak": []
+ },
+ {
+  "id": "M4",
+  "family": "M",
+  "slug": "m4",
+  "en": {
+   "name": "Cantillon effect",
+   "adult": "Those closest to new money gain first, the rest pay",
+   "child": "The king's friends get the new gold first",
+   "tooltip": "New money does not reach everyone at once. Those who receive it first, such as banks, the state or large borrowers, still buy at old prices, while those who receive it last already pay the higher ones. Money creation thus quietly shifts wealth from the edges to the centre. No tale carries this idea fully yet, the closest is Rumpelstiltskin, where the king is the first to pocket the newly spun gold."
+  },
+  "de": {
+   "name": "Cantillon-Effekt",
+   "adult": "Wer dem neuen Geld am nächsten ist, gewinnt zuerst, die anderen bezahlen.",
+   "child": "Die Freunde des Königs bekommen das neue Gold zuerst.",
+   "tooltip": "Neues Geld kommt nicht bei allen gleichzeitig an. Wer es zuerst erhält, etwa Banken, Staat oder große Schuldner, kauft noch zu alten Preisen, wer es zuletzt erhält, zahlt bereits die gestiegenen Preise. So verschiebt Geldschöpfung Wohlstand still von den Rändern zur Mitte. Ein eigenes Märchen dafür fehlt noch, am nächsten kommt „Rumpelstilzchen“, in dem der König das neu gesponnene Gold als Erster einstreicht."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "Someone who only has wages in a bank account stands at the end of the chain and pays the higher prices.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Wer nur Lohn auf dem Bankkonto hat, steht am Ende der Kette und zahlt die höheren Preise.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [],
+  "weak": []
+ },
+ {
+  "id": "M5",
+  "family": "M",
+  "slug": "m5",
+  "en": {
+   "name": "Durability, store of value",
+   "adult": "Good money lasts over time and distance",
+   "child": "Keep what lasts, not what spoils",
+   "tooltip": "A good store of value keeps its worth when held for a long time or carried far. It must not spoil, decay or be multiplied at will. In Hansel and Gretel the pebbles lead the children home, while the breadcrumbs are eaten by the birds."
+  },
+  "de": {
+   "name": "Haltbarkeit, Wertaufbewahrung",
+   "adult": "Gutes Geld hält über Zeit und Entfernung.",
+   "child": "Heb auf, was hält, nicht was verdirbt.",
+   "tooltip": "Ein gutes Wertaufbewahrungsmittel behält seinen Wert, wenn man es lange liegen lässt oder weit transportiert. Es darf nicht verderben, nicht zerfallen und nicht beliebig vermehrt werden. In „Hänsel und Gretel“ führen die Kieselsteine zurück nach Hause, die Brotkrumen dagegen fressen die Vögel."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-3",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 3,
+    "en": {
+     "note": "Savings are spread across assets meant to hold their value for years.",
+     "text": "Savings are spread out, and a first Bitcoin allocation exists."
+    },
+    "de": {
+     "note": "Ersparnisse werden auf Werte verteilt, die über Jahre halten sollen.",
+     "text": "Deine Ersparnisse sind verteilt, und eine erste Bitcoin-Position gibt es."
+    }
+   }
+  ],
+  "lead": [
+   "KHM15"
+  ],
+  "supporting": [],
+  "weak": [
+   "KHM194"
+  ]
+ },
+ {
+  "id": "M6",
+  "family": "M",
+  "slug": "m6",
+  "en": {
+   "name": "Proof of work",
+   "adult": "Value anchored in real, unforgeable cost",
+   "child": "Real treasure takes real effort",
+   "tooltip": "Proof of work means something can only come into being through provable, real effort. Because the effort cannot be faked, the result is hard to forge. Bitcoin uses this principle, new blocks cost computation and energy. In Mother Holle the diligent daughter is covered in gold for work done, the lazy one in pitch for work pretended."
+  },
+  "de": {
+   "name": "Arbeitsnachweis (Proof of Work)",
+   "adult": "Wert ist an echte, nicht fälschbare Kosten gebunden.",
+   "child": "Echter Schatz braucht echte Mühe.",
+   "tooltip": "Proof of Work bedeutet, dass etwas nur durch nachweisbaren, realen Aufwand entstehen kann. Weil der Aufwand nicht vorgetäuscht werden kann, ist auch das Ergebnis schwer zu fälschen. Bitcoin nutzt dieses Prinzip, neue Blöcke kosten Rechenarbeit und Energie. In „Frau Holle“ erhält die fleißige Tochter Gold für getane Arbeit, die faule Pech für vorgetäuschte."
+  },
+  "continuum": [],
+  "lead": [
+   "KHM24"
+  ],
+  "supporting": [
+   "KHM53",
+   "KHM171"
+  ],
+  "weak": [
+   "KHM100",
+   "KHM106"
+  ]
+ },
+ {
+  "id": "M7",
+  "family": "M",
+  "slug": "m7",
+  "en": {
+   "name": "Low time preference",
+   "adult": "Saving and patience compound",
+   "child": "Wait now, have more later",
+   "tooltip": "Time preference describes how strongly someone favours the present over the future. A person with low time preference gives up something today to have more tomorrow, building savings, skills and relationships. Sound money rewards this attitude because it holds its value. In Cat and Mouse in Partnership the winter store is eaten up early, bit by bit."
+  },
+  "de": {
+   "name": "Niedrige Zeitpräferenz",
+   "adult": "Sparen und Geduld vermehren sich mit der Zeit.",
+   "child": "Warte jetzt, dann hast du später mehr.",
+   "tooltip": "Zeitpräferenz beschreibt, wie stark jemand Gegenwart gegenüber Zukunft bevorzugt. Wer eine niedrige Zeitpräferenz hat, verzichtet heute, um morgen mehr zu haben, und baut so Ersparnisse, Fähigkeiten und Beziehungen auf. Gutes Geld belohnt diese Haltung, weil es seinen Wert behält. In „Katze und Maus in Gesellschaft“ wird der Wintervorrat Stück für Stück vorzeitig aufgegessen."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-attention-7",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 7,
+    "en": {
+     "note": "Time goes to learning and family instead of consumption, which is low time preference in daily life.",
+     "text": "Your attention follows your own priorities. Time goes to learning and family, not consumption."
+    },
+    "de": {
+     "note": "Zeit fließt in Lernen und Familie statt in Konsum, das ist niedrige Zeitpräferenz im Alltag.",
+     "text": "Deine Aufmerksamkeit folgt deinen eigenen Prioritäten. Zeit geht ins Lernen und in die Familie, nicht in den Konsum."
+    }
+   },
+   {
+    "card": "c-personal-health-3",
+    "scale": "personal",
+    "pillar": "health",
+    "stage": 3,
+    "en": {
+     "note": "Cooking real food instead of processed products costs effort today and pays off over years.",
+     "text": "You cook real food and cut down on ultra-processed products."
+    },
+    "de": {
+     "note": "Selbst kochen statt Fertigprodukte kostet heute Mühe und zahlt sich über Jahre aus.",
+     "text": "Du kochst echtes Essen und reduzierst stark verarbeitete Produkte."
+    }
+   }
+  ],
+  "lead": [
+   "KHM2"
+  ],
+  "supporting": [
+   "KHM11",
+   "KHM50",
+   "KHM57",
+   "KHM75",
+   "KHM107",
+   "KHM156",
+   "KHM164"
+  ],
+  "weak": [
+   "KHM9",
+   "KHM49",
+   "KHM82",
+   "KHM101",
+   "KHM152"
+  ]
+ },
+ {
+  "id": "M8",
+  "family": "M",
+  "slug": "m8",
+  "en": {
+   "name": "Debt, borrowing from the future",
+   "adult": "Promises that burden the next generation",
+   "child": "Do not promise what belongs to your children",
+   "tooltip": "Debt pulls future income into the present. That can be sensible, but it becomes a problem when the burden falls on people who had no say, such as the next generation. In Rumpelstiltskin the miller's daughter promises her first child to save herself in the present."
+  },
+  "de": {
+   "name": "Schulden, Leihen bei der Zukunft",
+   "adult": "Versprechen, die die nächste Generation belasten.",
+   "child": "Versprich nicht, was deinen Kindern gehört.",
+   "tooltip": "Schulden ziehen künftiges Einkommen in die Gegenwart. Das kann sinnvoll sein, wird aber zum Problem, wenn die Last auf Menschen fällt, die bei der Entscheidung nicht gefragt wurden, etwa die nächste Generation. In „Rumpelstilzchen“ verspricht die Müllerstochter ihr erstes Kind, um die Gegenwart zu retten."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "Wages flow out again as consumer debt, the future is already spent.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Lohn fließt als Konsumschuld wieder ab, die Zukunft ist schon verplant.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   },
+   {
+    "card": "c-state-money-1",
+    "scale": "state",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "Foreign state debt is a promise that future citizens have to honour.",
+     "text": "Foreign debt, reserves in foreign currency, and settlement that depends on others."
+    },
+    "de": {
+     "note": "Staatliche Auslandsschulden sind Versprechen, die künftige Bürger einlösen müssen.",
+     "text": "Auslandsschulden, Reserven in Fremdwährung und eine Abwicklung, die von anderen abhängt."
+    }
+   }
+  ],
+  "lead": [
+   "KHM55"
+  ],
+  "supporting": [
+   "KHM12",
+   "KHM31",
+   "KHM107",
+   "KHM125",
+   "KHM164"
+  ],
+  "weak": [
+   "KHM92",
+   "KHM168",
+   "KHM181"
+  ]
+ },
+ {
+  "id": "M9",
+  "family": "M",
+  "slug": "m9",
+  "en": {
+   "name": "Unlimited wants",
+   "adult": "Greed against finite resources ends in collapse",
+   "child": "Always wanting more can cost you everything",
+   "tooltip": "Human wants have no natural limit, resources do. Whoever never has enough eventually gambles away what was already gained. Moderation is therefore not weakness but a condition for lasting. In The Fisherman and His Wife the wife wishes for ever more until she is back in her old hovel."
+  },
+  "de": {
+   "name": "Grenzenlose Wünsche",
+   "adult": "Gier trifft auf endliche Mittel und endet im Zusammenbruch.",
+   "child": "Wer immer mehr will, kann alles verlieren.",
+   "tooltip": "Menschliche Wünsche kennen keine natürliche Grenze, Mittel aber schon. Wer nie genug hat, setzt am Ende das Erreichte aufs Spiel. Maß zu halten ist darum keine Schwäche, sondern Voraussetzung für Dauer. In „Vom Fischer und seiner Frau“ wünscht sich die Frau immer Größeres, bis sie wieder in der alten Hütte sitzt."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "Consumption on credit is what unlimited wants look like in daily life.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Konsum auf Pump ist der Alltag grenzenloser Wünsche.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   }
+  ],
+  "lead": [
+   "KHM19",
+   "KHM142"
+  ],
+  "supporting": [
+   "KHM29",
+   "KHM61",
+   "KHM64",
+   "KHM73",
+   "KHM87",
+   "KHM182"
+  ],
+  "weak": [
+   "KHM161"
+  ]
+ },
+ {
+  "id": "M10",
+  "family": "M",
+  "slug": "m10",
+  "en": {
+   "name": "Value and fair trade",
+   "adult": "Price discovery, knowing what you hold",
+   "child": "Know what a thing is worth before you trade it",
+   "tooltip": "Fair trade requires that both sides know the value of what they give and receive. Free prices are the signal that makes this value visible. Whoever does not know the value trades themselves poor. In Hans in Luck, Hans gives his gold away step by step for ever lesser things."
+  },
+  "de": {
+   "name": "Wert und fairer Tausch",
+   "adult": "Preisfindung, wissen, was man besitzt.",
+   "child": "Wisse, was etwas wert ist, bevor du es tauschst.",
+   "tooltip": "Fairer Tausch setzt voraus, dass beide Seiten den Wert dessen kennen, was sie geben und bekommen. Freie Preise sind das Signal, das diesen Wert sichtbar macht. Wer den Wert nicht kennt, tauscht sich arm. In „Hans im Glück“ gibt Hans sein Gold Schritt für Schritt gegen immer Geringeres her."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-2",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 2,
+    "en": {
+     "note": "Understanding purchasing power means knowing what your money is really worth.",
+     "text": "You understand how inflation erodes purchasing power over the years, and you start learning about Bitcoin."
+    },
+    "de": {
+     "note": "Wer Kaufkraft versteht, weiß, was sein Geld wirklich wert ist.",
+     "text": "Du verstehst, wie Inflation über die Jahre deine Kaufkraft auffrisst, und fängst an, dich mit Bitcoin zu beschäftigen."
+    }
+   },
+   {
+    "card": "c-personal-health-2",
+    "scale": "personal",
+    "pillar": "health",
+    "stage": 2,
+    "en": {
+     "note": "Reading labels means knowing what you trade for before you eat it.",
+     "text": "You read labels, understand macronutrients and start to exercise."
+    },
+    "de": {
+     "note": "Etiketten lesen heißt wissen, was man eintauscht, bevor man es isst.",
+     "text": "Du liest Etiketten, verstehst Makronährstoffe und fängst an, Sport zu machen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM83"
+  ],
+  "supporting": [
+   "KHM59",
+   "KHM70",
+   "KHM146"
+  ],
+  "weak": []
+ },
+ {
+  "id": "V1",
+  "family": "V",
+  "slug": "v1",
+  "en": {
+   "name": "Don't trust, verify",
+   "adult": "Run your own node, check every claim",
+   "child": "Check before you open the door",
+   "tooltip": "Instead of believing an authority, you check for yourself whether a claim is true. In open systems like Bitcoin this is literal, your own node checks every rule and every transaction itself. In The Wolf and the Seven Young Kids the kids ask to see a white paw, but the check is too weak."
+  },
+  "de": {
+   "name": "Nicht vertrauen, prüfen",
+   "adult": "Betreibe deinen eigenen Knoten, prüfe jede Behauptung.",
+   "child": "Schau nach, bevor du die Tür aufmachst.",
+   "tooltip": "Statt einer Autorität zu glauben, prüft man selbst, ob eine Aussage stimmt. In offenen Systemen wie Bitcoin geht das wörtlich, ein eigener Knoten kontrolliert jede Regel und jede Transaktion selbst. In „Der Wolf und die sieben jungen Geißlein“ verlangen die Geißlein die weiße Pfote zu sehen, doch die Prüfung ist zu schwach."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-6",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 6,
+    "en": {
+     "note": "Your own node checks the rules itself instead of trusting a provider.",
+     "text": "Nostr, your own node and open protocols alongside the mainstream platforms."
+    },
+    "de": {
+     "note": "Ein eigener Knoten prüft die Regeln selbst, statt einem Anbieter zu glauben.",
+     "text": "Nostr, dein eigener Node und offene Protokolle neben den großen Plattformen."
+    }
+   },
+   {
+    "card": "c-personal-attention-5",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 5,
+    "en": {
+     "note": "Critical thinking is verification in the mind before belief.",
+     "text": "Deep work, strong critical thinking and digital discipline."
+    },
+    "de": {
+     "note": "Kritisches Denken ist Prüfen im Kopf, bevor man glaubt.",
+     "text": "Deep Work, starkes kritisches Denken und digitale Disziplin."
+    }
+   }
+  ],
+  "lead": [
+   "KHM2",
+   "KHM5",
+   "KHM21",
+   "KHM26",
+   "KHM187"
+  ],
+  "supporting": [
+   "KHM40",
+   "KHM60",
+   "KHM133",
+   "KHM149"
+  ],
+  "weak": [
+   "KHM67"
+  ]
+ },
+ {
+  "id": "V2",
+  "family": "V",
+  "slug": "v2",
+  "en": {
+   "name": "Counterfeit, forgery",
+   "adult": "Fake money, fake signatures",
+   "child": "A copy is not the real thing",
+   "tooltip": "Forgeries imitate the real thing to gain trust they have not earned. The defence is a mark only the original carries and anyone can check, such as a cryptographic signature or a seal. In Cinderella the slipper fits only the true bride, the stepsisters mutilate their feet and are still found out."
+  },
+  "de": {
+   "name": "Fälschung",
+   "adult": "Falsches Geld, falsche Unterschriften.",
+   "child": "Eine Kopie ist nicht das Echte.",
+   "tooltip": "Fälschungen ahmen das Echte nach, um Vertrauen zu erschleichen. Dagegen hilft ein Merkmal, das nur das Original besitzt und das jeder prüfen kann, etwa eine kryptografische Signatur oder ein Siegel. In „Aschenputtel“ passt der Schuh nur der Richtigen, die Stiefschwestern verstümmeln ihre Füße und werden trotzdem entlarvt."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-7",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 7,
+    "en": {
+     "note": "A cryptographic identity can be checked and cannot be copied.",
+     "text": "Your digital life survives the loss of any platform. Your identity is cryptographic, not granted by a platform."
+    },
+    "de": {
+     "note": "Eine kryptografische Identität lässt sich prüfen und nicht nachmachen.",
+     "text": "Dein digitales Leben übersteht den Verlust jeder Plattform. Deine Identität ist kryptografisch und nicht von einer Plattform verliehen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM21"
+  ],
+  "supporting": [
+   "KHM60",
+   "KHM97"
+  ],
+  "weak": []
+ },
+ {
+  "id": "V3",
+  "family": "V",
+  "slug": "v3",
+  "en": {
+   "name": "Double spend, Sybil",
+   "adult": "One actor posing as many, or spending twice",
+   "child": "One trickster can pretend to be two",
+   "tooltip": "A double spend uses the same unit twice, a Sybil attack has one actor appear under many identities. Both undermine systems that count units or votes. Bitcoin solves this by tying weight to real cost rather than identities. In The Hare and the Hedgehog the hedgehog wins because his wife waits at the other end and the hare takes two for one."
+  },
+  "de": {
+   "name": "Doppelausgabe, Sybil-Angriff",
+   "adult": "Ein Akteur gibt sich als viele aus oder gibt dasselbe zweimal aus.",
+   "child": "Ein Trickser kann so tun, als wäre er zwei.",
+   "tooltip": "Bei einer Doppelausgabe wird dieselbe Einheit zweimal verwendet, bei einem Sybil-Angriff tritt ein Akteur unter vielen Identitäten auf. Beides untergräbt Systeme, die Einheiten oder Stimmen zählen. Bitcoin löst das, indem Gewicht an echte Kosten statt an Identitäten gebunden ist. In „Der Hase und der Igel“ gewinnt der Igel, weil seine Frau am anderen Ende steht und der Hase zwei für einen hält."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-5",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "Your own node detects by itself whether a payment has already been spent.",
+     "text": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node."
+    },
+    "de": {
+     "note": "Ein eigener Knoten erkennt selbst, ob eine Zahlung schon einmal ausgegeben wurde.",
+     "text": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+    }
+   }
+  ],
+  "lead": [
+   "KHM187"
+  ],
+  "supporting": [
+   "KHM11",
+   "KHM89",
+   "KHM171"
+  ],
+  "weak": [
+   "KHM135",
+   "KHM198"
+  ]
+ },
+ {
+  "id": "V4",
+  "family": "V",
+  "slug": "v4",
+  "en": {
+   "name": "Social engineering, phishing",
+   "adult": "Attacks on people, not on code",
+   "child": "A friendly voice can still be a wolf",
+   "tooltip": "The strongest technology helps little when people are persuaded to hand over their secrets themselves. Social engineering exploits trust, urgency and helpfulness, phishing is its digital form. In Little Red Riding Hood the wolf learns the way to grandmother's house with friendly words."
+  },
+  "de": {
+   "name": "Social Engineering, Phishing",
+   "adult": "Angriffe auf Menschen, nicht auf Code.",
+   "child": "Auch eine freundliche Stimme kann ein Wolf sein.",
+   "tooltip": "Die stärkste Technik nützt wenig, wenn Menschen dazu gebracht werden, ihre Geheimnisse freiwillig herauszugeben. Social Engineering nutzt Vertrauen, Eile und Hilfsbereitschaft, Phishing ist seine digitale Form. In „Rotkäppchen“ erfragt der Wolf mit freundlichen Worten den Weg zur Großmutter."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-attention-2",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 2,
+    "en": {
+     "note": "Recognising manipulation makes you less likely to fall for the friendly voice.",
+     "text": "You recognise manipulation and understand how algorithms capture attention."
+    },
+    "de": {
+     "note": "Wer Manipulation erkennt, fällt seltener auf die freundliche Stimme herein.",
+     "text": "Du erkennst Manipulation und verstehst, wie Algorithmen Aufmerksamkeit einfangen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM5",
+   "KHM26"
+  ],
+  "supporting": [
+   "KHM12",
+   "KHM59",
+   "KHM122"
+  ],
+  "weak": [
+   "KHM128"
+  ]
+ },
+ {
+  "id": "V5",
+  "family": "V",
+  "slug": "v5",
+  "en": {
+   "name": "Honeypot",
+   "adult": "Too good to be true usually is",
+   "child": "A house made of cake is a trap",
+   "tooltip": "A honeypot lures with an offer that seems unusually convenient, free or profitable. The real price comes due later, often in data, freedom or money. In Hansel and Gretel the gingerbread house is the witch's bait."
+  },
+  "de": {
+   "name": "Honigfalle",
+   "adult": "Was zu gut klingt, um wahr zu sein, ist es meistens auch.",
+   "child": "Ein Haus aus Kuchen ist eine Falle.",
+   "tooltip": "Eine Honigfalle lockt mit einem Angebot, das ungewöhnlich bequem, kostenlos oder ertragreich wirkt. Der eigentliche Preis wird erst später fällig, oft in Form von Daten, Freiheit oder Geld. In „Hänsel und Gretel“ ist das Lebkuchenhaus der Köder der Hexe."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-2",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 2,
+    "en": {
+     "note": "Free services are the gingerbread house, you are the product.",
+     "text": "Privacy awareness: you understand why the big services are free. You are the product."
+    },
+    "de": {
+     "note": "Kostenlose Dienste sind das Lebkuchenhaus, du bist das Produkt.",
+     "text": "Bewusstsein für Privatsphäre: Du verstehst, warum die großen Dienste kostenlos sind. Du bist das Produkt."
+    }
+   },
+   {
+    "card": "c-personal-attention-1",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 1,
+    "en": {
+     "note": "Endless scrolling is a sweet trap that eats hours a day.",
+     "text": "The algorithm controls what you see, and hours a day disappear into scrolling."
+    },
+    "de": {
+     "note": "Endloses Scrollen ist eine süße Falle, die Stunden am Tag frisst.",
+     "text": "Der Algorithmus bestimmt, was du siehst, und Stunden am Tag verschwinden im Scrollen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM15"
+  ],
+  "supporting": [
+   "KHM53",
+   "KHM57",
+   "KHM61",
+   "KHM104"
+  ],
+  "weak": []
+ },
+ {
+  "id": "V6",
+  "family": "V",
+  "slug": "v6",
+  "en": {
+   "name": "Oracle problem",
+   "adult": "Whose word counts as truth",
+   "child": "Ask who told you, and why",
+   "tooltip": "Every system that takes in information from outside must trust a source, and that source becomes a weak point. The oracle problem asks who decides what is true, and what interest they have. In The Brave Little Tailor the king believes the belt reading seven at one blow without asking what was killed."
+  },
+  "de": {
+   "name": "Orakelproblem",
+   "adult": "Wessen Wort gilt als Wahrheit?",
+   "child": "Frag, wer es dir gesagt hat, und warum.",
+   "tooltip": "Jedes System, das Informationen von außen übernimmt, muss einer Quelle glauben, und diese Quelle wird zur Schwachstelle. Das Orakelproblem fragt, wer festlegt, was wahr ist, und welches Interesse er dabei hat. In „Das tapfere Schneiderlein“ glaubt der König den Gürtel mit „Sieben auf einen Streich“, ohne nachzufragen, was erschlagen wurde."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-attention-1",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 1,
+    "en": {
+     "note": "When the algorithm decides what you see, it is your oracle.",
+     "text": "The algorithm controls what you see, and hours a day disappear into scrolling."
+    },
+    "de": {
+     "note": "Wenn der Algorithmus bestimmt, was du siehst, ist er dein Orakel.",
+     "text": "Der Algorithmus bestimmt, was du siehst, und Stunden am Tag verschwinden im Scrollen."
+    }
+   },
+   {
+    "card": "c-personal-attention-4",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 4,
+    "en": {
+     "note": "A deliberate information diet decides whose word counts.",
+     "text": "A deliberate information diet and your own notes and knowledge system."
+    },
+    "de": {
+     "note": "Eine bewusst gewählte Informationsdiät legt fest, wessen Wort zählt.",
+     "text": "Eine bewusste Informationsdiät und dein eigenes Notiz- und Wissenssystem."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM14",
+   "KHM20",
+   "KHM98",
+   "KHM149",
+   "KHM171"
+  ],
+  "weak": [
+   "KHM34",
+   "KHM119",
+   "KHM172",
+   "KHM174"
+  ]
+ },
+ {
+  "id": "V7",
+  "family": "V",
+  "slug": "v7",
+  "en": {
+   "name": "Public ledger, truth surfaces",
+   "adult": "Transparent records expose lies over time",
+   "child": "The truth always comes out",
+   "tooltip": "When records are public and cannot be altered, lies cannot last, because sooner or later anyone can look. The Bitcoin blockchain is such a public ledger. In The Singing Bone a bone carved into a horn by a shepherd reveals a murder years later."
+  },
+  "de": {
+   "name": "Öffentliches Kassenbuch, Wahrheit kommt ans Licht",
+   "adult": "Offene Aufzeichnungen entlarven Lügen mit der Zeit.",
+   "child": "Die Wahrheit kommt immer heraus.",
+   "tooltip": "Wenn Aufzeichnungen öffentlich und unveränderlich sind, lassen sich Lügen nicht dauerhaft halten, denn jeder kann früher oder später nachsehen. Die Blockchain von Bitcoin ist ein solches öffentliches Kassenbuch. In „Der singende Knochen“ verrät ein Knochen, aus dem ein Hirte ein Horn schnitzt, Jahre später den Mord."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-6",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 6,
+    "en": {
+     "note": "Your own node keeps its own copy of the public ledger.",
+     "text": "Nostr, your own node and open protocols alongside the mainstream platforms."
+    },
+    "de": {
+     "note": "Ein eigener Knoten hält eine eigene Kopie des öffentlichen Kassenbuchs.",
+     "text": "Nostr, dein eigener Node und offene Protokolle neben den großen Plattformen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM28",
+   "KHM55"
+  ],
+  "supporting": [
+   "KHM40",
+   "KHM133"
+  ],
+  "weak": [
+   "KHM46",
+   "KHM47"
+  ]
+ },
+ {
+  "id": "C1",
+  "family": "C",
+  "slug": "c1",
+  "en": {
+   "name": "Self-custody",
+   "adult": "Not your keys, not your coins",
+   "child": "Keep your treasure where you can see it",
+   "tooltip": "Self-custody means holding assets so that nobody else can dispose of them. With digital money, holding the private key decides ownership, not an account statement. It brings freedom and responsibility together. In The Gold-Children the golden gifts stay safe as long as they are guarded and not handed over."
+  },
+  "de": {
+   "name": "Selbstverwahrung",
+   "adult": "Nicht deine Schlüssel, nicht deine Coins.",
+   "child": "Bewahre deinen Schatz dort auf, wo du ihn sehen kannst.",
+   "tooltip": "Selbstverwahrung heißt, Vermögen so zu halten, dass niemand sonst darüber verfügen kann. Bei digitalem Geld entscheidet der Besitz des privaten Schlüssels, nicht ein Kontoauszug. Das bringt Freiheit und Verantwortung zugleich. In „Die Goldkinder“ werden die goldenen Gaben bewahrt, solange man sie hütet und nicht aus der Hand gibt."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-4",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 4,
+    "en": {
+     "note": "Bitcoin on your own hardware wallet is self-custody in the literal sense.",
+     "text": "Bitcoin in self-custody on a hardware wallet, plus emergency reserves. You can accept payments yourself, for example with BTCPay Server."
+    },
+    "de": {
+     "note": "Bitcoin auf einer eigenen Hardware-Wallet ist Selbstverwahrung im wörtlichen Sinn.",
+     "text": "Bitcoin in Selbstverwahrung auf einer Hardware-Wallet, dazu Notreserven. Du kannst selbst Zahlungen annehmen, zum Beispiel mit BTCPay Server."
+    }
+   },
+   {
+    "card": "c-personal-data-4",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 4,
+    "en": {
+     "note": "Your own backups and self-hosted services are self-custody for data.",
+     "text": "Your own backups and self-hosted services, including generating your own wallet seed."
+    },
+    "de": {
+     "note": "Eigene Backups und selbst betriebene Dienste sind Selbstverwahrung für Daten.",
+     "text": "Eigene Backups und selbst gehostete Dienste, bis hin zur selbst erzeugten Wallet-Seed."
+    }
+   }
+  ],
+  "lead": [
+   "KHM85",
+   "KHM130"
+  ],
+  "supporting": [
+   "KHM89",
+   "KHM184"
+  ],
+  "weak": []
+ },
+ {
+  "id": "C2",
+  "family": "C",
+  "slug": "c2",
+  "en": {
+   "name": "Counterparty risk",
+   "adult": "Custodians can lose, swap or steal",
+   "child": "Giving your treasure away to keep is risky",
+   "tooltip": "Whoever entrusts something to a third party carries the risk that the party fails, cheats or comes under pressure itself. This counterparty risk applies to banks, exchanges and platforms alike. In Cat and Mouse in Partnership the cat keeps the shared pot of fat and secretly eats it."
+  },
+  "de": {
+   "name": "Gegenparteirisiko",
+   "adult": "Verwahrer können verlieren, vertauschen oder stehlen.",
+   "child": "Wer seinen Schatz anderen zum Aufheben gibt, geht ein Risiko ein.",
+   "tooltip": "Wer etwas einem Dritten anvertraut, trägt das Risiko, dass dieser scheitert, betrügt oder selbst unter Druck gerät. Dieses Gegenparteirisiko gilt für Banken, Börsen und Plattformen gleichermaßen. In „Katze und Maus in Gesellschaft“ verwahrt die Katze den gemeinsamen Fettvorrat und frisst ihn heimlich auf."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "All money sits with one bank, its failure becomes yours.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Alles Geld liegt bei einer Bank, ihr Ausfall wird zu deinem.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   },
+   {
+    "card": "c-enterprise-money-2",
+    "scale": "enterprise",
+    "pillar": "money",
+    "stage": 2,
+    "en": {
+     "note": "Here the treasury names counterparty risk explicitly.",
+     "text": "Treasury understands counterparty, currency and payment-rail risk."
+    },
+    "de": {
+     "note": "Hier benennt die Finanzabteilung das Gegenparteirisiko ausdrücklich.",
+     "text": "Das Treasury versteht Gegenpartei-, Währungs- und Zahlungswegerisiken."
+    }
+   }
+  ],
+  "lead": [
+   "KHM2",
+   "KHM36"
+  ],
+  "supporting": [
+   "KHM104",
+   "KHM122"
+  ],
+  "weak": [
+   "KHM92",
+   "KHM192"
+  ]
+ },
+ {
+  "id": "C3",
+  "family": "C",
+  "slug": "c3",
+  "en": {
+   "name": "Secret as key",
+   "adult": "Seed phrase, private key, password",
+   "child": "The secret word opens the door",
+   "tooltip": "In digital systems knowledge is the key, whoever knows the secret has access. A seed phrase, for example, restores an entire wallet. Protecting the secret therefore matters more than any door. In Simeli Mountain the mountain with the treasure opens only to the right magic word."
+  },
+  "de": {
+   "name": "Geheimnis als Schlüssel",
+   "adult": "Seed-Phrase, privater Schlüssel, Passwort.",
+   "child": "Das geheime Wort öffnet die Tür.",
+   "tooltip": "In digitalen Systemen ist Wissen der Schlüssel, wer das Geheimnis kennt, hat Zugriff. Eine Seed-Phrase etwa stellt eine ganze Wallet wieder her. Das Geheimnis zu schützen ist darum wichtiger als jede Tür. In „Simeliberg“ öffnet sich der Berg mit dem Schatz nur auf das richtige Zauberwort."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-4",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 4,
+    "en": {
+     "note": "Generating your own seed means you alone know the secret.",
+     "text": "Your own backups and self-hosted services, including generating your own wallet seed."
+    },
+    "de": {
+     "note": "Die eigene Seed selbst zu erzeugen heißt, das Geheimnis allein zu kennen.",
+     "text": "Eigene Backups und selbst gehostete Dienste, bis hin zur selbst erzeugten Wallet-Seed."
+    }
+   },
+   {
+    "card": "c-personal-data-7",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 7,
+    "en": {
+     "note": "A cryptographic identity rests on a key that only you hold.",
+     "text": "Your digital life survives the loss of any platform. Your identity is cryptographic, not granted by a platform."
+    },
+    "de": {
+     "note": "Eine kryptografische Identität beruht auf einem Schlüssel, den nur du hältst.",
+     "text": "Dein digitales Leben übersteht den Verlust jeder Plattform. Deine Identität ist kryptografisch und nicht von einer Plattform verliehen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM55",
+   "KHM130",
+   "KHM142"
+  ],
+  "supporting": [
+   "KHM200"
+  ],
+  "weak": []
+ },
+ {
+  "id": "C4",
+  "family": "C",
+  "slug": "c4",
+  "en": {
+   "name": "Lost keys",
+   "adult": "A forgotten secret means lost access",
+   "child": "Forget the word and the door stays shut",
+   "tooltip": "Where a secret alone secures access, there is nobody who can reset a forgotten password. Lost keys mean lost assets. That is why self-custody needs well-planned backups. In Simeli Mountain the greedy brother forgets the magic word and cannot get out of the mountain again."
+  },
+  "de": {
+   "name": "Verlorene Schlüssel",
+   "adult": "Ein vergessenes Geheimnis bedeutet verlorenen Zugang.",
+   "child": "Vergisst du das Wort, bleibt die Tür zu.",
+   "tooltip": "Wo ein Geheimnis allein den Zugang sichert, gibt es niemanden, der ein vergessenes Passwort zurücksetzen kann. Verlorene Schlüssel bedeuten verlorenes Vermögen. Deshalb gehören zur Selbstverwahrung gut geplante Sicherungen. In „Simeliberg“ vergisst der gierige Bruder das Zauberwort und kommt aus dem Berg nicht mehr heraus."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-5",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "Keys stored in several places and multisig protect against one loss costing everything.",
+     "text": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node."
+    },
+    "de": {
+     "note": "Schlüssel an mehreren Orten und Multisig schützen davor, dass ein Verlust alles kostet.",
+     "text": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+    }
+   },
+   {
+    "card": "c-personal-data-5",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 5,
+    "en": {
+     "note": "Redundant encrypted backups keep access open even after a loss.",
+     "text": "Redundant encrypted backups and self-hosted critical services."
+    },
+    "de": {
+     "note": "Redundante verschlüsselte Backups halten den Zugang auch nach einem Verlust offen.",
+     "text": "Redundante verschlüsselte Backups und selbst gehostete kritische Dienste."
+    }
+   }
+  ],
+  "lead": [
+   "KHM103",
+   "KHM142"
+  ],
+  "supporting": [
+   "KHM25"
+  ],
+  "weak": []
+ },
+ {
+  "id": "C5",
+  "family": "C",
+  "slug": "c5",
+  "en": {
+   "name": "Confiscation",
+   "adult": "Seizure and taxation by rulers",
+   "child": "What the king can see, the king can take",
+   "tooltip": "Those with power can seize assets that are visible and within reach, through confiscation, special taxes or capital controls. The question is how easy that access is and what limits bind it. In How Six Made Their Way in the World the king sends soldiers after the heroes to take the treasure back."
+  },
+  "de": {
+   "name": "Beschlagnahme",
+   "adult": "Enteignung und Besteuerung durch die Herrschenden.",
+   "child": "Was der König sieht, kann der König nehmen.",
+   "tooltip": "Wer Macht hat, kann Vermögen einziehen, das sichtbar und erreichbar ist, durch Beschlagnahme, Sondersteuern oder Kapitalverkehrskontrollen. Die Frage ist, wie leicht ein Zugriff möglich ist und welche Grenzen ihn binden. In „Sechse kommen durch die ganze Welt“ lässt der König die Helden verfolgen, um sich den Schatz zurückzuholen."
+  },
+  "continuum": [
+   {
+    "card": "c-state-money-5",
+    "scale": "state",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "The capability for capital controls protects the state's monetary system and limits your own control.",
+     "text": "Resilient domestic settlement and banking infrastructure, including the capability for capital controls."
+    },
+    "de": {
+     "note": "Die Fähigkeit zu Kapitalverkehrskontrollen schützt das Geldsystem des Staates und begrenzt deine Verfügung.",
+     "text": "Widerstandsfähige inländische Abwicklungs- und Bankinfrastruktur, einschließlich der Fähigkeit zu Kapitalverkehrskontrollen."
+    }
+   },
+   {
+    "card": "c-personal-money-4",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 4,
+    "en": {
+     "note": "What no custodian holds cannot be seized through a custodian.",
+     "text": "Bitcoin in self-custody on a hardware wallet, plus emergency reserves. You can accept payments yourself, for example with BTCPay Server."
+    },
+    "de": {
+     "note": "Was bei keinem Verwahrer liegt, kann nicht über einen Verwahrer eingezogen werden.",
+     "text": "Bitcoin in Selbstverwahrung auf einer Hardware-Wallet, dazu Notreserven. Du kannst selbst Zahlungen annehmen, zum Beispiel mit BTCPay Server."
+    }
+   }
+  ],
+  "lead": [
+   "KHM71"
+  ],
+  "supporting": [
+   "KHM94"
+  ],
+  "weak": []
+ },
+ {
+  "id": "C6",
+  "family": "C",
+  "slug": "c6",
+  "en": {
+   "name": "Inheritance",
+   "adult": "Passing wealth and keys across generations",
+   "child": "What we keep, we can pass on",
+   "tooltip": "Wealth only lasts once it reaches the next generation. For self-held assets this means passing on access too, without revealing it too early. In The Three Brothers the father leaves his house to the son who masters his craft best."
+  },
+  "de": {
+   "name": "Erbe",
+   "adult": "Vermögen und Schlüssel über Generationen weitergeben.",
+   "child": "Was wir bewahren, können wir weitergeben.",
+   "tooltip": "Vermögen hat erst dann Dauer, wenn es die nächste Generation erreicht. Bei selbst verwahrten Werten heißt das, auch den Zugang zu vererben, ohne ihn zu früh preiszugeben. In „Die drei Brüder“ vermacht der Vater sein Haus dem Sohn, der sein Handwerk am besten beherrscht."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-5",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "Here inheritance is planned, the keys find their way to the next generation.",
+     "text": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node."
+    },
+    "de": {
+     "note": "Hier ist das Erbe geplant, die Schlüssel finden den Weg zur nächsten Generation.",
+     "text": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM124"
+  ],
+  "weak": []
+ },
+ {
+  "id": "C7",
+  "family": "C",
+  "slug": "c7",
+  "en": {
+   "name": "Property rights",
+   "adult": "What you build and earn is yours",
+   "child": "What you make is yours",
+   "tooltip": "Property rights ensure that the fruits of one's work are not taken arbitrarily. They are the basis for saving, planning and investing, because nobody builds what can be taken at any time. In The Moon young men steal the moon and divide it among themselves as private property, a weak but vivid example."
+  },
+  "de": {
+   "name": "Eigentumsrechte",
+   "adult": "Was du baust und verdienst, gehört dir.",
+   "child": "Was du machst, gehört dir.",
+   "tooltip": "Eigentumsrechte sichern, dass die Früchte der eigenen Arbeit nicht willkürlich genommen werden. Sie sind Grundlage für Sparen, Planen und Investieren, denn niemand baut, was ihm jederzeit genommen werden kann. Im Märchen „Der Mond“ stehlen Burschen den Mond und teilen ihn als Privatbesitz unter sich auf, ein schwaches, aber anschauliches Beispiel."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-4",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 4,
+    "en": {
+     "note": "Self-hosted services make data your property instead of a loan from a platform.",
+     "text": "Your own backups and self-hosted services, including generating your own wallet seed."
+    },
+    "de": {
+     "note": "Selbst betriebene Dienste machen Daten zu deinem Eigentum statt zur Leihgabe einer Plattform.",
+     "text": "Eigene Backups und selbst gehostete Dienste, bis hin zur selbst erzeugten Wallet-Seed."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [],
+  "weak": [
+   "KHM175"
+  ]
+ },
+ {
+  "id": "S1",
+  "family": "S",
+  "slug": "s1",
+  "en": {
+   "name": "Self-reliance",
+   "adult": "Agency, solving your own problem",
+   "child": "You can save yourself",
+   "tooltip": "Self-reliance means acting yourself instead of waiting to be rescued. It is the basis of all sovereignty, because whoever can help themselves is harder to coerce. In Hansel and Gretel, Gretel frees herself and her brother by pushing the witch into the oven."
+  },
+  "de": {
+   "name": "Selbstständigkeit",
+   "adult": "Handlungsfähigkeit, das eigene Problem selbst lösen.",
+   "child": "Du kannst dich selbst retten.",
+   "tooltip": "Selbstständigkeit heißt, nicht auf Rettung von außen zu warten, sondern selbst zu handeln. Sie ist die Grundlage jeder Souveränität, denn wer sich selbst helfen kann, ist schwerer zu erpressen. In „Hänsel und Gretel“ befreit Gretel sich und ihren Bruder, indem sie die Hexe in den Ofen stößt."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-health-7",
+    "scale": "personal",
+    "pillar": "health",
+    "stage": 7,
+    "en": {
+     "note": "The medical system treats illness, you take care of health yourself.",
+     "text": "High personal health agency: the medical system treats illness, you take care of health."
+    },
+    "de": {
+     "note": "Das Gesundheitssystem behandelt Krankheit, um die Gesundheit kümmerst du dich selbst.",
+     "text": "Hohe Eigenverantwortung für deine Gesundheit: Das medizinische System behandelt Krankheit, um die Gesundheit kümmerst du dich."
+    }
+   },
+   {
+    "card": "c-personal-energy-7",
+    "scale": "personal",
+    "pillar": "energy",
+    "stage": 7,
+    "en": {
+     "note": "Own keys, own power, own node, you can manage alone for a long time.",
+     "text": "You can function independently for long periods: own keys, own power, own node."
+    },
+    "de": {
+     "note": "Eigene Schlüssel, eigener Strom, eigener Knoten, du kommst lange allein zurecht.",
+     "text": "Du kommst lange Zeit unabhängig aus: eigene Schlüssel, eigener Strom, eigener Node."
+    }
+   }
+  ],
+  "lead": [
+   "KHM15"
+  ],
+  "supporting": [
+   "KHM25"
+  ],
+  "weak": [
+   "KHM37",
+   "KHM46"
+  ]
+ },
+ {
+  "id": "S2",
+  "family": "S",
+  "slug": "s2",
+  "en": {
+   "name": "Exit",
+   "adult": "Leave the system instead of begging it",
+   "child": "If they don't want you, go build your own life",
+   "tooltip": "Exit means leaving a system that harms you instead of hoping for its reform. Even a credible option to leave changes the balance of power. In The Town Musicians of Bremen old animals leave their ungrateful masters and together find a new home."
+  },
+  "de": {
+   "name": "Ausstieg",
+   "adult": "Das System verlassen, statt es anzubetteln.",
+   "child": "Wenn sie dich nicht wollen, bau dir dein eigenes Leben.",
+   "tooltip": "Exit bedeutet, ein System zu verlassen, das einem schadet, statt auf seine Reform zu hoffen. Schon die glaubwürdige Möglichkeit zu gehen verändert die Machtverhältnisse. In „Die Bremer Stadtmusikanten“ verlassen alte Tiere ihre undankbaren Herren und finden gemeinsam ein neues Zuhause."
+  },
+  "continuum": [
+   {
+    "card": "stage-6",
+    "scale": null,
+    "pillar": null,
+    "stage": 6,
+    "en": {
+     "note": "Parallel systems make leaving a real option, not a theory.",
+     "text": null
+    },
+    "de": {
+     "note": "Parallele Systeme machen den Ausstieg zu einer echten Option, nicht zu einer Theorie.",
+     "text": null
+    }
+   },
+   {
+    "card": "c-personal-money-6",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 6,
+    "en": {
+     "note": "A peer-to-peer economy alongside the bank is a workable way out.",
+     "text": "A peer-to-peer Bitcoin economy runs alongside your bank: direct settlement, no chargebacks."
+    },
+    "de": {
+     "note": "Eine Peer-to-Peer-Wirtschaft neben der Bank ist ein gangbarer Ausweg.",
+     "text": "Eine Peer-to-Peer-Bitcoin-Wirtschaft läuft neben deiner Bank: direkte Abwicklung, keine Rückbuchungen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM27",
+   "KHM83"
+  ],
+  "supporting": [
+   "KHM65"
+  ],
+  "weak": [
+   "KHM108"
+  ]
+ },
+ {
+  "id": "S3",
+  "family": "S",
+  "slug": "s3",
+  "en": {
+   "name": "Decentralization",
+   "adult": "No single point of failure or control",
+   "child": "Don't put everything in one basket",
+   "tooltip": "A decentralised system has no single point whose failure or capture paralyses the whole. That makes it more robust against breakdowns, attacks and coercion. In The Fox and the Cat the cat has only one trick, but one that always works, while the fox with a hundred arts is caught."
+  },
+  "de": {
+   "name": "Dezentralisierung",
+   "adult": "Kein einzelner Punkt, an dem alles ausfällt oder gesteuert wird.",
+   "child": "Leg nicht alles in einen Korb.",
+   "tooltip": "Ein dezentrales System hat keinen einzelnen Punkt, dessen Ausfall oder Übernahme das Ganze lahmlegt. Das macht es robuster gegen Pannen, Angriffe und Zwang. In „Der Fuchs und die Katze“ hat die Katze nur einen Trick, aber einen, der immer funktioniert, während der Fuchs mit hundert Künsten gefangen wird."
+  },
+  "continuum": [
+   {
+    "card": "stage-3",
+    "scale": null,
+    "pillar": null,
+    "stage": 3,
+    "en": {
+     "note": "Single points of failure are spread across several providers.",
+     "text": null
+    },
+    "de": {
+     "note": "Einzelne Ausfallpunkte werden auf mehrere Anbieter verteilt.",
+     "text": null
+    }
+   },
+   {
+    "card": "c-personal-money-5",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "Multisig and keys in several places spread control.",
+     "text": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node."
+    },
+    "de": {
+     "note": "Multisig und Schlüssel an mehreren Orten verteilen die Kontrolle.",
+     "text": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM73",
+   "KHM75"
+  ],
+  "weak": []
+ },
+ {
+  "id": "S4",
+  "family": "S",
+  "slug": "s4",
+  "en": {
+   "name": "Voluntary cooperation",
+   "adult": "Peer-to-peer networks of free individuals",
+   "child": "Friends who choose each other are strong",
+   "tooltip": "Voluntary cooperation arises when people join out of their own interest, without orders from above. Such networks are resilient because each participant stays as long as it is worthwhile. In The Town Musicians of Bremen four animals who chose each other drive away the robbers together."
+  },
+  "de": {
+   "name": "Freiwillige Zusammenarbeit",
+   "adult": "Peer-to-Peer-Netzwerke freier Menschen.",
+   "child": "Freunde, die sich gegenseitig aussuchen, sind stark.",
+   "tooltip": "Freiwillige Zusammenarbeit entsteht, wenn Menschen sich aus eigenem Interesse verbinden, ohne Befehl von oben. Solche Netzwerke sind belastbar, weil jeder Teilnehmer bleibt, solange es sich lohnt. In „Die Bremer Stadtmusikanten“ vertreiben vier Tiere, die einander gewählt haben, gemeinsam die Räuber."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-6",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 6,
+    "en": {
+     "note": "Direct settlement from person to person is voluntary cooperation with money.",
+     "text": "A peer-to-peer Bitcoin economy runs alongside your bank: direct settlement, no chargebacks."
+    },
+    "de": {
+     "note": "Direkte Abrechnung von Mensch zu Mensch ist freiwillige Zusammenarbeit beim Geld.",
+     "text": "Eine Peer-to-Peer-Bitcoin-Wirtschaft läuft neben deiner Bank: direkte Abwicklung, keine Rückbuchungen."
+    }
+   },
+   {
+    "card": "c-personal-health-6",
+    "scale": "personal",
+    "pillar": "health",
+    "stage": 6,
+    "en": {
+     "note": "Direct relationships with farmers and butchers are a self-chosen network.",
+     "text": "Direct relationships with farmers and butchers, and a wider range of care alongside the conventional system."
+    },
+    "de": {
+     "note": "Direkte Beziehungen zu Bauern und Metzgern sind ein selbst gewähltes Netzwerk.",
+     "text": "Direkter Kontakt zu Bauern und Metzgern und ein breiteres Angebot an Versorgung neben dem klassischen System."
+    }
+   }
+  ],
+  "lead": [
+   "KHM21",
+   "KHM27",
+   "KHM71"
+  ],
+  "supporting": [
+   "KHM17"
+  ],
+  "weak": [
+   "KHM51",
+   "KHM62",
+   "KHM102",
+   "KHM129",
+   "KHM134"
+  ]
+ },
+ {
+  "id": "S5",
+  "family": "S",
+  "slug": "s5",
+  "en": {
+   "name": "Limits on power",
+   "adult": "Rulers overreach when unchecked",
+   "child": "Even a king must follow the rules",
+   "tooltip": "Power tends to expand when no limits are set. Separation of powers, constitutions and technical systems that nobody can change alone are ways to draw those limits. In The Peasant's Wise Daughter the king, given the golden mortar, demands the pestle as well."
+  },
+  "de": {
+   "name": "Grenzen der Macht",
+   "adult": "Herrschende greifen zu weit, wenn niemand sie bremst.",
+   "child": "Auch ein König muss sich an die Regeln halten.",
+   "tooltip": "Macht neigt dazu, sich auszudehnen, wenn ihr keine Grenzen gesetzt werden. Gewaltenteilung, Verfassungen und technische Systeme, die niemand allein ändern kann, sind Wege, diese Grenzen zu ziehen. In „Die kluge Bauerntochter“ verlangt der König nach dem goldenen Mörser auch noch den Stößel."
+  },
+  "continuum": [
+   {
+    "card": "c-state-money-5",
+    "scale": "state",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "Capital controls show how state strength can limit individual freedom.",
+     "text": "Resilient domestic settlement and banking infrastructure, including the capability for capital controls."
+    },
+    "de": {
+     "note": "Kapitalverkehrskontrollen zeigen, wie staatliche Stärke die Freiheit des Einzelnen begrenzen kann.",
+     "text": "Widerstandsfähige inländische Abwicklungs- und Bankinfrastruktur, einschließlich der Fähigkeit zu Kapitalverkehrskontrollen."
+    }
+   },
+   {
+    "card": "c-state-data-4",
+    "scale": "state",
+    "pillar": "data",
+    "stage": 4,
+    "en": {
+     "note": "A state-issued identity makes digital life depend on a single issuer.",
+     "text": "National control of critical data, identity systems and state cloud infrastructure."
+    },
+    "de": {
+     "note": "Eine staatlich ausgegebene Identität macht das digitale Leben von einem Aussteller abhängig.",
+     "text": "Nationale Kontrolle über kritische Daten, Identitätssysteme und staatliche Cloud-Infrastruktur."
+    }
+   }
+  ],
+  "lead": [
+   "KHM71"
+  ],
+  "supporting": [
+   "KHM20",
+   "KHM94"
+  ],
+  "weak": [
+   "KHM116"
+  ]
+ },
+ {
+  "id": "S6",
+  "family": "S",
+  "slug": "s6",
+  "en": {
+   "name": "Censorship resistance",
+   "adult": "Truth and value that cannot be silenced",
+   "child": "You cannot stop the truth from singing",
+   "tooltip": "A system is censorship resistant when no single party can block messages or payments. This especially protects those whose voice is inconvenient. Open protocols like Bitcoin or Nostr are built for it. In The Singing Bone the truth about the murder cannot be buried, the bone sings it."
+  },
+  "de": {
+   "name": "Zensurresistenz",
+   "adult": "Wahrheit und Werte, die sich nicht zum Schweigen bringen lassen.",
+   "child": "Niemand kann die Wahrheit am Singen hindern.",
+   "tooltip": "Zensurresistent ist ein System, wenn keine einzelne Stelle Nachrichten oder Zahlungen sperren kann. Das schützt besonders jene, deren Stimme unbequem ist. Offene Protokolle wie Bitcoin oder Nostr sind dafür gebaut. In „Der singende Knochen“ lässt sich die Wahrheit über den Mord nicht begraben, der Knochen singt sie."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-6",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 6,
+    "en": {
+     "note": "Nostr and open protocols carry messages that no platform can delete.",
+     "text": "Nostr, your own node and open protocols alongside the mainstream platforms."
+    },
+    "de": {
+     "note": "Nostr und offene Protokolle tragen Nachrichten, die keine Plattform löschen kann.",
+     "text": "Nostr, dein eigener Node und offene Protokolle neben den großen Plattformen."
+    }
+   },
+   {
+    "card": "c-personal-money-7",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 7,
+    "en": {
+     "note": "Paying, saving and settling without anyone being able to stop it.",
+     "text": "You can transact, save and settle without asking any intermediary for permission."
+    },
+    "de": {
+     "note": "Zahlen, sparen und abrechnen, ohne dass jemand es verhindern kann.",
+     "text": "Du kannst zahlen, sparen und abrechnen, ohne irgendeinen Mittelsmann um Erlaubnis zu fragen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM28",
+   "KHM191"
+  ],
+  "supporting": [
+   "KHM53"
+  ],
+  "weak": [
+   "KHM47"
+  ]
+ },
+ {
+  "id": "S7",
+  "family": "S",
+  "slug": "s7",
+  "en": {
+   "name": "Permissionless",
+   "adult": "No gatekeeper decides who participates",
+   "child": "You don't need anyone's permission to join",
+   "tooltip": "A permissionless system is open to everyone who follows its rules, without anyone having to grant or deny access. What counts is what someone does, not who they are. In Cinderella the heroine reaches the ball despite her stepmother's ban and wins on her own merit."
+  },
+  "de": {
+   "name": "Ohne Erlaubnis",
+   "adult": "Kein Torwächter entscheidet, wer teilnehmen darf.",
+   "child": "Du brauchst niemandes Erlaubnis, um mitzumachen.",
+   "tooltip": "Ein erlaubnisfreies System steht allen offen, die seine Regeln befolgen, ohne dass jemand Zugang gewähren oder verweigern muss. So zählt, was jemand tut, nicht wer er ist. In „Aschenputtel“ kommt die Heldin trotz Verbot der Stiefmutter auf den Ball und überzeugt dort aus eigener Kraft."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-7",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 7,
+    "en": {
+     "note": "Transacting without asking any intermediary for permission.",
+     "text": "You can transact, save and settle without asking any intermediary for permission."
+    },
+    "de": {
+     "note": "Transaktionen ohne einen Vermittler um Erlaubnis zu fragen.",
+     "text": "Du kannst zahlen, sparen und abrechnen, ohne irgendeinen Mittelsmann um Erlaubnis zu fragen."
+    }
+   },
+   {
+    "card": "c-personal-money-4",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 4,
+    "en": {
+     "note": "Accepting payments yourself needs no payment provider's approval.",
+     "text": "Bitcoin in self-custody on a hardware wallet, plus emergency reserves. You can accept payments yourself, for example with BTCPay Server."
+    },
+    "de": {
+     "note": "Mit eigener Zahlungsannahme braucht niemand die Zustimmung eines Zahlungsdienstleisters.",
+     "text": "Bitcoin in Selbstverwahrung auf einer Hardware-Wallet, dazu Notreserven. Du kannst selbst Zahlungen annehmen, zum Beispiel mit BTCPay Server."
+    }
+   }
+  ],
+  "lead": [
+   "KHM21"
+  ],
+  "supporting": [],
+  "weak": []
+ },
+ {
+  "id": "S8",
+  "family": "S",
+  "slug": "s8",
+  "en": {
+   "name": "The ridiculed outsider",
+   "adult": "Early adopters mocked, later proven right",
+   "child": "The one they laughed at wins",
+   "tooltip": "New ideas are often ridiculed at first because they do not fit the familiar picture. Holding on to them early takes conviction and patience before others see the value. In The Three Languages the son is cast out for learning only the speech of animals, and that very knowledge later brings him treasure and respect."
+  },
+  "de": {
+   "name": "Der verspottete Außenseiter",
+   "adult": "Frühe Anwender werden verlacht und behalten später recht.",
+   "child": "Der, über den sie gelacht haben, gewinnt.",
+   "tooltip": "Neue Ideen werden oft zuerst belächelt, weil sie nicht ins gewohnte Bild passen. Wer früh daran festhält, braucht Überzeugung und Geduld, bevor andere den Wert erkennen. In „Die drei Sprachen“ wird der Sohn verstoßen, weil er nur Tiersprachen gelernt hat, und gerade dieses Wissen bringt ihm später Schatz und Ansehen."
+  },
+  "continuum": [],
+  "lead": [],
+  "supporting": [
+   "KHM33",
+   "KHM64"
+  ],
+  "weak": [
+   "KHM4",
+   "KHM62",
+   "KHM63"
+  ]
+ },
+ {
+  "id": "P1",
+  "family": "P",
+  "slug": "p1",
+  "en": {
+   "name": "Privacy",
+   "adult": "Privacy is power, not secrecy for crime",
+   "child": "Not everyone needs to know your secrets",
+   "tooltip": "Privacy is the ability to decide for yourself who knows what about you. It protects against manipulation, blackmail and discrimination and is a condition for free choices. The Cypherpunk Manifesto calls it necessary for an open society. In One-Eye, Two-Eyes and Three-Eyes the magic table of Two-Eyes is safe only while nobody watches."
+  },
+  "de": {
+   "name": "Privatsphäre",
+   "adult": "Privatsphäre ist Macht, nicht Geheimniskrämerei für Verbrechen.",
+   "child": "Nicht jeder muss deine Geheimnisse kennen.",
+   "tooltip": "Privatsphäre ist die Fähigkeit, selbst zu entscheiden, wer was über einen weiß. Sie schützt vor Manipulation, Erpressung und Diskriminierung und ist Voraussetzung für freie Entscheidungen. Das Cypherpunk-Manifest nennt sie notwendig für eine offene Gesellschaft. In „Einäuglein, Zweiäuglein und Dreiäuglein“ ist Zweiäugleins Zaubertischchen nur sicher, solange niemand zusieht."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-2",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 2,
+    "en": {
+     "note": "Privacy starts here, with knowing why the big services are free.",
+     "text": "Privacy awareness: you understand why the big services are free. You are the product."
+    },
+    "de": {
+     "note": "Hier beginnt Privatsphäre, mit dem Wissen, warum große Dienste kostenlos sind.",
+     "text": "Bewusstsein für Privatsphäre: Du verstehst, warum die großen Dienste kostenlos sind. Du bist das Produkt."
+    }
+   },
+   {
+    "card": "c-personal-data-3",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 3,
+    "en": {
+     "note": "Encrypted messengers and less shared data put privacy into practice.",
+     "text": "Encrypted messengers, a VPN, and less data shared."
+    },
+    "de": {
+     "note": "Verschlüsselte Messenger und weniger geteilte Daten setzen Privatsphäre praktisch um.",
+     "text": "Verschlüsselte Messenger, ein VPN und weniger geteilte Daten."
+    }
+   }
+  ],
+  "lead": [
+   "KHM85",
+   "KHM130",
+   "KHM191"
+  ],
+  "supporting": [
+   "KHM136"
+  ],
+  "weak": [
+   "KHM6",
+   "KHM9"
+  ]
+ },
+ {
+  "id": "P2",
+  "family": "P",
+  "slug": "p2",
+  "en": {
+   "name": "Shared secrets",
+   "adult": "Cryptography between trusted parties",
+   "child": "A password only friends know",
+   "tooltip": "A shared secret lets two parties recognise each other and speak confidentially while outsiders understand nothing. Modern cryptography makes this safe even over open networks. Once the secret is overheard, the protection is gone. In Rapunzel the prince overhears the witch's call and uses it himself."
+  },
+  "de": {
+   "name": "Geteilte Geheimnisse",
+   "adult": "Kryptografie zwischen Parteien, die einander vertrauen.",
+   "child": "Ein Passwort, das nur Freunde kennen.",
+   "tooltip": "Ein geteiltes Geheimnis erlaubt zwei Parteien, sich zu erkennen und vertraulich zu sprechen, während Außenstehende nichts verstehen. Moderne Kryptografie macht das auch über offene Netze sicher möglich. Wird das Geheimnis belauscht, ist der Schutz dahin. In „Rapunzel“ hört der Prinz den Ruf der Zauberin mit und benutzt ihn selbst."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-3",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 3,
+    "en": {
+     "note": "Encrypted messengers share keys only between the people talking.",
+     "text": "Encrypted messengers, a VPN, and less data shared."
+    },
+    "de": {
+     "note": "Verschlüsselte Messenger teilen Schlüssel nur zwischen den Gesprächspartnern.",
+     "text": "Verschlüsselte Messenger, ein VPN und weniger geteilte Daten."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM12"
+  ],
+  "weak": []
+ },
+ {
+  "id": "P3",
+  "family": "P",
+  "slug": "p3",
+  "en": {
+   "name": "Pseudonymity",
+   "adult": "Act without revealing identity",
+   "child": "You can help without saying who you are",
+   "tooltip": "Pseudonymity allows acting under a consistent name and building a reputation without revealing one's legal identity. Bitcoin's creator appeared only as Satoshi Nakamoto. In The Elves and the Shoemaker little helpers work for the shoemaker at night without ever giving their names."
+  },
+  "de": {
+   "name": "Pseudonymität",
+   "adult": "Handeln, ohne die eigene Identität preiszugeben.",
+   "child": "Du kannst helfen, ohne zu sagen, wer du bist.",
+   "tooltip": "Pseudonymität erlaubt es, unter einem beständigen Namen zu handeln und Ansehen aufzubauen, ohne die bürgerliche Identität offenzulegen. Bitcoins Erfinder trat nur als Satoshi Nakamoto auf. In „Die Wichtelmänner“ arbeiten kleine Helfer nachts für den Schuster, ohne je ihren Namen zu nennen."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-7",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 7,
+    "en": {
+     "note": "A cryptographic identity needs no ID card and no platform.",
+     "text": "Your digital life survives the loss of any platform. Your identity is cryptographic, not granted by a platform."
+    },
+    "de": {
+     "note": "Eine kryptografische Identität braucht keinen Ausweis und keine Plattform.",
+     "text": "Dein digitales Leben übersteht den Verlust jeder Plattform. Deine Identität ist kryptografisch und nicht von einer Plattform verliehen."
+    }
+   }
+  ],
+  "lead": [
+   "KHM39"
+  ],
+  "supporting": [
+   "KHM65",
+   "KHM136"
+  ],
+  "weak": []
+ },
+ {
+  "id": "P4",
+  "family": "P",
+  "slug": "p4",
+  "en": {
+   "name": "Code is law, kept promises",
+   "adult": "Rules that bind everyone equally",
+   "child": "A promise is a promise",
+   "tooltip": "Rules only work when they bind everyone equally and are not bent after the fact. Software can enforce such rules without relying on any authority's goodwill, in daily life the same principle rests on kept promises. In The Frog King the king makes his daughter keep her promise to the frog."
+  },
+  "de": {
+   "name": "Code ist Gesetz, gehaltene Versprechen",
+   "adult": "Regeln, die alle gleich binden.",
+   "child": "Versprochen ist versprochen.",
+   "tooltip": "Regeln wirken nur, wenn sie für alle gleich gelten und nicht nachträglich verbogen werden. Software kann solche Regeln durchsetzen, ohne auf den guten Willen einer Instanz angewiesen zu sein, im Alltag beruht dasselbe Prinzip auf gehaltenen Versprechen. In „Der Froschkönig“ zwingt der König seine Tochter, ihr Versprechen an den Frosch zu halten."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-6",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 6,
+    "en": {
+     "note": "Final settlement without chargebacks, a payment stands as agreed.",
+     "text": "A peer-to-peer Bitcoin economy runs alongside your bank: direct settlement, no chargebacks."
+    },
+    "de": {
+     "note": "Endgültige Abrechnung ohne Rückbuchung, eine Zahlung gilt, wie vereinbart.",
+     "text": "Eine Peer-to-Peer-Bitcoin-Wirtschaft läuft neben deiner Bank: direkte Abwicklung, keine Rückbuchungen."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM1",
+   "KHM189"
+  ],
+  "weak": []
+ },
+ {
+  "id": "P5",
+  "family": "P",
+  "slug": "p5",
+  "en": {
+   "name": "Knowledge is power",
+   "adult": "Read the code, understand the system",
+   "child": "Learn the language and you understand the world",
+   "tooltip": "Whoever understands how a system works is no longer at its mercy. Open source code makes this understanding available to anyone who takes the trouble. In The White Snake a servant learns the language of animals and wins help and fortune with it."
+  },
+  "de": {
+   "name": "Wissen ist Macht",
+   "adult": "Lies den Code, verstehe das System.",
+   "child": "Lerne die Sprache, dann verstehst du die Welt.",
+   "tooltip": "Wer versteht, wie ein System funktioniert, ist ihm nicht mehr ausgeliefert. Offener Quellcode macht dieses Verständnis für alle zugänglich, die sich die Mühe machen. In „Die weiße Schlange“ lernt ein Diener die Sprache der Tiere und gewinnt damit Hilfe und Glück."
+  },
+  "continuum": [
+   {
+    "card": "stage-2",
+    "scale": null,
+    "pillar": null,
+    "stage": 2,
+    "en": {
+     "note": "Knowing your dependencies is the first step, and it costs only knowledge.",
+     "text": null
+    },
+    "de": {
+     "note": "Abhängigkeiten zu kennen ist der erste Schritt, der nur Wissen kostet.",
+     "text": null
+    }
+   },
+   {
+    "card": "c-personal-attention-4",
+    "scale": "personal",
+    "pillar": "attention",
+    "stage": 4,
+    "en": {
+     "note": "Your own notes and knowledge system make learning usable for the long run.",
+     "text": "A deliberate information diet and your own notes and knowledge system."
+    },
+    "de": {
+     "note": "Ein eigenes Notiz- und Wissenssystem macht Gelerntes dauerhaft nutzbar.",
+     "text": "Eine bewusste Informationsdiät und dein eigenes Notiz- und Wissenssystem."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM17",
+   "KHM33"
+  ],
+  "weak": []
+ },
+ {
+  "id": "P6",
+  "family": "P",
+  "slug": "p6",
+  "en": {
+   "name": "Builders",
+   "adult": "Cypherpunks write code, makers over talkers",
+   "child": "Doers make things happen",
+   "tooltip": "Cypherpunks do not wait for laws or permission, they build the tools they need. Working systems persuade more than talk about them. In The Elves and the Shoemaker the little helpers make shoes overnight that lift the shoemaker out of poverty."
+  },
+  "de": {
+   "name": "Macher",
+   "adult": "Cypherpunks schreiben Code, Macher statt Redner.",
+   "child": "Wer etwas tut, bringt etwas in Gang.",
+   "tooltip": "Cypherpunks warten nicht auf Gesetze oder Erlaubnis, sie bauen die Werkzeuge, die sie brauchen. Funktionierende Systeme überzeugen mehr als Reden darüber. In „Die Wichtelmänner“ fertigen die kleinen Helfer über Nacht Schuhe, die den Schuster aus der Armut holen."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-data-4",
+    "scale": "personal",
+    "pillar": "data",
+    "stage": 4,
+    "en": {
+     "note": "Self-hosted services mean building yourself instead of only consuming.",
+     "text": "Your own backups and self-hosted services, including generating your own wallet seed."
+    },
+    "de": {
+     "note": "Selbst betriebene Dienste heißen, selbst zu bauen statt nur zu nutzen.",
+     "text": "Eigene Backups und selbst gehostete Dienste, bis hin zur selbst erzeugten Wallet-Seed."
+    }
+   },
+   {
+    "card": "c-personal-energy-4",
+    "scale": "personal",
+    "pillar": "energy",
+    "stage": 4,
+    "en": {
+     "note": "Your own hardware and power supply are independence you have built.",
+     "text": "Solar panels and battery storage for the essentials; your services run on your own hardware."
+    },
+    "de": {
+     "note": "Eigene Hardware und eigene Stromversorgung sind gebaute Unabhängigkeit.",
+     "text": "Solarmodule und Batteriespeicher für das Nötigste; deine Dienste laufen auf eigener Hardware."
+    }
+   }
+  ],
+  "lead": [
+   "KHM39"
+  ],
+  "supporting": [
+   "KHM124"
+  ],
+  "weak": [
+   "KHM23",
+   "KHM129"
+  ]
+ },
+ {
+  "id": "E1",
+  "family": "E",
+  "slug": "e1",
+  "en": {
+   "name": "Honest work rewarded",
+   "adult": "Merit over privilege",
+   "child": "Good work brings good reward",
+   "tooltip": "A fair order rewards what someone achieves, not who they are or whom they know. For that, the pay for honest work must keep its value, otherwise saving is punished. In Mother Holle the diligent daughter is showered with gold for her work."
+  },
+  "de": {
+   "name": "Ehrliche Arbeit wird belohnt",
+   "adult": "Leistung vor Privileg.",
+   "child": "Gute Arbeit bringt guten Lohn.",
+   "tooltip": "Eine gerechte Ordnung belohnt, was jemand leistet, nicht wer er ist oder wen er kennt. Dafür muss der Lohn ehrlicher Arbeit auch seinen Wert behalten, sonst wird Sparen bestraft. In „Frau Holle“ wird die fleißige Tochter für ihre Arbeit mit Gold überschüttet."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-1",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 1,
+    "en": {
+     "note": "When savings shrink through inflation, honest work loses value after the fact.",
+     "text": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation."
+    },
+    "de": {
+     "note": "Wenn Ersparnisse durch Inflation schrumpfen, verliert ehrliche Arbeit nachträglich an Wert.",
+     "text": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+    }
+   }
+  ],
+  "lead": [
+   "KHM24"
+  ],
+  "supporting": [
+   "KHM124",
+   "KHM153",
+   "KHM156"
+  ],
+  "weak": [
+   "KHM13",
+   "KHM63",
+   "KHM106",
+   "KHM169",
+   "KHM188"
+  ]
+ },
+ {
+  "id": "E2",
+  "family": "E",
+  "slug": "e2",
+  "en": {
+   "name": "Envy and imitation",
+   "adult": "Copying the outcome without the effort fails",
+   "child": "Wanting what others have is not enough",
+   "tooltip": "Envy sees only the outcome, not the path to it. Whoever imitates others' success without adopting their work and attitude usually reaps the opposite. In Mother Holle the lazy sister also jumps into the well but will not work, and returns covered in pitch."
+  },
+  "de": {
+   "name": "Neid und Nachahmung",
+   "adult": "Das Ergebnis ohne die Mühe zu kopieren, scheitert.",
+   "child": "Haben wollen, was andere haben, reicht nicht.",
+   "tooltip": "Neid sieht nur das Ergebnis, nicht den Weg dorthin. Wer den Erfolg anderer nachahmt, ohne ihre Arbeit und Haltung zu übernehmen, erntet meist das Gegenteil. In „Frau Holle“ springt die faule Schwester ebenfalls in den Brunnen, will aber nicht arbeiten und kehrt mit Pech bedeckt zurück."
+  },
+  "continuum": [],
+  "lead": [
+   "KHM24"
+  ],
+  "supporting": [
+   "KHM87",
+   "KHM97",
+   "KHM146"
+  ],
+  "weak": [
+   "KHM13",
+   "KHM147",
+   "KL5"
+  ]
+ },
+ {
+  "id": "E3",
+  "family": "E",
+  "slug": "e3",
+  "en": {
+   "name": "Stewardship",
+   "adult": "Care across generations",
+   "child": "Treat the old the way you want to be treated",
+   "tooltip": "Stewardship means caring for values, knowledge and people so that they can be handed on. Whoever thinks only of their own time uses up what belongs to others. In The Old Man and His Grandson the child carves a trough for his parents and shows them how they treat the grandfather."
+  },
+  "de": {
+   "name": "Verantwortung über Generationen",
+   "adult": "Fürsorge über Generationen hinweg.",
+   "child": "Behandle die Alten so, wie du selbst behandelt werden willst.",
+   "tooltip": "Verantwortung über Generationen heißt, Werte, Wissen und Fürsorge so zu pflegen, dass sie weitergegeben werden können. Wer nur an die eigene Zeit denkt, verbraucht, was anderen zusteht. In „Der alte Großvater und der Enkel“ schnitzt das Kind einen Trog für die Eltern und zeigt ihnen, wie sie den Großvater behandeln."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-money-5",
+    "scale": "personal",
+    "pillar": "money",
+    "stage": 5,
+    "en": {
+     "note": "A planned inheritance is care that reaches beyond your own life.",
+     "text": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node."
+    },
+    "de": {
+     "note": "Ein geplantes Erbe ist Fürsorge, die über das eigene Leben hinausreicht.",
+     "text": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+    }
+   },
+   {
+    "card": "c-enterprise-health-5",
+    "scale": "enterprise",
+    "pillar": "health",
+    "stage": 5,
+    "en": {
+     "note": "Succession plans make sure skill reaches the next generation.",
+     "text": "Succession plans, cross-skilling and distributed expertise."
+    },
+    "de": {
+     "note": "Nachfolgepläne sichern, dass Können die nächste Generation erreicht.",
+     "text": "Nachfolgepläne, Cross-Skilling und verteiltes Fachwissen."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM78"
+  ],
+  "weak": [
+   "KHM48",
+   "KHM145"
+  ]
+ },
+ {
+  "id": "E4",
+  "family": "E",
+  "slug": "e4",
+  "en": {
+   "name": "Skin in the game",
+   "adult": "Consequences fall on those who act",
+   "child": "What you do comes back to you",
+   "tooltip": "Those who decide should also bear the consequences, otherwise risks are shifted onto others. This link between action and liability makes decisions more honest and more careful. In The Nail a merchant skips having a missing horseshoe nail replaced and loses his horse in the end."
+  },
+  "de": {
+   "name": "Eigenes Risiko tragen (Skin in the Game)",
+   "adult": "Die Folgen treffen die, die handeln.",
+   "child": "Was du tust, kommt zu dir zurück.",
+   "tooltip": "Wer entscheidet, soll auch die Folgen tragen, sonst werden Risiken auf andere abgewälzt. Diese Verbindung von Handeln und Haftung macht Entscheidungen ehrlicher und vorsichtiger. In „Der Nagel“ spart ein Kaufmann sich die Mühe, einen fehlenden Hufnagel ersetzen zu lassen, und verliert am Ende sein Pferd."
+  },
+  "continuum": [
+   {
+    "card": "c-personal-health-7",
+    "scale": "personal",
+    "pillar": "health",
+    "stage": 7,
+    "en": {
+     "note": "Taking responsibility for your own health means bearing its consequences yourself.",
+     "text": "High personal health agency: the medical system treats illness, you take care of health."
+    },
+    "de": {
+     "note": "Wer die Verantwortung für die eigene Gesundheit übernimmt, trägt auch die Folgen selbst.",
+     "text": "Hohe Eigenverantwortung für deine Gesundheit: Das medizinische System behandelt Krankheit, um die Gesundheit kümmerst du dich."
+    }
+   }
+  ],
+  "lead": [],
+  "supporting": [
+   "KHM1",
+   "KHM29",
+   "KHM184"
+  ],
+  "weak": [
+   "KHM3",
+   "KHM52"
+  ]
+ }
+]

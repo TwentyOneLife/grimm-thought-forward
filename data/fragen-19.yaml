@@ -1,0 +1,687 @@
+# Gesprächsfragen zu 19 starken Märchen (ohne KHM 15), je eine Frage pro Altersstufe.
+
+# KHM 2 Katze und Maus in Gesellschaft
+- id: khm2-klein
+  tale: "2"
+  age: klein
+  concepts: [C2]
+  de:
+    question: "Wo würdest du deinen Schatz verstecken?"
+    answer: "Am besten an einem Ort, den du selbst kennst und selbst anschauen kannst. Die Maus hat den Fetttopf der Katze anvertraut, und die Katze hat ihn heimlich leer gegessen. Wer seinen Schatz selbst hütet, merkt sofort, wenn etwas fehlt."
+  en:
+    question: "Where would you hide your treasure?"
+    answer: "Somewhere you know yourself and can go and look. The mouse trusted the cat with the pot of fat, and the cat secretly licked it clean. If you keep your own treasure, you notice right away when something is missing."
+  related: [khm36-klein]
+
+- id: khm2-kind
+  tale: "2"
+  age: kind
+  concepts: [C2, V1]
+  de:
+    question: "Die Katze nennt die Paten „Hautab“, „Halbaus“ und „Ganzaus“. Warum fragt die Maus nicht nach, und was hätte sie tun können?"
+    answer: "Die Namen klingen seltsam, und die Maus wundert sich auch. Aber sie vertraut der Katze, weil sie doch zusammenwohnen. Sie hätte einfach selbst zur Kirche gehen und in den Topf schauen können, bevor der Winter kam."
+  en:
+    question: "The cat names the godchildren Top-Off, Half-Gone and All-Gone. Why doesn't the mouse ask more questions, and what could she have done?"
+    answer: "The names are strange, and the mouse does wonder about them. But she trusts the cat because they live together. She could simply have gone to the church herself and looked into the pot before winter came."
+  related: [khm26-kind]
+
+- id: khm2-gross
+  tale: "2"
+  age: gross
+  concepts: [C2, M7, V1]
+  de:
+    question: "Die Maus spart klug für den Winter und verliert trotzdem alles. Was sagt das über Ersparnisse, die bei jemand anderem liegen?"
+    answer: "Die Maus macht das Richtige, sie legt für schlechte Zeiten zurück. Ihr Fehler liegt nicht im Sparen, sondern darin, wer den Topf verwahrt und dass sie nie nachsieht. Bei jedem Verwahrer, ob Bank, Börse oder Freund, besteht das Risiko, dass er verliert, verleiht oder verbraucht, was ihm anvertraut wurde. Bei Bitcoin heißt die Antwort darauf „nicht deine Schlüssel, nicht deine Coins“, und dazu gehört, den eigenen Bestand selbst prüfen zu können. Das Märchen zeigt auch die unbequeme Seite: Wer zu spät nachfragt, hat oft nur noch die Erklärung, nicht mehr das Fett."
+  en:
+    question: "The mouse saves wisely for winter and still loses everything. What does that say about savings held by someone else?"
+    answer: "The mouse does the right thing, she puts something aside for hard times. Her mistake is not saving, it is who holds the pot and the fact that she never checks. Any custodian, whether a bank, an exchange or a friend, can lose, lend out or use up what was entrusted to it. In Bitcoin the answer is „not your keys, not your coins“, along with being able to verify your own balance. The tale also shows the uncomfortable part: if you ask too late, all you get is an explanation, not the fat."
+  related: [khm36-gross]
+
+# KHM 5 Der Wolf und die sieben jungen Geißlein
+- id: khm5-klein
+  tale: "5"
+  age: klein
+  concepts: [V4]
+  de:
+    question: "Wie kannst du erkennen, ob es wirklich Mama ist?"
+    answer: "Die Geißlein haben auf die Stimme und auf die Pfote geachtet, aber der Wolf hat beides nachgemacht. Man kann mehr als eine Sache prüfen, zum Beispiel ein Wort, das nur ihr kennt. Und wenn du unsicher bist, bleibt die Tür einfach zu."
+  en:
+    question: "How can you tell it is really Mama?"
+    answer: "The little goats listened to the voice and looked at the paw, but the wolf copied both. You can check more than one thing, like a word only the two of you know. And if you are not sure, the door just stays shut."
+  related: [khm26-klein]
+
+- id: khm5-kind
+  tale: "5"
+  age: kind
+  concepts: [V1, V4]
+  de:
+    question: "Der Wolf frisst Kreide und färbt seine Pfote mit Mehl weiß. Warum klappt sein Trick beim dritten Mal?"
+    answer: "Die Geißlein haben gelernt, auf zwei Dinge zu achten, aber der Wolf hat gelernt, genau diese zwei Dinge zu fälschen. Wer immer nur dasselbe prüft, kann irgendwann ausgetrickst werden. Besser ist es, etwas zu prüfen, das ein Fremder gar nicht wissen kann."
+  en:
+    question: "The wolf eats chalk and dusts his paw white with flour. Why does his trick work the third time?"
+    answer: "The goats learned to check two things, but the wolf learned to fake exactly those two things. If you always check the same thing, someone can figure out how to fool you. It is better to check something a stranger simply cannot know."
+  related: [khm187-kind]
+
+- id: khm5-gross
+  tale: "5"
+  age: gross
+  concepts: [V4, V1]
+  de:
+    question: "Der Wolf knackt nicht die Tür, sondern die Geißlein. Wo begegnet uns dieser Angriff heute?"
+    answer: "Die Tür ist stark, der Schwachpunkt sind die Menschen dahinter. Phishing-Mails, gefälschte Anrufe vom „Support“ oder Nachrichten, die wie die eigene Bank klingen, arbeiten genau so: Sie fälschen die Merkmale, auf die wir achten. Der Wolf lernt sogar aus jeder Ablehnung und verbessert seine Tarnung. Die Antwort ist ein Prüfweg, den der Angreifer nicht kopieren kann, etwa ein Rückruf über eine bekannte Nummer oder bei Bitcoin das Vergleichen einer Adresse auf dem Gerät selbst statt auf dem Bildschirm."
+  en:
+    question: "The wolf doesn't break the door, he breaks the goats. Where do we meet this kind of attack today?"
+    answer: "The door is strong, the weak point is the people behind it. Phishing emails, fake calls from „support“ or messages that sound like your own bank work exactly this way: they fake the signals we have learned to trust. The wolf even learns from every rejection and improves his disguise. The answer is a check the attacker cannot copy, such as calling back on a number you already know or, with Bitcoin, confirming an address on the hardware device itself rather than on the screen."
+  related: [khm26-gross]
+
+# KHM 19 Von dem Fischer und seiner Frau
+- id: khm19-klein
+  tale: "19"
+  age: klein
+  concepts: [M9]
+  de:
+    question: "Ilsebill wünscht sich immer mehr. Wie fühlt sie sich, wenn sie etwas Neues bekommt?"
+    answer: "Sie freut sich nur ganz kurz, und dann will sie schon wieder etwas Größeres. Am Ende sitzt sie wieder in ihrer alten Hütte. Manchmal macht es froher, sich über das zu freuen, was man schon hat."
+  en:
+    question: "Ilsebill keeps wishing for more. How does she feel when she gets something new?"
+    answer: "She is happy for just a moment, and then she already wants something bigger. In the end she is back in her old hut. Sometimes we are happier when we enjoy what we already have."
+
+- id: khm19-kind
+  tale: "19"
+  age: kind
+  concepts: [M9]
+  de:
+    question: "Wann ist genug genug?"
+    answer: "Für den Fischer war die kleine Hütte schon genug, für seine Frau war nicht einmal das Schloss genug. Genug ist, wenn man gut leben kann und nicht ständig an das Nächste denkt. Wer nie aufhört zu wollen, kann am Ende alles verlieren."
+  en:
+    question: "When is enough enough?"
+    answer: "For the fisherman, the little hut was already enough, but for his wife even the palace was not enough. Enough is when you can live well without always thinking about the next thing. Someone who never stops wanting can lose everything in the end."
+  related: [khm142-kind]
+
+- id: khm19-gross
+  tale: "19"
+  age: gross
+  concepts: [M9, M2]
+  de:
+    question: "Der Butt scheint jeden Wunsch kostenlos zu erfüllen. Warum endet die Geschichte trotzdem in der Hütte?"
+    answer: "Was nichts kostet, wird ohne Maß verlangt, und genau das passiert hier. Jeder Wunsch kommt aus einer Quelle, die Ilsebill weder versteht noch kontrolliert, und mit jedem Wunsch wird das Meer dunkler. Ein Wohlstand, der nur auf der Gunst eines anderen beruht, kann ebenso schnell verschwinden, wie er gekommen ist. Man kann das auf Geld übertragen, das ohne Kosten geschaffen wird: Es fühlt sich wie Reichtum an, bis jemand die Quelle schließt. Bleibend ist nur, was man selbst erarbeitet und selbst hält."
+  en:
+    question: "The flounder seems to grant every wish for free. Why does the story still end in the hut?"
+    answer: "What costs nothing gets demanded without limit, and that is exactly what happens here. Every wish comes from a source Ilsebill neither understands nor controls, and with each wish the sea turns darker. Wealth that rests only on someone else's favour can vanish as fast as it arrived. You can carry this over to money created at no cost: it feels like riches until someone closes the tap. What lasts is what you earn and hold yourself."
+  related: [khm103-gross, khm36-gross]
+
+# KHM 21 Aschenputtel
+- id: khm21-klein
+  tale: "21"
+  age: klein
+  concepts: [S4]
+  de:
+    question: "Wer hilft Aschenputtel, die Linsen aus der Asche zu lesen?"
+    answer: "Die Tauben und alle Vögel unter dem Himmel kommen und picken mit ihr. Allein hätte sie es nie geschafft. Gute Freunde helfen, wenn eine Aufgabe zu groß ist."
+  en:
+    question: "Who helps Cinderella pick the lentils out of the ashes?"
+    answer: "The doves and all the birds under the sky come and peck along with her. She could never have done it alone. Good friends help when a job is too big."
+  related: [khm27-klein]
+
+- id: khm21-kind
+  tale: "21"
+  age: kind
+  concepts: [V2, V1]
+  de:
+    question: "Warum konnten die Schwestern den Schuh nicht tragen?"
+    answer: "Der Schuh passte nur an Aschenputtels Fuß. Die Schwestern haben sich Zeh und Ferse abgeschnitten, um so zu tun, als ob, aber die Tauben riefen: „Blut ist im Schuck!“ Eine Fälschung sieht vielleicht kurz echt aus, doch wer genau hinschaut, merkt es."
+  en:
+    question: "Why couldn't the sisters wear the shoe?"
+    answer: "The shoe fit only Cinderella's foot. The sisters cut off a toe and a heel to pretend, but the doves called out that there was blood in the shoe. A fake might look real for a moment, but anyone who looks closely will notice."
+  related: [khm187-kind]
+
+- id: khm21-gross
+  tale: "21"
+  age: gross
+  concepts: [V2, S7, V1]
+  de:
+    question: "Die Stiefmutter stellt unmögliche Bedingungen, und der Schuh lässt sich nur mit Blut fälschen. Was erzählt die Geschichte über Zugang und Echtheit?"
+    answer: "Zwei Ideen stecken hier zusammen. Die Stiefmutter ist ein Türsteher, der Aschenputtel immer neue Hürden stellt und sie trotzdem nicht gehen lässt, der Weg zum Fest führt am Ende an ihr vorbei. Der Schuh dagegen ist ein Beweis, der nur zum echten Besitzer passt, und Fälschen geht nur mit Schmerzen und fliegt trotzdem auf. Gute Systeme verbinden beides: Jeder darf teilnehmen, ohne um Erlaubnis zu fragen, aber jede Behauptung lässt sich prüfen. Bei Bitcoin ist es die Signatur, die nur mit dem richtigen Schlüssel passt, egal wer man ist oder wer einen nicht dabeihaben will."
+  en:
+    question: "The stepmother sets impossible conditions, and the shoe can only be faked with blood. What does the story say about access and authenticity?"
+    answer: "Two ideas sit side by side here. The stepmother is a gatekeeper who keeps raising the bar and still won't let Cinderella go, and in the end the way to the ball simply goes around her. The shoe, on the other hand, is a proof that fits only the true owner, and faking it costs blood and still gets caught. Good systems combine both: anyone can take part without asking permission, but every claim can be checked. In Bitcoin that is the signature, which only fits with the right key, no matter who you are or who would rather keep you out."
+  related: [khm187-gross]
+
+# KHM 24 Frau Holle
+- id: khm24-klein
+  tale: "24"
+  age: klein
+  concepts: [E1]
+  de:
+    question: "Was tut Goldmarie, als das Brot im Ofen ruft: „Zieh mich raus“?"
+    answer: "Sie holt das Brot sofort heraus, und genauso schüttelt sie den Apfelbaum und die Betten. Sie hilft gern und arbeitet fleißig. Deshalb regnet es am Ende Gold auf sie."
+  en:
+    question: "What does Goldmarie do when the bread in the oven calls out to be taken out?"
+    answer: "She takes the bread out right away, and she shakes the apple tree and the feather beds too. She helps gladly and works hard. That is why gold rains down on her at the end."
+
+- id: khm24-kind
+  tale: "24"
+  age: kind
+  concepts: [M6, E2]
+  de:
+    question: "Warum bekam Pechmarie Pech statt Gold?"
+    answer: "Pechmarie wollte das Gold, aber nicht die Arbeit. Sie ist denselben Weg gegangen wie ihre Schwester, hat aber das Brot liegen lassen und die Betten nicht geschüttelt. Echter Lohn kommt von echter Mühe, nicht vom Nachmachen."
+  en:
+    question: "Why did Pechmarie get pitch instead of gold?"
+    answer: "Pechmarie wanted the gold but not the work. She walked the same path as her sister, but she left the bread in the oven and didn't shake the beds. Real reward comes from real effort, not from copying."
+  related: [khm55-kind]
+
+- id: khm24-gross
+  tale: "24"
+  age: gross
+  concepts: [M6, E1, E2]
+  de:
+    question: "Pechmarie kopiert den Weg ihrer Schwester bis ins Detail und wird trotzdem nicht belohnt. Was macht echten Wert aus?"
+    answer: "Frau Holle belohnt nicht den Brunnen und nicht das Tor, sondern die Arbeit dazwischen, und die lässt sich nicht vortäuschen. Wert, der in echten Kosten verankert ist, kann man nicht durch Nachahmung erschleichen. Bei Bitcoin heißt das Prinzip Proof of Work: Neue Blöcke gelten nur, wenn nachweisbar echte Energie aufgewendet wurde, und jeder kann das prüfen. Abkürzungen fallen auf, wie das Pech, das an Pechmarie kleben bleibt."
+  en:
+    question: "Pechmarie copies her sister's path down to the last detail and still isn't rewarded. What makes value real?"
+    answer: "Mother Holle doesn't reward the well or the gate, she rewards the work in between, and that can't be faked. Value anchored in real cost can't be gained by imitation. In Bitcoin the principle is called proof of work: new blocks only count if real energy was demonstrably spent, and anyone can check it. Shortcuts show, like the pitch that sticks to Pechmarie."
+  related: [khm55-gross]
+
+# KHM 26 Rotkäppchen
+- id: khm26-klein
+  tale: "26"
+  age: klein
+  concepts: [V1]
+  de:
+    question: "Was sah an der Großmutter komisch aus?"
+    answer: "Ihre Ohren waren so groß, ihre Augen so groß, ihre Hände so groß und ihr Maul so schrecklich groß. Rotkäppchen hat gemerkt, dass etwas nicht stimmt. Wenn dir etwas komisch vorkommt, darfst du darauf hören."
+  en:
+    question: "What looked strange about Grandma?"
+    answer: "Her ears were so big, her eyes were so big, her hands were so big and her mouth was terribly big. Little Red Riding Hood noticed something was wrong. When something feels strange to you, it is okay to listen to that feeling."
+  related: [khm5-klein]
+
+- id: khm26-kind
+  tale: "26"
+  age: kind
+  concepts: [V4, V1]
+  de:
+    question: "Der Wolf ist freundlich und zeigt Rotkäppchen schöne Blumen. Warum ist das trotzdem gefährlich?"
+    answer: "Freundlich sein heißt noch nicht, dass jemand es gut meint. Der Wolf wollte Rotkäppchen nur vom Weg locken, damit er zuerst bei der Großmutter ist. Wer etwas von dir will und dir dafür schmeichelt, den darfst du ruhig fragen, warum."
+  en:
+    question: "The wolf is friendly and shows Little Red Riding Hood pretty flowers. Why is that still dangerous?"
+    answer: "Being friendly doesn't mean someone means well. The wolf only wanted to lure her off the path so he could reach Grandma first. If someone flatters you while wanting something from you, it's fine to ask why."
+  related: [khm2-kind]
+
+- id: khm26-gross
+  tale: "26"
+  age: gross
+  concepts: [V1, V4]
+  de:
+    question: "Rotkäppchen bemerkt alle Unstimmigkeiten und geht trotzdem ans Bett. Warum reicht Bemerken allein nicht?"
+    answer: "Die berühmten Fragen zeigen, dass Rotkäppchen sehr wohl prüft, sie zieht nur keine Konsequenz daraus. Jede Antwort des Wolfs klingt plausibel genug, um den nächsten Schritt zu machen. Genau so arbeiten gute Betrugsversuche: Sie liefern auf jeden Zweifel eine beruhigende Erklärung. „Vertraue nicht, prüfe nach“ heißt deshalb auch, vorher festzulegen, ab wann man abbricht, und nicht derjenigen Quelle die Prüfung zu überlassen, die man gerade prüft."
+  en:
+    question: "Little Red Riding Hood notices every inconsistency and still walks up to the bed. Why isn't noticing enough?"
+    answer: "The famous questions show that she does check, she just doesn't act on what she finds. Each answer from the wolf sounds plausible enough to take the next step. Good scams work exactly like this: they offer a soothing explanation for every doubt. „Don't trust, verify“ also means deciding in advance when you will walk away, and never letting the source you are checking do the checking for you."
+  related: [khm5-gross]
+
+# KHM 27 Die Bremer Stadtmusikanten
+- id: khm27-klein
+  tale: "27"
+  age: klein
+  concepts: [S4]
+  de:
+    question: "Was können Freunde zusammen, was einer allein nicht kann?"
+    answer: "Esel, Hund, Katze und Hahn stellen sich aufeinander und machen gemeinsam Musik. Zusammen sind sie so groß und so laut, dass die Räuber davonlaufen. Jeder allein wäre zu klein gewesen."
+  en:
+    question: "What can friends do that one alone can't?"
+    answer: "The donkey, dog, cat and rooster climb on top of each other and make music together. Together they are so big and so loud that the robbers run away. Each one alone would have been too small."
+  related: [khm21-klein, khm71-klein]
+
+- id: khm27-kind
+  tale: "27"
+  age: kind
+  concepts: [S2, S4]
+  de:
+    question: "Der Esel sagt: „Etwas Besseres als den Tod findest du überall.“ Warum gehen die Tiere weg, statt bei ihren Herren zu bleiben?"
+    answer: "Ihre Herren wollten sie nicht mehr, weil sie alt geworden waren. Statt zu betteln, sind die Tiere losgezogen und haben sich gegenseitig gefunden. Wenn man irgendwo nicht gewollt ist, kann man mutig sein und etwas Neues anfangen."
+  en:
+    question: "The donkey says you can find something better than death anywhere. Why do the animals leave instead of staying with their masters?"
+    answer: "Their masters didn't want them anymore because they had grown old. Instead of begging, the animals set off and found each other. If you are not wanted somewhere, you can be brave and start something new."
+
+- id: khm27-gross
+  tale: "27"
+  age: gross
+  concepts: [S2, S4]
+  de:
+    question: "Die vier Tiere kommen nie in Bremen an und bleiben trotzdem. Was lehrt das über Ausstieg und Neuanfang?"
+    answer: "Der Plan war Bremen, also ein bestehendes System, in dem man sich wieder anstellen wollte. Gefunden haben sie etwas Besseres, ein eigenes Haus, gebaut aus der Zusammenarbeit von Fremden, die sich freiwillig gewählt haben. Ausstieg heißt nicht Rückzug, sondern das Ende des Bittens. Viele Menschen, die sich mit eigenem Geld, eigener Infrastruktur oder freier Software befassen, kennen diesen Weg: Man verlässt, was einen ausgemustert hat, und merkt unterwegs, dass das Ziel gar nicht mehr nötig ist."
+  en:
+    question: "The four animals never reach Bremen, yet they stay. What does that teach about exit and new beginnings?"
+    answer: "The plan was Bremen, an existing system where they hoped to find a place again. What they found was better: a house of their own, built by strangers who chose to work together. Exit doesn't mean retreat, it means you stop asking for permission. Many people who turn to holding their own money, running their own infrastructure or using free software know this path: you leave what discarded you and discover on the way that the original destination no longer matters."
+  related: [khm71-gross]
+
+# KHM 28 Der singende Knochen
+- id: khm28-klein
+  tale: "28"
+  age: klein
+  concepts: [V7]
+  de:
+    question: "Was macht das kleine Horn, als der Hirte hineinbläst?"
+    answer: "Es fängt an zu singen und erzählt, was wirklich passiert ist. So erfahren alle die Wahrheit, auch wenn es lange gedauert hat. Die Wahrheit findet ihren Weg."
+  en:
+    question: "What does the little horn do when the shepherd blows into it?"
+    answer: "It starts to sing and tells what really happened. That way everyone learns the truth, even though it took a long time. The truth finds its way out."
+
+- id: khm28-kind
+  tale: "28"
+  age: kind
+  concepts: [V7]
+  de:
+    question: "Kann man eine Lüge für immer verstecken?"
+    answer: "Der ältere Bruder hat gelogen und so getan, als hätte er das Wildschwein besiegt. Viele Jahre hat niemand etwas gemerkt, aber dann kam die Wahrheit doch ans Licht. Eine Lüge muss man immer weiter verstecken, die Wahrheit muss nur einmal gefunden werden."
+  en:
+    question: "Can you hide a lie forever?"
+    answer: "The older brother lied and claimed he had killed the wild boar. For many years nobody noticed, but then the truth came out after all. A lie has to be hidden again and again, the truth only has to be found once."
+  related: [khm55-kind]
+
+- id: khm28-gross
+  tale: "28"
+  age: gross
+  concepts: [V7, S6]
+  de:
+    question: "Der Mörder hat alles im Griff, Prinzessin, Ehre und Erzählung. Warum hält das nicht?"
+    answer: "Der ältere Bruder kontrolliert die Geschichte, aber nicht die Spur, die unter der Brücke liegt. Wahrheit, die einmal festgehalten ist, lässt sich nicht dauerhaft zum Schweigen bringen, irgendwann bläst jemand hinein. Öffentliche, unveränderliche Aufzeichnungen wie die Bitcoin-Blockchain funktionieren nach demselben Prinzip: Wer betrügt, muss jede Kopie fälschen, wer prüft, braucht nur eine. Das Märchen ist allerdings auch ehrlich darin, wie lange so etwas dauern kann, und dass die Wahrheit dem Opfer selbst nicht mehr hilft."
+  en:
+    question: "The murderer controls everything, the princess, the honour and the story. Why doesn't it last?"
+    answer: "The older brother controls the story, but not the trace left under the bridge. Truth that has been recorded can't be silenced forever, sooner or later someone blows into it. Public, tamper-evident records like the Bitcoin blockchain rest on the same idea: a cheat has to forge every copy, someone checking needs only one. The tale is also honest about how long this can take, and that the truth no longer helps the victim himself."
+  related: [khm55-gross]
+
+# KHM 36 Tischchen deck dich, Goldesel und Knüppel aus dem Sack
+- id: khm36-klein
+  tale: "36"
+  age: klein
+  concepts: [C2]
+  de:
+    question: "Wer sollte deinen Schatz bewahren?"
+    answer: "Am besten du selbst oder jemand, dem du wirklich lange vertraust. Die Söhne haben ihr Tischchen und ihren Esel über Nacht beim Wirt gelassen, und der hat sie heimlich vertauscht. Was dir wichtig ist, lässt du nicht bei einem Fremden liegen."
+  en:
+    question: "Who should keep your treasure?"
+    answer: "You yourself, or someone you have trusted for a very long time. The sons left their table and their donkey with the innkeeper overnight, and he secretly swapped them. What matters to you shouldn't be left with a stranger."
+  related: [khm2-klein]
+
+- id: khm36-kind
+  tale: "36"
+  age: kind
+  concepts: [C2]
+  de:
+    question: "Die ersten zwei Brüder zeigen dem Wirt stolz ihr Wunder und merken den Tausch erst zu Hause. Was hätten sie anders machen können?"
+    answer: "Sie haben laut gezeigt, was sie Wertvolles haben, und es dann aus den Augen gelassen. Hätten sie es nicht vorgeführt oder vor dem Weggehen genau geprüft, wäre ihnen der Tausch aufgefallen. Der jüngste Bruder hat aus ihrem Fehler gelernt."
+  en:
+    question: "The first two brothers proudly show the innkeeper their wonder and only notice the swap back home. What could they have done differently?"
+    answer: "They showed off what was valuable and then let it out of their sight. If they hadn't shown it off, or had checked it carefully before leaving, they would have noticed the swap. The youngest brother learned from their mistake."
+  related: [khm85-kind]
+
+- id: khm36-gross
+  tale: "36"
+  age: gross
+  concepts: [M2, C2]
+  de:
+    question: "Ein Esel, der auf Befehl Gold spuckt, und ein Wirt, der ihn über Nacht austauscht. Welche zwei Risiken stecken in dieser Szene?"
+    answer: "Das erste Risiko ist der Esel selbst: Gold aus dem Nichts klingt nach Reichtum, aber gäbe es viele solcher Esel, wäre Gold bald nichts mehr wert. Das zweite ist der Wirt, ein Verwahrer, dem man sein Wertvollstes überlässt und der es gegen eine wertlose Kopie tauscht, ohne dass man es merkt. Beides kennt man aus der Geldgeschichte, von der Geldmenge, die beliebig wächst, bis zu Verwahrern, die mehr versprechen, als sie halten. Bei Bitcoin setzt man dem eine feste Menge und die eigene Verwahrung entgegen. Bemerkenswert ist, dass der Wirt erst durch einen Knüppel zur Rückgabe gezwungen wird, im echten Leben gibt es den selten."
+  en:
+    question: "A donkey that spits gold on command, and an innkeeper who swaps it overnight. What two risks hide in this scene?"
+    answer: "The first risk is the donkey itself: gold from nothing sounds like wealth, but if there were many such donkeys, gold would soon be worth nothing. The second is the innkeeper, a custodian trusted with your most valuable thing who swaps it for a worthless copy without you noticing. Both are familiar from monetary history, from a money supply that grows at will to custodians who promise more than they hold. Bitcoin answers with a fixed supply and holding your own keys. Notice that the innkeeper only gives things back because of a magic cudgel, and real life rarely offers one."
+  related: [khm2-gross, khm19-gross, khm103-gross]
+
+# KHM 39 Die Wichtelmänner
+- id: khm39-klein
+  tale: "39"
+  age: klein
+  concepts: [P6]
+  de:
+    question: "Was machen die kleinen Männer in der Nacht?"
+    answer: "Sie nähen ganz schnell und ganz fein die schönsten Schuhe. Am Morgen ist alles fertig, und der Schuster freut sich. Sie helfen, ohne dass jemand danke sagen muss."
+  en:
+    question: "What do the little men do at night?"
+    answer: "They sew the finest shoes, very quickly and very neatly. In the morning everything is finished, and the shoemaker is delighted. They help without anyone needing to thank them."
+
+- id: khm39-kind
+  tale: "39"
+  age: kind
+  concepts: [P3, P6]
+  de:
+    question: "Warum sind die kleinen Männer gegangen?"
+    answer: "Der Schuster und seine Frau haben sie beobachtet und ihnen zum Dank Kleider genäht. Da waren die Männchen fertig mit ihrer Arbeit und brauchten nicht mehr wiederzukommen. Manche Helfer wollen gar nicht bekannt sein, ihre gute Arbeit bleibt trotzdem."
+  en:
+    question: "Why did the little men leave?"
+    answer: "The shoemaker and his wife watched them and sewed them clothes as a thank you. Then the little men were done with their work and didn't need to come back. Some helpers don't want to be known, and their good work stays anyway."
+
+- id: khm39-gross
+  tale: "39"
+  age: gross
+  concepts: [P3, P6]
+  de:
+    question: "Die Wichtel arbeiten unerkannt, und sobald man sie sieht, verschwinden sie. Was hat das mit Satoshi Nakamoto zu tun?"
+    answer: "Bitcoin wurde unter einem Pseudonym veröffentlicht, und der Erfinder hat sich zurückgezogen, als das Projekt bekannter wurde. Wie bei den Wichteln zählt, was gebaut wurde, nicht wer es gebaut hat. Gerade weil niemand dahintersteht, dem man folgen oder den man unter Druck setzen könnte, steht das Werk für sich und muss aus sich selbst heraus überzeugen. Das Märchen zeigt auch, dass Pseudonymität keine Heimlichtuerei ist: Die Arbeit ist sichtbar für jeden, nur die Person bleibt privat."
+  en:
+    question: "The elves work unseen, and as soon as they are spotted, they vanish. What does that have to do with Satoshi Nakamoto?"
+    answer: "Bitcoin was released under a pseudonym, and its creator stepped away as the project grew. As with the elves, what matters is what was built, not who built it. Precisely because there is nobody behind it to follow or to pressure, the work stands on its own and has to convince on its own merits. The tale also shows that pseudonymity isn't secrecy: the work is visible to everyone, only the person stays private."
+
+# KHM 55 Rumpelstilzchen
+- id: khm55-klein
+  tale: "55"
+  age: klein
+  concepts: [C3]
+  de:
+    question: "Wie heißt das kleine Männchen, und warum ist sein Name so wichtig?"
+    answer: "Es heißt Rumpelstilzchen. Solange niemand seinen Namen kannte, hatte es Macht über die Königin. Als sie den Namen wusste, war das Männchen so wütend, dass es verschwunden ist."
+  en:
+    question: "What is the little man's name, and why is his name so important?"
+    answer: "His name is Rumpelstiltskin. As long as nobody knew his name, he had power over the queen. When she knew it, he was so furious that he vanished."
+
+- id: khm55-kind
+  tale: "55"
+  age: kind
+  concepts: [M8, M2]
+  de:
+    question: "Was hat die Königin versprochen, und durfte sie das überhaupt versprechen?"
+    answer: "Sie hat ihr erstes Kind versprochen, damit das Männchen noch einmal Stroh zu Gold spinnt. Aber ein Kind gehört niemandem, man kann es nicht verschenken. Wer heute etwas haben will und dafür etwas verspricht, das ihm nicht gehört, bekommt später großen Ärger."
+  en:
+    question: "What did the queen promise, and was it hers to give?"
+    answer: "She promised her first child so that the little man would spin straw into gold once more. But a child doesn't belong to anyone, you can't give it away. If you want something now and promise something that isn't yours in return, big trouble comes later."
+  related: [khm24-kind, khm28-kind]
+
+- id: khm55-gross
+  tale: "55"
+  age: gross
+  concepts: [M2, M8, V7]
+  de:
+    question: "Die Geschichte beginnt mit einer Prahlerei des Müllers. Wer zahlt am Ende für das Gold aus Stroh?"
+    answer: "Der Müller lügt, der König glaubt es gern und verlangt jede Nacht mehr, und die Tochter muss liefern. Das Gold kommt scheinbar aus dem Nichts, aber der Preis wird nur aufgeschoben und fällt auf die nächste Generation, das Kind. So funktioniert Verschuldung, die heute Wohlstand zeigt und die Rechnung an jene weiterreicht, die noch nicht mitreden können. Gelöst wird das Problem nicht mit noch mehr Gold, sondern indem jemand genau hinsieht und den Namen herausfindet, also die Wahrheit über das Geschäft."
+  en:
+    question: "The story begins with the miller's boast. Who pays for the gold spun from straw in the end?"
+    answer: "The miller lies, the king is happy to believe it and demands more every night, and the daughter has to deliver. The gold seems to come from nothing, but the price is only deferred and falls on the next generation, the child. That is how debt works when it displays wealth today and hands the bill to those who can't yet speak up. The problem isn't solved with more gold, it's solved when someone looks closely and finds out the name, the truth about the deal."
+  related: [khm24-gross, khm28-gross, khm103-gross]
+
+# KHM 71 Sechse kommen durch die ganze Welt
+- id: khm71-klein
+  tale: "71"
+  age: klein
+  concepts: [S4]
+  de:
+    question: "Welcher von den Sechsen wärst du gern?"
+    answer: "Der Starke, der Jäger mit den scharfen Augen, der Bläser, der Läufer oder der mit dem Hut, der alles frieren lässt? Jeder kann etwas anderes richtig gut. Erst zusammen schaffen sie es durch die ganze Welt."
+  en:
+    question: "Which of the six would you be?"
+    answer: "The strong man, the hunter with the sharp eyes, the blower, the runner or the one with the hat who makes everything freeze? Each of them is really good at something different. Only together do they make it through the whole world."
+  related: [khm27-klein]
+
+- id: khm71-kind
+  tale: "71"
+  age: kind
+  concepts: [S5, S4]
+  de:
+    question: "Der König gibt dem Soldaten nur drei Heller und will die Freunde später sogar in einer eisernen Stube einsperren. Ist es gerecht, dass sie am Ende seinen Schatz mitnehmen?"
+    answer: "Der König hat sein Wort gebrochen und hat versucht, die Freunde loszuwerden, statt fair zu sein. Sie nehmen nur so viel, wie der Starke tragen kann, und das hat der König selbst angeboten. Auch ein König muss sich an das halten, was er versprochen hat."
+  en:
+    question: "The king pays the soldier only three pennies and later even tries to lock the friends in an iron room. Is it fair that they carry off his treasure in the end?"
+    answer: "The king broke his word and tried to get rid of the friends instead of being fair. They take only as much as the strong man can carry, and the king offered that himself. Even a king has to keep his promises."
+
+- id: khm71-gross
+  tale: "71"
+  age: gross
+  concepts: [S4, S5, C5]
+  de:
+    question: "Kein einzelner der Sechs könnte den König besiegen, zusammen leeren sie seine Schatzkammer. Was sagt das über Macht und Zusammenarbeit?"
+    answer: "Der König ist stark, weil er bündelt: Soldaten, Geld und Regeln liegen in einer Hand, und er bezahlt den Veteranen mit drei Hellern ab. Die Sechs haben nichts Zentrales, aber jeder bringt eine andere Fähigkeit mit, und gerade diese Vielfalt macht sie schwer angreifbar. Das ist die Idee hinter dezentralen Netzwerken, in denen viele Freiwillige mit verschiedenen Rollen eine Macht ausgleichen, die allein niemand brechen könnte. Das Märchen bleibt dabei ehrlich: Der König bricht sein Wort und versucht, sie zu verbrennen, Macht ohne Grenzen hält sich selten an Abmachungen."
+  en:
+    question: "None of the six could beat the king alone, but together they empty his treasury. What does that say about power and cooperation?"
+    answer: "The king is strong because he concentrates: soldiers, money and rules all sit in one hand, and he pays off a veteran with three pennies. The six have no centre, but each brings a different skill, and that very variety makes them hard to defeat. It is the idea behind decentralised networks, where many volunteers in different roles balance a power that no one could break alone. The tale stays honest here too: the king breaks his word and tries to roast them, and unchecked power rarely keeps its bargains."
+  related: [khm27-gross]
+
+# KHM 83 Hans im Glück
+- id: khm83-klein
+  tale: "83"
+  age: klein
+  concepts: [M10]
+  de:
+    question: "Hans tauscht seinen Goldklumpen gegen ein Pferd. Und dann?"
+    answer: "Dann tauscht er das Pferd gegen eine Kuh, die Kuh gegen ein Schwein, das Schwein gegen eine Gans und die Gans gegen einen Stein. Bei jedem Tausch bekommt er etwas, das weniger wert ist. Am Ende hat er gar nichts mehr, aber er lacht."
+  en:
+    question: "Hans trades his lump of gold for a horse. And then?"
+    answer: "Then he trades the horse for a cow, the cow for a pig, the pig for a goose and the goose for a stone. Every time he gets something worth less. In the end he has nothing at all, but he is laughing."
+
+- id: khm83-kind
+  tale: "83"
+  age: kind
+  concepts: [M10, S2]
+  de:
+    question: "War Hans glücklich oder dumm?"
+    answer: "Vielleicht ein bisschen beides. Er wusste nicht, wie viel sein Gold wert war, und die Leute haben ihn bei jedem Tausch übers Ohr gehauen. Aber er hat sich frei gefühlt, als er nichts mehr tragen musste, und darüber kann man gut streiten."
+  en:
+    question: "Was Hans happy or foolish?"
+    answer: "Maybe a bit of both. He didn't know what his gold was worth, and people tricked him at every trade. But he felt free once he had nothing left to carry, and that is something worth arguing about."
+
+- id: khm83-gross
+  tale: "83"
+  age: gross
+  concepts: [M10, M3, S2]
+  de:
+    question: "Hans gibt sieben Jahre Arbeit Stück für Stück weg und fühlt sich am Ende erleichtert. Ist das Verlust oder Befreiung?"
+    answer: "Man kann die Geschichte als Lehrstück über Werte lesen: Hans weiß nicht, was er hält, und tauscht jedes Mal schlechter, bis vom Lohn nichts bleibt. So fühlt sich auch schleichende Teuerung an, jeder Schritt wirkt klein, und erst am Ende sieht man, was verloren ging. Man kann sie aber auch als Ausstieg lesen, Hans lässt eine Last fallen, die ihm keine Freude gemacht hat. Beide Lesarten sind ehrlich, und vielleicht liegt die Lehre darin, die Freiheit zu wählen, statt sie zufällig zu finden, weil man den Wert seiner Dinge nie gekannt hat."
+  en:
+    question: "Hans gives away seven years of work piece by piece and ends up feeling relieved. Is that loss or liberation?"
+    answer: "You can read the story as a lesson about value: Hans doesn't know what he holds and trades down every time until nothing of his wages remains. Creeping inflation feels the same way, each step seems small, and only at the end do you see what was lost. But you can also read it as an exit, Hans drops a burden that never made him happy. Both readings are honest, and perhaps the lesson is to choose freedom on purpose rather than stumble into it because you never knew what your things were worth."
+
+# KHM 85 Die Goldkinder
+- id: khm85-klein
+  tale: "85"
+  age: klein
+  concepts: [P1]
+  de:
+    question: "Warum ist das schöne Schloss verschwunden?"
+    answer: "Der goldene Fisch hatte gesagt: Erzähl niemandem, woher das Schloss kommt. Die Frau hat so lange gefragt, bis der Mann es verraten hat, und schwupps, war alles weg. Manches Geheimnis darf man für sich behalten."
+  en:
+    question: "Why did the beautiful castle disappear?"
+    answer: "The golden fish had said: don't tell anyone where the castle came from. The wife kept asking until the man gave it away, and poof, everything was gone. Some secrets are fine to keep to yourself."
+  related: [khm130-klein]
+
+- id: khm85-kind
+  tale: "85"
+  age: kind
+  concepts: [P1, C1]
+  de:
+    question: "Der Mann verrät das Geheimnis, weil seine Frau immer weiter fragt. Wie hätte er Nein sagen können?"
+    answer: "Er hätte freundlich sagen können: „Das bleibt mein Geheimnis, aber wir sind trotzdem glücklich.“ Ein Geheimnis zu haben heißt nicht, jemanden anzulügen. Man darf manches für sich behalten, auch wenn andere neugierig sind."
+  en:
+    question: "The man gives away the secret because his wife keeps asking. How could he have said no?"
+    answer: "He could have said kindly: „That stays my secret, but we can still be happy.“ Having a secret doesn't mean lying to someone. You are allowed to keep some things to yourself, even when others are curious."
+  related: [khm36-kind]
+
+- id: khm85-gross
+  tale: "85"
+  age: gross
+  concepts: [P1, C1]
+  de:
+    question: "Das Glück des Fischers verschwindet jedes Mal, wenn er die Quelle preisgibt. Warum kann Verschwiegenheit über Vermögen klug sein?"
+    answer: "Im Märchen ist es Zauber, im echten Leben ist es schlichter: Wer weiß, was du hast und wo es liegt, kann es begehren, verlangen oder nehmen. Privatsphäre ist deshalb kein Versteckspiel, sondern Schutz, gerade bei Werten, die man selbst verwahrt. Bei Bitcoin gilt das doppelt, denn eine Adresse, die einmal mit einem Namen verknüpft ist, macht den Bestand für jeden sichtbar. Der Fischer verliert nicht durch Feinde, sondern durch Nähe und Neugier, und genau dort beginnen viele Lecks."
+  en:
+    question: "The fisherman's fortune vanishes every time he reveals its source. Why can discretion about wealth be wise?"
+    answer: "In the tale it's magic, in real life it's simpler: whoever knows what you have and where it is can envy it, demand it or take it. Privacy is therefore not a hiding game but protection, especially for value you hold yourself. With Bitcoin this matters twice over, because an address once linked to a name makes its balance visible to anyone. The fisherman doesn't lose to enemies but to closeness and curiosity, which is where many leaks begin."
+  related: [khm130-gross, khm191-gross]
+
+# KHM 103 Der süße Brei
+- id: khm103-klein
+  tale: "103"
+  age: klein
+  concepts: [M1, M2]
+  de:
+    question: "Was passiert, wenn das Töpfchen nicht aufhört?"
+    answer: "Der Brei kocht immer weiter, über den Topf, durch die Küche, in die Straße und durch die ganze Stadt. Am Anfang ist süßer Brei etwas Schönes, aber zu viel davon wird zum Problem. Erst als das Mädchen „Töpfchen, steh!“ ruft, hört es auf."
+  en:
+    question: "What happens when the pot can't stop?"
+    answer: "The porridge keeps cooking, over the pot, through the kitchen, into the street and through the whole town. At first sweet porridge is a lovely thing, but too much of it becomes a problem. Only when the girl calls „Stop, little pot!“ does it stop."
+
+- id: khm103-kind
+  tale: "103"
+  age: kind
+  concepts: [C4]
+  de:
+    question: "Die Mutter weiß nicht mehr, wie man das Töpfchen anhält. Wie kann man sich ein wichtiges Wort gut merken?"
+    answer: "Man kann es oft wiederholen, aufschreiben und gut verstecken oder es jemandem sagen, dem man ganz fest vertraut. Die Mutter hat nur das Anfangswort gekannt, aber nicht das Stoppwort. Wer etwas anfängt, sollte auch wissen, wie man es wieder anhält."
+  en:
+    question: "The mother doesn't know how to stop the pot. How can you remember an important word?"
+    answer: "You can say it over and over, write it down and hide it well, or tell someone you trust completely. The mother knew only the starting word, not the stopping word. If you start something, you should also know how to stop it."
+  related: [khm142-kind]
+
+- id: khm103-gross
+  tale: "103"
+  age: gross
+  concepts: [M2, M3, M1]
+  de:
+    question: "Ein Topf, der ohne Ende kocht, rettet erst vor dem Hunger und überschwemmt dann die Stadt. Was sagt das über Geld, das sich unbegrenzt vermehren lässt?"
+    answer: "Am Anfang ist der Topf ein Segen, er beendet den Hunger. Zum Problem wird er erst, als die Menge nicht mehr an den Bedarf gebunden ist und niemand den Stopp zuverlässig beherrscht. Geld, das ohne Grenze geschaffen werden kann, verhält sich ähnlich: Jede zusätzliche Einheit macht die vorhandenen weniger wert, bis die Teuerung bei allen ankommt, wie der Brei vor jeder Haustür. Bitcoin setzt hier auf eine feste Obergrenze von 21 Millionen, die nicht an das Gedächtnis oder den guten Willen einer einzelnen Person gebunden ist."
+  en:
+    question: "A pot that never stops cooking first saves a family from hunger, then floods the town. What does that say about money that can be multiplied without limit?"
+    answer: "At first the pot is a blessing, it ends the hunger. It only becomes a problem once the amount is no longer tied to need and nobody can reliably stop it. Money that can be created without limit behaves much the same: every extra unit makes the existing ones worth less, until inflation reaches everyone, like porridge at every front door. Bitcoin answers with a fixed cap of 21 million that doesn't depend on any one person's memory or good will."
+  related: [khm19-gross, khm36-gross, khm55-gross]
+
+# KHM 130 Einäuglein, Zweiäuglein und Dreiäuglein
+- id: khm130-klein
+  tale: "130"
+  age: klein
+  concepts: [P1]
+  de:
+    question: "Was ruft Zweiäuglein, damit das Tischlein kommt, und warum verrät sie es ihren Schwestern nicht?"
+    answer: "Sie sagt: „Zicklein, meck, Tischlein, deck!“, und schon steht leckeres Essen da. Ihre Schwestern waren gemein zu ihr und hätten ihr das Tischlein wegnehmen wollen. Darum war es gut, dass sie ihr Geheimnis für sich behalten hat."
+  en:
+    question: "What does Two-Eyes say to make the little table appear, and why doesn't she tell her sisters?"
+    answer: "She says a little rhyme to her goat, and a table full of good food appears. Her sisters were mean to her and would have wanted to take the table away. So it was good that she kept her secret to herself."
+  related: [khm85-klein]
+
+- id: khm130-kind
+  tale: "130"
+  age: kind
+  concepts: [C1, C3]
+  de:
+    question: "Warum konnte nur Zweiäuglein die Äpfel pflücken?"
+    answer: "Der Baum ist aus dem Geschenk gewachsen, das ihr gehörte, deshalb gibt er seine goldenen Äpfel nur ihr. Die Schwestern wollten zugreifen, aber die Zweige sind immer weggeschnellt. Was wirklich dir gehört, kann dir niemand einfach wegnehmen."
+  en:
+    question: "Why could only Two-Eyes pick the apples?"
+    answer: "The tree grew from a gift that belonged to her, so it gives its golden apples only to her. The sisters tried to grab them, but the branches always sprang away. What truly belongs to you, nobody can simply take."
+  related: [khm142-kind]
+
+- id: khm130-gross
+  tale: "130"
+  age: gross
+  concepts: [P1, C1, C3]
+  de:
+    question: "Die Schwestern singen Zweiäuglein in den Schlaf, um sie zu beobachten, und am Ende gibt der Baum trotzdem nur ihr. Was trennt Überwachung von Besitz?"
+    answer: "Die Schwestern schaffen es, das Geheimnis auszuspähen, und die Mutter tötet daraufhin die Ziege, Überwachung führt hier direkt zur Wegnahme. Doch der Baum, der danach wächst, lässt sich nicht beschlagnahmen, er antwortet nur seiner Besitzerin. Das ist eine schöne Beschreibung von Selbstverwahrung mit einem privaten Schlüssel: Andere können sehen, dass es den Schatz gibt, aber ohne den Schlüssel kommen sie nicht heran. Gleichzeitig mahnt die erste Hälfte, dass Sichtbarkeit allein schon gefährlich sein kann."
+  en:
+    question: "The sisters sing Two-Eyes to sleep so they can spy on her, and yet in the end the tree gives only to her. What separates surveillance from ownership?"
+    answer: "The sisters manage to spy out the secret, and the mother then kills the goat, so surveillance leads straight to seizure. But the tree that grows afterwards can't be confiscated, it answers only to its owner. That is a fine picture of self-custody with a private key: others can see the treasure exists, but without the key they can't reach it. At the same time the first half of the tale warns that being seen can be dangerous all by itself."
+  related: [khm85-gross, khm191-gross, khm142-gross]
+
+# KHM 142 Simeliberg
+- id: khm142-klein
+  tale: "142"
+  age: klein
+  concepts: [C3]
+  de:
+    question: "Was sagt der arme Bruder, damit sich der Berg öffnet?"
+    answer: "Er sagt: „Berg Semsi, Berg Semsi, tu dich auf!“, genau wie die Räuber. Er hat sich die Worte gut gemerkt. Darum öffnet sich der Berg für ihn, und er findet den Schatz."
+  en:
+    question: "What does the poor brother say to make the mountain open?"
+    answer: "He says „Mount Semsi, Mount Semsi, open up!“, just like the robbers did. He remembered the words carefully. That is why the mountain opens for him and he finds the treasure."
+
+- id: khm142-kind
+  tale: "142"
+  age: kind
+  concepts: [C4, C3]
+  de:
+    question: "Was würdest du tun, um dir ein wichtiges Wort zu merken?"
+    answer: "Der reiche Bruder war so aufgeregt über das viele Gold, dass er das Wort vergessen hat, und dann blieb der Berg zu. Man kann sich ein Wort aufschreiben und gut verstecken oder es so oft üben, bis man es auch in der Aufregung weiß. Ohne das richtige Wort hilft auch der größte Schatz nichts."
+  en:
+    question: "What would you do to remember an important word?"
+    answer: "The rich brother was so excited about all the gold that he forgot the word, and then the mountain stayed shut. You can write a word down and hide it well, or practise it until you know it even when you are excited. Without the right word, even the biggest treasure is no use."
+  related: [khm103-kind, khm130-kind, khm19-kind]
+
+- id: khm142-gross
+  tale: "142"
+  age: gross
+  concepts: [C3, C4, M9]
+  de:
+    question: "Der reiche Bruder steht im Berg zwischen allen Schätzen und kommt nicht mehr hinaus. Was lehrt das über Schlüssel und Gier?"
+    answer: "Der Berg kennt keinen Reichtum und keine Herkunft, er öffnet sich nur für das richtige Wort. Der arme Bruder nimmt maßvoll und merkt sich die Formel, der reiche Bruder rafft, verliert den Kopf und mit ihm das Wort. Bei Bitcoin ist es die Seed-Phrase: Wer sie verliert oder in der Hektik falsch notiert, sitzt vor seinem Vermögen und kommt nicht heran, und es gibt keine Stelle, die das zurücksetzt. Gier und Unachtsamkeit hängen hier eng zusammen, wer zu viel auf einmal will, verliert leicht das Wichtigste aus dem Blick."
+  en:
+    question: "The rich brother stands inside the mountain among all the treasure and can't get out. What does that teach about keys and greed?"
+    answer: "The mountain cares nothing for wealth or rank, it opens only for the right word. The poor brother takes in moderation and remembers the phrase, the rich brother grabs everything, loses his head and the word with it. In Bitcoin this is the seed phrase: lose it, or write it down wrongly in a hurry, and you sit in front of your own wealth unable to reach it, with nobody who can reset it. Greed and carelessness are closely linked here, whoever wants too much at once easily loses sight of what matters most."
+  related: [khm130-gross]
+
+# KHM 187 Der Hase und der Igel
+- id: khm187-klein
+  tale: "187"
+  age: klein
+  concepts: [V3]
+  de:
+    question: "Wer wartet am Ende vom Acker auf den Hasen?"
+    answer: "Das ist die Frau vom Igel, und sie sieht genauso aus wie er. Der Hase denkt, es ist immer derselbe Igel. Dabei sind es zwei, die sich abwechseln."
+  en:
+    question: "Who is waiting for the hare at the end of the field?"
+    answer: "It's the hedgehog's wife, and she looks just like him. The hare thinks it is the same hedgehog every time. But there are two of them, taking turns."
+
+- id: khm187-kind
+  tale: "187"
+  age: kind
+  concepts: [V3, V1]
+  de:
+    question: "Wie hätte der Hase den Trick herausfinden können?"
+    answer: "Er hätte einmal anhalten und sich beide Enden des Ackers genau anschauen können, oder einen Freund bitten, auf der anderen Seite aufzupassen. Stattdessen ist er immer schneller gerannt. Wenn etwas unmöglich scheint, lohnt es sich, nachzuschauen, statt sich nur mehr anzustrengen."
+  en:
+    question: "How could the hare have found out?"
+    answer: "He could have stopped once and taken a good look at both ends of the field, or asked a friend to watch the other side. Instead he just ran faster and faster. When something seems impossible, it is worth checking instead of just trying harder."
+  related: [khm5-kind, khm21-kind]
+
+- id: khm187-gross
+  tale: "187"
+  age: gross
+  concepts: [V3, V1]
+  de:
+    question: "Ein Igel scheint an zwei Orten zugleich zu sein. Welches Problem beschreibt das, und wie löst man es?"
+    answer: "Der Hase prüft nur, ob am Ziel ein Igel sitzt, nicht ob es derselbe ist, der gestartet ist. Genau dieses Problem müssen digitale Systeme lösen: Wie verhindert man, dass dieselbe Münze zweimal ausgegeben wird oder dass eine Person sich als viele ausgibt? Bitcoin löst es mit einem gemeinsamen, öffentlich prüfbaren Buch, in dem jede Ausgabe genau einmal steht und jeder Teilnehmer selbst nachsehen kann. Der Hase hätte nur an beiden Enden gleichzeitig schauen müssen, statt sich bis zur Erschöpfung auf seine Wahrnehmung zu verlassen."
+  en:
+    question: "One hedgehog seems to be in two places at once. What problem does that describe, and how do you solve it?"
+    answer: "The hare only checks whether a hedgehog sits at the finish, not whether it is the same one that started. Digital systems face exactly this problem: how do you stop the same coin being spent twice, or one person posing as many? Bitcoin solves it with a shared, publicly checkable ledger in which every spend appears exactly once and every participant can look for themselves. The hare only needed to look at both ends at once instead of trusting his own impression until he dropped."
+  related: [khm21-gross]
+
+# KHM 191 Das Meerhäschen
+- id: khm191-klein
+  tale: "191"
+  age: klein
+  concepts: [P1]
+  de:
+    question: "Die Prinzessin kann aus ihren zwölf Fenstern alles sehen. Wo versteckt sich der junge Mann am Ende?"
+    answer: "Er wird in ein kleines Meerhäschen verwandelt und versteckt sich in ihren Haaren, direkt bei ihr. Dort kann sie ihn mit keinem Fenster finden. Manchmal ist das beste Versteck ganz nah."
+  en:
+    question: "The princess can see everything from her twelve windows. Where does the young man hide in the end?"
+    answer: "He is turned into a little sea hare and hides in her hair, right next to her. She can't find him through any of her windows. Sometimes the best hiding place is very close."
+
+- id: khm191-kind
+  tale: "191"
+  age: kind
+  concepts: [P1, S6]
+  de:
+    question: "Ist es gerecht, alle die ganze Zeit zu beobachten?"
+    answer: "Die Prinzessin wollte alles sehen und über alle bestimmen. Aber wenn immer jemand zuschaut, kann man nie ganz man selbst sein. Jeder Mensch braucht einen Platz, an dem nicht alle hinschauen."
+  en:
+    question: "Is it fair to watch everyone all the time?"
+    answer: "The princess wanted to see everything and be in charge of everyone. But if someone is always watching, you can never quite be yourself. Everyone needs a place where not everybody is looking."
+
+- id: khm191-gross
+  tale: "191"
+  age: gross
+  concepts: [P1, S6]
+  de:
+    question: "Wer sich vor der Prinzessin nicht verbergen kann, verliert den Kopf. Was erzählt dieses Märchen über totale Überwachung?"
+    answer: "Der Turm mit den zwölf Fenstern ist ein frühes Bild für ein System, das alles sieht und damit über Leben und Tod entscheidet. Bemerkenswert ist, dass der Held nicht den Turm stürmt, sondern sich so geschickt verbirgt, dass die Allsicht versagt, und erst dadurch wird die Macht der Prinzessin gebrochen. Heute betrifft das Zahlungen genauso wie Nachrichten: Wenn jede Transaktion sichtbar und zuordenbar ist, kann jede auch blockiert werden. Privatsphäre ist in diesem Märchen keine Flucht, sondern die Voraussetzung dafür, überhaupt mitspielen zu dürfen."
+  en:
+    question: "Anyone who can't hide from the princess loses his head. What does this tale say about total surveillance?"
+    answer: "The tower with twelve windows is an early image of a system that sees everything and therefore decides over life and death. Notably, the hero doesn't storm the tower, he hides so cleverly that the all-seeing view fails, and only then is the princess's power broken. Today this applies to payments as much as messages: if every transaction is visible and traceable to a person, every one can also be blocked. In this tale privacy isn't an escape, it is the condition for being able to take part at all."
+  related: [khm85-gross, khm130-gross]

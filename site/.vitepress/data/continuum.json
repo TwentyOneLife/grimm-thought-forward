@@ -1,0 +1,69 @@
+{
+ "source": "https://twentyone.life/the-sovereign-continuum",
+ "scales": {
+  "personal": {
+   "en": "Personal",
+   "de": "Persönlich"
+  },
+  "enterprise": {
+   "en": "Enterprise",
+   "de": "Unternehmen"
+  },
+  "state": {
+   "en": "State",
+   "de": "Staat"
+  }
+ },
+ "pillars": {
+  "money": {
+   "en": "Money",
+   "de": "Geld"
+  },
+  "health": {
+   "en": "Health",
+   "de": "Gesundheit"
+  },
+  "data": {
+   "en": "Data",
+   "de": "Daten"
+  },
+  "attention": {
+   "en": "Attention",
+   "de": "Aufmerksamkeit"
+  },
+  "energy": {
+   "en": "Energy",
+   "de": "Energie"
+  }
+ },
+ "stages": {
+  "1": {
+   "en": "Dependent",
+   "de": "Abhängig"
+  },
+  "2": {
+   "en": "Aware",
+   "de": "Bewusst"
+  },
+  "3": {
+   "en": "De-risking",
+   "de": "Absichern"
+  },
+  "4": {
+   "en": "Control",
+   "de": "Kontrolle"
+  },
+  "5": {
+   "en": "Resilient",
+   "de": "Resilient"
+  },
+  "6": {
+   "en": "Parallel",
+   "de": "Parallel"
+  },
+  "7": {
+   "en": "Sovereign",
+   "de": "Souverän"
+  }
+ }
+}

@@ -1,0 +1,627 @@
+# Begriffe des souveränen Denkens, zweisprachig, mit Verweisen auf das Sovereign Continuum
+# Quelle: Grimms Maerchen and the Sovereign Mind Mapping Catalogue.md, Abschnitt "Concept framework"
+# Continuum: https://twentyone.life/the-sovereign-continuum
+
+_families:
+  M: { de: Solides Geld, en: Sound money }
+  V: { de: Vertrauen und Prüfung, en: Trust and verification }
+  C: { de: Verwahrung und Eigentum, en: Custody and property }
+  S: { de: Souveränität, en: Sovereignty }
+  P: { de: Cypherpunk-Haltung, en: Cypherpunk ethos }
+  E: { de: Ethik, en: Ethics }
+
+# M: Solides Geld
+
+M1:
+  de:
+    name: "Knappheit, feste Obergrenze"
+    adult: "Eine feste Geldmenge (21 Millionen) schützt den Wert."
+    child: "Es gibt nur so viel, und niemand kann mehr davon machen."
+    tooltip: "Knappheit bedeutet, dass die Menge eines Guts nicht nach Belieben wachsen kann. Bei Geld schützt eine feste Obergrenze die Sparer davor, dass ihr Anteil am Ganzen verwässert wird. Bitcoin ist das bekannteste Beispiel, seine Menge ist im Protokoll auf 21 Millionen begrenzt. In „Der süße Brei“ zeigt sich das Gegenteil, ein Topf ohne Grenze überflutet die ganze Stadt."
+  en:
+    tooltip: "Scarcity means the supply of a good cannot grow at will. For money, a fixed cap protects savers from having their share of the whole diluted. Bitcoin is the best-known example, its supply is capped at 21 million by the protocol. Sweet Porridge shows the opposite, a pot without a limit floods the whole town."
+  continuum:
+    - card: c-personal-money-2
+      de: "Wer versteht, wie Inflation Kaufkraft frisst, erkennt den Wert einer Menge, die niemand vermehren kann."
+      en: "Once you see how inflation eats purchasing power, the value of a supply nobody can expand becomes clear."
+
+M2:
+  de:
+    name: "Geld aus dem Nichts"
+    adult: "Fiatgeld wird ohne Kosten und ohne Grenze geschaffen."
+    child: "Was aus nichts gemacht wird, ist nichts wert."
+    tooltip: "Geld aus dem Nichts entsteht, wenn eine Stelle neue Einheiten schaffen kann, ohne dafür etwas Reales aufzuwenden. Weil die Herstellung nichts kostet, fehlt jede natürliche Bremse, und der Wert hängt allein am Vertrauen in die ausgebende Stelle. In „Rumpelstilzchen“ soll Stroh zu Gold gesponnen werden, und der Preis für dieses Gold wird später eingefordert."
+  en:
+    tooltip: "Money from nothing appears when an issuer can create new units without spending anything real. Because creation costs nothing, there is no natural brake, and value rests only on trust in the issuer. In Rumpelstiltskin straw is spun into gold, and the price for that gold is collected later."
+  continuum:
+    - card: c-personal-money-1
+      de: "Ersparnisse in Fiatgeld verlieren Wert, weil die Geldmenge ohne Grenze wachsen kann."
+      en: "Savings in fiat money lose value because the money supply can grow without limit."
+
+M3:
+  de:
+    name: "Inflation, Teuerung"
+    adult: "Geldentwertung frisst Kaufkraft und Ersparnisse auf."
+    child: "Wenn es zu viel davon gibt, kann man mit jedem Stück weniger kaufen."
+    tooltip: "Inflation ist die schleichende Entwertung von Geld, meist ausgelöst durch eine wachsende Geldmenge. Sie wirkt wie eine stille Steuer, denn wer spart, kann mit demselben Betrag Jahr für Jahr weniger kaufen. In „Hans im Glück“ wird ein Goldklumpen Tausch für Tausch weniger wert, bis Hans mit leeren Händen dasteht."
+  en:
+    name: Inflation, rising prices
+    tooltip: "Inflation is the gradual debasement of money, usually driven by a growing money supply. It acts like a silent tax, because the same savings buy less year after year. In Hans in Luck a lump of gold loses value trade by trade until Hans is left with empty hands."
+  continuum:
+    - card: c-personal-money-1
+      de: "Hier wirkt Inflation unbemerkt, Ersparnisse in Fiatgeld verlieren Jahr für Jahr an Wert."
+      en: "This is where inflation works unnoticed, fiat savings lose value year after year."
+    - card: c-personal-money-2
+      de: "Der erste Schritt ist zu verstehen, wie Inflation die Kaufkraft über die Jahre aushöhlt."
+      en: "The first step is understanding how inflation erodes purchasing power over the years."
+
+M4:
+  de:
+    name: "Cantillon-Effekt"
+    adult: "Wer dem neuen Geld am nächsten ist, gewinnt zuerst, die anderen bezahlen."
+    child: "Die Freunde des Königs bekommen das neue Gold zuerst."
+    tooltip: "Neues Geld kommt nicht bei allen gleichzeitig an. Wer es zuerst erhält, etwa Banken, Staat oder große Schuldner, kauft noch zu alten Preisen, wer es zuletzt erhält, zahlt bereits die gestiegenen Preise. So verschiebt Geldschöpfung Wohlstand still von den Rändern zur Mitte. Ein eigenes Märchen dafür fehlt noch, am nächsten kommt „Rumpelstilzchen“, in dem der König das neu gesponnene Gold als Erster einstreicht."
+  en:
+    tooltip: "New money does not reach everyone at once. Those who receive it first, such as banks, the state or large borrowers, still buy at old prices, while those who receive it last already pay the higher ones. Money creation thus quietly shifts wealth from the edges to the centre. No tale carries this idea fully yet, the closest is Rumpelstiltskin, where the king is the first to pocket the newly spun gold."
+  continuum:
+    - card: c-personal-money-1
+      de: "Wer nur Lohn auf dem Bankkonto hat, steht am Ende der Kette und zahlt die höheren Preise."
+      en: "Someone who only has wages in a bank account stands at the end of the chain and pays the higher prices."
+
+M5:
+  de:
+    name: "Haltbarkeit, Wertaufbewahrung"
+    adult: "Gutes Geld hält über Zeit und Entfernung."
+    child: "Heb auf, was hält, nicht was verdirbt."
+    tooltip: "Ein gutes Wertaufbewahrungsmittel behält seinen Wert, wenn man es lange liegen lässt oder weit transportiert. Es darf nicht verderben, nicht zerfallen und nicht beliebig vermehrt werden. In „Hänsel und Gretel“ führen die Kieselsteine zurück nach Hause, die Brotkrumen dagegen fressen die Vögel."
+  en:
+    tooltip: "A good store of value keeps its worth when held for a long time or carried far. It must not spoil, decay or be multiplied at will. In Hansel and Gretel the pebbles lead the children home, while the breadcrumbs are eaten by the birds."
+  continuum:
+    - card: c-personal-money-3
+      de: "Ersparnisse werden auf Werte verteilt, die über Jahre halten sollen."
+      en: "Savings are spread across assets meant to hold their value for years."
+
+M6:
+  de:
+    name: "Arbeitsnachweis (Proof of Work)"
+    adult: "Wert ist an echte, nicht fälschbare Kosten gebunden."
+    child: "Echter Schatz braucht echte Mühe."
+    tooltip: "Proof of Work bedeutet, dass etwas nur durch nachweisbaren, realen Aufwand entstehen kann. Weil der Aufwand nicht vorgetäuscht werden kann, ist auch das Ergebnis schwer zu fälschen. Bitcoin nutzt dieses Prinzip, neue Blöcke kosten Rechenarbeit und Energie. In „Frau Holle“ erhält die fleißige Tochter Gold für getane Arbeit, die faule Pech für vorgetäuschte."
+  en:
+    tooltip: "Proof of work means something can only come into being through provable, real effort. Because the effort cannot be faked, the result is hard to forge. Bitcoin uses this principle, new blocks cost computation and energy. In Mother Holle the diligent daughter is covered in gold for work done, the lazy one in pitch for work pretended."
+
+M7:
+  de:
+    name: "Niedrige Zeitpräferenz"
+    adult: "Sparen und Geduld vermehren sich mit der Zeit."
+    child: "Warte jetzt, dann hast du später mehr."
+    tooltip: "Zeitpräferenz beschreibt, wie stark jemand Gegenwart gegenüber Zukunft bevorzugt. Wer eine niedrige Zeitpräferenz hat, verzichtet heute, um morgen mehr zu haben, und baut so Ersparnisse, Fähigkeiten und Beziehungen auf. Gutes Geld belohnt diese Haltung, weil es seinen Wert behält. In „Katze und Maus in Gesellschaft“ wird der Wintervorrat Stück für Stück vorzeitig aufgegessen."
+  en:
+    tooltip: "Time preference describes how strongly someone favours the present over the future. A person with low time preference gives up something today to have more tomorrow, building savings, skills and relationships. Sound money rewards this attitude because it holds its value. In Cat and Mouse in Partnership the winter store is eaten up early, bit by bit."
+  continuum:
+    - card: c-personal-attention-7
+      de: "Zeit fließt in Lernen und Familie statt in Konsum, das ist niedrige Zeitpräferenz im Alltag."
+      en: "Time goes to learning and family instead of consumption, which is low time preference in daily life."
+    - card: c-personal-health-3
+      de: "Selbst kochen statt Fertigprodukte kostet heute Mühe und zahlt sich über Jahre aus."
+      en: "Cooking real food instead of processed products costs effort today and pays off over years."
+
+M8:
+  de:
+    name: "Schulden, Leihen bei der Zukunft"
+    adult: "Versprechen, die die nächste Generation belasten."
+    child: "Versprich nicht, was deinen Kindern gehört."
+    tooltip: "Schulden ziehen künftiges Einkommen in die Gegenwart. Das kann sinnvoll sein, wird aber zum Problem, wenn die Last auf Menschen fällt, die bei der Entscheidung nicht gefragt wurden, etwa die nächste Generation. In „Rumpelstilzchen“ verspricht die Müllerstochter ihr erstes Kind, um die Gegenwart zu retten."
+  en:
+    tooltip: "Debt pulls future income into the present. That can be sensible, but it becomes a problem when the burden falls on people who had no say, such as the next generation. In Rumpelstiltskin the miller's daughter promises her first child to save herself in the present."
+  continuum:
+    - card: c-personal-money-1
+      de: "Lohn fließt als Konsumschuld wieder ab, die Zukunft ist schon verplant."
+      en: "Wages flow out again as consumer debt, the future is already spent."
+    - card: c-state-money-1
+      de: "Staatliche Auslandsschulden sind Versprechen, die künftige Bürger einlösen müssen."
+      en: "Foreign state debt is a promise that future citizens have to honour."
+
+M9:
+  de:
+    name: "Grenzenlose Wünsche"
+    adult: "Gier trifft auf endliche Mittel und endet im Zusammenbruch."
+    child: "Wer immer mehr will, kann alles verlieren."
+    tooltip: "Menschliche Wünsche kennen keine natürliche Grenze, Mittel aber schon. Wer nie genug hat, setzt am Ende das Erreichte aufs Spiel. Maß zu halten ist darum keine Schwäche, sondern Voraussetzung für Dauer. In „Vom Fischer und seiner Frau“ wünscht sich die Frau immer Größeres, bis sie wieder in der alten Hütte sitzt."
+  en:
+    tooltip: "Human wants have no natural limit, resources do. Whoever never has enough eventually gambles away what was already gained. Moderation is therefore not weakness but a condition for lasting. In The Fisherman and His Wife the wife wishes for ever more until she is back in her old hovel."
+  continuum:
+    - card: c-personal-money-1
+      de: "Konsum auf Pump ist der Alltag grenzenloser Wünsche."
+      en: "Consumption on credit is what unlimited wants look like in daily life."
+
+M10:
+  de:
+    name: "Wert und fairer Tausch"
+    adult: "Preisfindung, wissen, was man besitzt."
+    child: "Wisse, was etwas wert ist, bevor du es tauschst."
+    tooltip: "Fairer Tausch setzt voraus, dass beide Seiten den Wert dessen kennen, was sie geben und bekommen. Freie Preise sind das Signal, das diesen Wert sichtbar macht. Wer den Wert nicht kennt, tauscht sich arm. In „Hans im Glück“ gibt Hans sein Gold Schritt für Schritt gegen immer Geringeres her."
+  en:
+    tooltip: "Fair trade requires that both sides know the value of what they give and receive. Free prices are the signal that makes this value visible. Whoever does not know the value trades themselves poor. In Hans in Luck, Hans gives his gold away step by step for ever lesser things."
+  continuum:
+    - card: c-personal-money-2
+      de: "Wer Kaufkraft versteht, weiß, was sein Geld wirklich wert ist."
+      en: "Understanding purchasing power means knowing what your money is really worth."
+    - card: c-personal-health-2
+      de: "Etiketten lesen heißt wissen, was man eintauscht, bevor man es isst."
+      en: "Reading labels means knowing what you trade for before you eat it."
+
+# V: Vertrauen und Prüfung
+
+V1:
+  de:
+    name: "Nicht vertrauen, prüfen"
+    adult: "Betreibe deinen eigenen Knoten, prüfe jede Behauptung."
+    child: "Schau nach, bevor du die Tür aufmachst."
+    tooltip: "Statt einer Autorität zu glauben, prüft man selbst, ob eine Aussage stimmt. In offenen Systemen wie Bitcoin geht das wörtlich, ein eigener Knoten kontrolliert jede Regel und jede Transaktion selbst. In „Der Wolf und die sieben jungen Geißlein“ verlangen die Geißlein die weiße Pfote zu sehen, doch die Prüfung ist zu schwach."
+  en:
+    tooltip: "Instead of believing an authority, you check for yourself whether a claim is true. In open systems like Bitcoin this is literal, your own node checks every rule and every transaction itself. In The Wolf and the Seven Young Kids the kids ask to see a white paw, but the check is too weak."
+  continuum:
+    - card: c-personal-data-6
+      de: "Ein eigener Knoten prüft die Regeln selbst, statt einem Anbieter zu glauben."
+      en: "Your own node checks the rules itself instead of trusting a provider."
+    - card: c-personal-attention-5
+      de: "Kritisches Denken ist Prüfen im Kopf, bevor man glaubt."
+      en: "Critical thinking is verification in the mind before belief."
+
+V2:
+  de:
+    name: "Fälschung"
+    adult: "Falsches Geld, falsche Unterschriften."
+    child: "Eine Kopie ist nicht das Echte."
+    tooltip: "Fälschungen ahmen das Echte nach, um Vertrauen zu erschleichen. Dagegen hilft ein Merkmal, das nur das Original besitzt und das jeder prüfen kann, etwa eine kryptografische Signatur oder ein Siegel. In „Aschenputtel“ passt der Schuh nur der Richtigen, die Stiefschwestern verstümmeln ihre Füße und werden trotzdem entlarvt."
+  en:
+    tooltip: "Forgeries imitate the real thing to gain trust they have not earned. The defence is a mark only the original carries and anyone can check, such as a cryptographic signature or a seal. In Cinderella the slipper fits only the true bride, the stepsisters mutilate their feet and are still found out."
+  continuum:
+    - card: c-personal-data-7
+      de: "Eine kryptografische Identität lässt sich prüfen und nicht nachmachen."
+      en: "A cryptographic identity can be checked and cannot be copied."
+
+V3:
+  de:
+    name: "Doppelausgabe, Sybil-Angriff"
+    adult: "Ein Akteur gibt sich als viele aus oder gibt dasselbe zweimal aus."
+    child: "Ein Trickser kann so tun, als wäre er zwei."
+    tooltip: "Bei einer Doppelausgabe wird dieselbe Einheit zweimal verwendet, bei einem Sybil-Angriff tritt ein Akteur unter vielen Identitäten auf. Beides untergräbt Systeme, die Einheiten oder Stimmen zählen. Bitcoin löst das, indem Gewicht an echte Kosten statt an Identitäten gebunden ist. In „Der Hase und der Igel“ gewinnt der Igel, weil seine Frau am anderen Ende steht und der Hase zwei für einen hält."
+  en:
+    tooltip: "A double spend uses the same unit twice, a Sybil attack has one actor appear under many identities. Both undermine systems that count units or votes. Bitcoin solves this by tying weight to real cost rather than identities. In The Hare and the Hedgehog the hedgehog wins because his wife waits at the other end and the hare takes two for one."
+  continuum:
+    - card: c-personal-money-5
+      de: "Ein eigener Knoten erkennt selbst, ob eine Zahlung schon einmal ausgegeben wurde."
+      en: "Your own node detects by itself whether a payment has already been spent."
+
+V4:
+  de:
+    name: "Social Engineering, Phishing"
+    adult: "Angriffe auf Menschen, nicht auf Code."
+    child: "Auch eine freundliche Stimme kann ein Wolf sein."
+    tooltip: "Die stärkste Technik nützt wenig, wenn Menschen dazu gebracht werden, ihre Geheimnisse freiwillig herauszugeben. Social Engineering nutzt Vertrauen, Eile und Hilfsbereitschaft, Phishing ist seine digitale Form. In „Rotkäppchen“ erfragt der Wolf mit freundlichen Worten den Weg zur Großmutter."
+  en:
+    tooltip: "The strongest technology helps little when people are persuaded to hand over their secrets themselves. Social engineering exploits trust, urgency and helpfulness, phishing is its digital form. In Little Red Riding Hood the wolf learns the way to grandmother's house with friendly words."
+  continuum:
+    - card: c-personal-attention-2
+      de: "Wer Manipulation erkennt, fällt seltener auf die freundliche Stimme herein."
+      en: "Recognising manipulation makes you less likely to fall for the friendly voice."
+
+V5:
+  de:
+    name: "Honigfalle"
+    adult: "Was zu gut klingt, um wahr zu sein, ist es meistens auch."
+    child: "Ein Haus aus Kuchen ist eine Falle."
+    tooltip: "Eine Honigfalle lockt mit einem Angebot, das ungewöhnlich bequem, kostenlos oder ertragreich wirkt. Der eigentliche Preis wird erst später fällig, oft in Form von Daten, Freiheit oder Geld. In „Hänsel und Gretel“ ist das Lebkuchenhaus der Köder der Hexe."
+  en:
+    tooltip: "A honeypot lures with an offer that seems unusually convenient, free or profitable. The real price comes due later, often in data, freedom or money. In Hansel and Gretel the gingerbread house is the witch's bait."
+  continuum:
+    - card: c-personal-data-2
+      de: "Kostenlose Dienste sind das Lebkuchenhaus, du bist das Produkt."
+      en: "Free services are the gingerbread house, you are the product."
+    - card: c-personal-attention-1
+      de: "Endloses Scrollen ist eine süße Falle, die Stunden am Tag frisst."
+      en: "Endless scrolling is a sweet trap that eats hours a day."
+
+V6:
+  de:
+    name: "Orakelproblem"
+    adult: "Wessen Wort gilt als Wahrheit?"
+    child: "Frag, wer es dir gesagt hat, und warum."
+    tooltip: "Jedes System, das Informationen von außen übernimmt, muss einer Quelle glauben, und diese Quelle wird zur Schwachstelle. Das Orakelproblem fragt, wer festlegt, was wahr ist, und welches Interesse er dabei hat. In „Das tapfere Schneiderlein“ glaubt der König den Gürtel mit „Sieben auf einen Streich“, ohne nachzufragen, was erschlagen wurde."
+  en:
+    tooltip: "Every system that takes in information from outside must trust a source, and that source becomes a weak point. The oracle problem asks who decides what is true, and what interest they have. In The Brave Little Tailor the king believes the belt reading seven at one blow without asking what was killed."
+  continuum:
+    - card: c-personal-attention-1
+      de: "Wenn der Algorithmus bestimmt, was du siehst, ist er dein Orakel."
+      en: "When the algorithm decides what you see, it is your oracle."
+    - card: c-personal-attention-4
+      de: "Eine bewusst gewählte Informationsdiät legt fest, wessen Wort zählt."
+      en: "A deliberate information diet decides whose word counts."
+
+V7:
+  de:
+    name: "Öffentliches Kassenbuch, Wahrheit kommt ans Licht"
+    adult: "Offene Aufzeichnungen entlarven Lügen mit der Zeit."
+    child: "Die Wahrheit kommt immer heraus."
+    tooltip: "Wenn Aufzeichnungen öffentlich und unveränderlich sind, lassen sich Lügen nicht dauerhaft halten, denn jeder kann früher oder später nachsehen. Die Blockchain von Bitcoin ist ein solches öffentliches Kassenbuch. In „Der singende Knochen“ verrät ein Knochen, aus dem ein Hirte ein Horn schnitzt, Jahre später den Mord."
+  en:
+    tooltip: "When records are public and cannot be altered, lies cannot last, because sooner or later anyone can look. The Bitcoin blockchain is such a public ledger. In The Singing Bone a bone carved into a horn by a shepherd reveals a murder years later."
+  continuum:
+    - card: c-personal-data-6
+      de: "Ein eigener Knoten hält eine eigene Kopie des öffentlichen Kassenbuchs."
+      en: "Your own node keeps its own copy of the public ledger."
+
+# C: Verwahrung und Eigentum
+
+C1:
+  de:
+    name: "Selbstverwahrung"
+    adult: "Nicht deine Schlüssel, nicht deine Coins."
+    child: "Bewahre deinen Schatz dort auf, wo du ihn sehen kannst."
+    tooltip: "Selbstverwahrung heißt, Vermögen so zu halten, dass niemand sonst darüber verfügen kann. Bei digitalem Geld entscheidet der Besitz des privaten Schlüssels, nicht ein Kontoauszug. Das bringt Freiheit und Verantwortung zugleich. In „Die Goldkinder“ werden die goldenen Gaben bewahrt, solange man sie hütet und nicht aus der Hand gibt."
+  en:
+    tooltip: "Self-custody means holding assets so that nobody else can dispose of them. With digital money, holding the private key decides ownership, not an account statement. It brings freedom and responsibility together. In The Gold-Children the golden gifts stay safe as long as they are guarded and not handed over."
+  continuum:
+    - card: c-personal-money-4
+      de: "Bitcoin auf einer eigenen Hardware-Wallet ist Selbstverwahrung im wörtlichen Sinn."
+      en: "Bitcoin on your own hardware wallet is self-custody in the literal sense."
+    - card: c-personal-data-4
+      de: "Eigene Backups und selbst betriebene Dienste sind Selbstverwahrung für Daten."
+      en: "Your own backups and self-hosted services are self-custody for data."
+
+C2:
+  de:
+    name: "Gegenparteirisiko"
+    adult: "Verwahrer können verlieren, vertauschen oder stehlen."
+    child: "Wer seinen Schatz anderen zum Aufheben gibt, geht ein Risiko ein."
+    tooltip: "Wer etwas einem Dritten anvertraut, trägt das Risiko, dass dieser scheitert, betrügt oder selbst unter Druck gerät. Dieses Gegenparteirisiko gilt für Banken, Börsen und Plattformen gleichermaßen. In „Katze und Maus in Gesellschaft“ verwahrt die Katze den gemeinsamen Fettvorrat und frisst ihn heimlich auf."
+  en:
+    tooltip: "Whoever entrusts something to a third party carries the risk that the party fails, cheats or comes under pressure itself. This counterparty risk applies to banks, exchanges and platforms alike. In Cat and Mouse in Partnership the cat keeps the shared pot of fat and secretly eats it."
+  continuum:
+    - card: c-personal-money-1
+      de: "Alles Geld liegt bei einer Bank, ihr Ausfall wird zu deinem."
+      en: "All money sits with one bank, its failure becomes yours."
+    - card: c-enterprise-money-2
+      de: "Hier benennt die Finanzabteilung das Gegenparteirisiko ausdrücklich."
+      en: "Here the treasury names counterparty risk explicitly."
+
+C3:
+  de:
+    name: "Geheimnis als Schlüssel"
+    adult: "Seed-Phrase, privater Schlüssel, Passwort."
+    child: "Das geheime Wort öffnet die Tür."
+    tooltip: "In digitalen Systemen ist Wissen der Schlüssel, wer das Geheimnis kennt, hat Zugriff. Eine Seed-Phrase etwa stellt eine ganze Wallet wieder her. Das Geheimnis zu schützen ist darum wichtiger als jede Tür. In „Simeliberg“ öffnet sich der Berg mit dem Schatz nur auf das richtige Zauberwort."
+  en:
+    tooltip: "In digital systems knowledge is the key, whoever knows the secret has access. A seed phrase, for example, restores an entire wallet. Protecting the secret therefore matters more than any door. In Simeli Mountain the mountain with the treasure opens only to the right magic word."
+  continuum:
+    - card: c-personal-data-4
+      de: "Die eigene Seed selbst zu erzeugen heißt, das Geheimnis allein zu kennen."
+      en: "Generating your own seed means you alone know the secret."
+    - card: c-personal-data-7
+      de: "Eine kryptografische Identität beruht auf einem Schlüssel, den nur du hältst."
+      en: "A cryptographic identity rests on a key that only you hold."
+
+C4:
+  de:
+    name: "Verlorene Schlüssel"
+    adult: "Ein vergessenes Geheimnis bedeutet verlorenen Zugang."
+    child: "Vergisst du das Wort, bleibt die Tür zu."
+    tooltip: "Wo ein Geheimnis allein den Zugang sichert, gibt es niemanden, der ein vergessenes Passwort zurücksetzen kann. Verlorene Schlüssel bedeuten verlorenes Vermögen. Deshalb gehören zur Selbstverwahrung gut geplante Sicherungen. In „Simeliberg“ vergisst der gierige Bruder das Zauberwort und kommt aus dem Berg nicht mehr heraus."
+  en:
+    tooltip: "Where a secret alone secures access, there is nobody who can reset a forgotten password. Lost keys mean lost assets. That is why self-custody needs well-planned backups. In Simeli Mountain the greedy brother forgets the magic word and cannot get out of the mountain again."
+  continuum:
+    - card: c-personal-money-5
+      de: "Schlüssel an mehreren Orten und Multisig schützen davor, dass ein Verlust alles kostet."
+      en: "Keys stored in several places and multisig protect against one loss costing everything."
+    - card: c-personal-data-5
+      de: "Redundante verschlüsselte Backups halten den Zugang auch nach einem Verlust offen."
+      en: "Redundant encrypted backups keep access open even after a loss."
+
+C5:
+  de:
+    name: "Beschlagnahme"
+    adult: "Enteignung und Besteuerung durch die Herrschenden."
+    child: "Was der König sieht, kann der König nehmen."
+    tooltip: "Wer Macht hat, kann Vermögen einziehen, das sichtbar und erreichbar ist, durch Beschlagnahme, Sondersteuern oder Kapitalverkehrskontrollen. Die Frage ist, wie leicht ein Zugriff möglich ist und welche Grenzen ihn binden. In „Sechse kommen durch die ganze Welt“ lässt der König die Helden verfolgen, um sich den Schatz zurückzuholen."
+  en:
+    tooltip: "Those with power can seize assets that are visible and within reach, through confiscation, special taxes or capital controls. The question is how easy that access is and what limits bind it. In How Six Made Their Way in the World the king sends soldiers after the heroes to take the treasure back."
+  continuum:
+    - card: c-state-money-5
+      de: "Die Fähigkeit zu Kapitalverkehrskontrollen schützt das Geldsystem des Staates und begrenzt deine Verfügung."
+      en: "The capability for capital controls protects the state's monetary system and limits your own control."
+    - card: c-personal-money-4
+      de: "Was bei keinem Verwahrer liegt, kann nicht über einen Verwahrer eingezogen werden."
+      en: "What no custodian holds cannot be seized through a custodian."
+
+C6:
+  de:
+    name: "Erbe"
+    adult: "Vermögen und Schlüssel über Generationen weitergeben."
+    child: "Was wir bewahren, können wir weitergeben."
+    tooltip: "Vermögen hat erst dann Dauer, wenn es die nächste Generation erreicht. Bei selbst verwahrten Werten heißt das, auch den Zugang zu vererben, ohne ihn zu früh preiszugeben. In „Die drei Brüder“ vermacht der Vater sein Haus dem Sohn, der sein Handwerk am besten beherrscht."
+  en:
+    tooltip: "Wealth only lasts once it reaches the next generation. For self-held assets this means passing on access too, without revealing it too early. In The Three Brothers the father leaves his house to the son who masters his craft best."
+  continuum:
+    - card: c-personal-money-5
+      de: "Hier ist das Erbe geplant, die Schlüssel finden den Weg zur nächsten Generation."
+      en: "Here inheritance is planned, the keys find their way to the next generation."
+
+C7:
+  de:
+    name: "Eigentumsrechte"
+    adult: "Was du baust und verdienst, gehört dir."
+    child: "Was du machst, gehört dir."
+    tooltip: "Eigentumsrechte sichern, dass die Früchte der eigenen Arbeit nicht willkürlich genommen werden. Sie sind Grundlage für Sparen, Planen und Investieren, denn niemand baut, was ihm jederzeit genommen werden kann. Im Märchen „Der Mond“ stehlen Burschen den Mond und teilen ihn als Privatbesitz unter sich auf, ein schwaches, aber anschauliches Beispiel."
+  en:
+    tooltip: "Property rights ensure that the fruits of one's work are not taken arbitrarily. They are the basis for saving, planning and investing, because nobody builds what can be taken at any time. In The Moon young men steal the moon and divide it among themselves as private property, a weak but vivid example."
+  continuum:
+    - card: c-personal-data-4
+      de: "Selbst betriebene Dienste machen Daten zu deinem Eigentum statt zur Leihgabe einer Plattform."
+      en: "Self-hosted services make data your property instead of a loan from a platform."
+
+# S: Souveränität
+
+S1:
+  de:
+    name: "Selbstständigkeit"
+    adult: "Handlungsfähigkeit, das eigene Problem selbst lösen."
+    child: "Du kannst dich selbst retten."
+    tooltip: "Selbstständigkeit heißt, nicht auf Rettung von außen zu warten, sondern selbst zu handeln. Sie ist die Grundlage jeder Souveränität, denn wer sich selbst helfen kann, ist schwerer zu erpressen. In „Hänsel und Gretel“ befreit Gretel sich und ihren Bruder, indem sie die Hexe in den Ofen stößt."
+  en:
+    tooltip: "Self-reliance means acting yourself instead of waiting to be rescued. It is the basis of all sovereignty, because whoever can help themselves is harder to coerce. In Hansel and Gretel, Gretel frees herself and her brother by pushing the witch into the oven."
+  continuum:
+    - card: c-personal-health-7
+      de: "Das Gesundheitssystem behandelt Krankheit, um die Gesundheit kümmerst du dich selbst."
+      en: "The medical system treats illness, you take care of health yourself."
+    - card: c-personal-energy-7
+      de: "Eigene Schlüssel, eigener Strom, eigener Knoten, du kommst lange allein zurecht."
+      en: "Own keys, own power, own node, you can manage alone for a long time."
+
+S2:
+  de:
+    name: "Ausstieg"
+    adult: "Das System verlassen, statt es anzubetteln."
+    child: "Wenn sie dich nicht wollen, bau dir dein eigenes Leben."
+    tooltip: "Exit bedeutet, ein System zu verlassen, das einem schadet, statt auf seine Reform zu hoffen. Schon die glaubwürdige Möglichkeit zu gehen verändert die Machtverhältnisse. In „Die Bremer Stadtmusikanten“ verlassen alte Tiere ihre undankbaren Herren und finden gemeinsam ein neues Zuhause."
+  en:
+    tooltip: "Exit means leaving a system that harms you instead of hoping for its reform. Even a credible option to leave changes the balance of power. In The Town Musicians of Bremen old animals leave their ungrateful masters and together find a new home."
+  continuum:
+    - card: stage-6
+      de: "Parallele Systeme machen den Ausstieg zu einer echten Option, nicht zu einer Theorie."
+      en: "Parallel systems make leaving a real option, not a theory."
+    - card: c-personal-money-6
+      de: "Eine Peer-to-Peer-Wirtschaft neben der Bank ist ein gangbarer Ausweg."
+      en: "A peer-to-peer economy alongside the bank is a workable way out."
+
+S3:
+  de:
+    name: "Dezentralisierung"
+    adult: "Kein einzelner Punkt, an dem alles ausfällt oder gesteuert wird."
+    child: "Leg nicht alles in einen Korb."
+    tooltip: "Ein dezentrales System hat keinen einzelnen Punkt, dessen Ausfall oder Übernahme das Ganze lahmlegt. Das macht es robuster gegen Pannen, Angriffe und Zwang. In „Der Fuchs und die Katze“ hat die Katze nur einen Trick, aber einen, der immer funktioniert, während der Fuchs mit hundert Künsten gefangen wird."
+  en:
+    tooltip: "A decentralised system has no single point whose failure or capture paralyses the whole. That makes it more robust against breakdowns, attacks and coercion. In The Fox and the Cat the cat has only one trick, but one that always works, while the fox with a hundred arts is caught."
+  continuum:
+    - card: stage-3
+      de: "Einzelne Ausfallpunkte werden auf mehrere Anbieter verteilt."
+      en: "Single points of failure are spread across several providers."
+    - card: c-personal-money-5
+      de: "Multisig und Schlüssel an mehreren Orten verteilen die Kontrolle."
+      en: "Multisig and keys in several places spread control."
+
+S4:
+  de:
+    name: "Freiwillige Zusammenarbeit"
+    adult: "Peer-to-Peer-Netzwerke freier Menschen."
+    child: "Freunde, die sich gegenseitig aussuchen, sind stark."
+    tooltip: "Freiwillige Zusammenarbeit entsteht, wenn Menschen sich aus eigenem Interesse verbinden, ohne Befehl von oben. Solche Netzwerke sind belastbar, weil jeder Teilnehmer bleibt, solange es sich lohnt. In „Die Bremer Stadtmusikanten“ vertreiben vier Tiere, die einander gewählt haben, gemeinsam die Räuber."
+  en:
+    tooltip: "Voluntary cooperation arises when people join out of their own interest, without orders from above. Such networks are resilient because each participant stays as long as it is worthwhile. In The Town Musicians of Bremen four animals who chose each other drive away the robbers together."
+  continuum:
+    - card: c-personal-money-6
+      de: "Direkte Abrechnung von Mensch zu Mensch ist freiwillige Zusammenarbeit beim Geld."
+      en: "Direct settlement from person to person is voluntary cooperation with money."
+    - card: c-personal-health-6
+      de: "Direkte Beziehungen zu Bauern und Metzgern sind ein selbst gewähltes Netzwerk."
+      en: "Direct relationships with farmers and butchers are a self-chosen network."
+
+S5:
+  de:
+    name: "Grenzen der Macht"
+    adult: "Herrschende greifen zu weit, wenn niemand sie bremst."
+    child: "Auch ein König muss sich an die Regeln halten."
+    tooltip: "Macht neigt dazu, sich auszudehnen, wenn ihr keine Grenzen gesetzt werden. Gewaltenteilung, Verfassungen und technische Systeme, die niemand allein ändern kann, sind Wege, diese Grenzen zu ziehen. In „Die kluge Bauerntochter“ verlangt der König nach dem goldenen Mörser auch noch den Stößel."
+  en:
+    tooltip: "Power tends to expand when no limits are set. Separation of powers, constitutions and technical systems that nobody can change alone are ways to draw those limits. In The Peasant's Wise Daughter the king, given the golden mortar, demands the pestle as well."
+  continuum:
+    - card: c-state-money-5
+      de: "Kapitalverkehrskontrollen zeigen, wie staatliche Stärke die Freiheit des Einzelnen begrenzen kann."
+      en: "Capital controls show how state strength can limit individual freedom."
+    - card: c-state-data-4
+      de: "Eine staatlich ausgegebene Identität macht das digitale Leben von einem Aussteller abhängig."
+      en: "A state-issued identity makes digital life depend on a single issuer."
+
+S6:
+  de:
+    name: "Zensurresistenz"
+    adult: "Wahrheit und Werte, die sich nicht zum Schweigen bringen lassen."
+    child: "Niemand kann die Wahrheit am Singen hindern."
+    tooltip: "Zensurresistent ist ein System, wenn keine einzelne Stelle Nachrichten oder Zahlungen sperren kann. Das schützt besonders jene, deren Stimme unbequem ist. Offene Protokolle wie Bitcoin oder Nostr sind dafür gebaut. In „Der singende Knochen“ lässt sich die Wahrheit über den Mord nicht begraben, der Knochen singt sie."
+  en:
+    tooltip: "A system is censorship resistant when no single party can block messages or payments. This especially protects those whose voice is inconvenient. Open protocols like Bitcoin or Nostr are built for it. In The Singing Bone the truth about the murder cannot be buried, the bone sings it."
+  continuum:
+    - card: c-personal-data-6
+      de: "Nostr und offene Protokolle tragen Nachrichten, die keine Plattform löschen kann."
+      en: "Nostr and open protocols carry messages that no platform can delete."
+    - card: c-personal-money-7
+      de: "Zahlen, sparen und abrechnen, ohne dass jemand es verhindern kann."
+      en: "Paying, saving and settling without anyone being able to stop it."
+
+S7:
+  de:
+    name: "Ohne Erlaubnis"
+    adult: "Kein Torwächter entscheidet, wer teilnehmen darf."
+    child: "Du brauchst niemandes Erlaubnis, um mitzumachen."
+    tooltip: "Ein erlaubnisfreies System steht allen offen, die seine Regeln befolgen, ohne dass jemand Zugang gewähren oder verweigern muss. So zählt, was jemand tut, nicht wer er ist. In „Aschenputtel“ kommt die Heldin trotz Verbot der Stiefmutter auf den Ball und überzeugt dort aus eigener Kraft."
+  en:
+    tooltip: "A permissionless system is open to everyone who follows its rules, without anyone having to grant or deny access. What counts is what someone does, not who they are. In Cinderella the heroine reaches the ball despite her stepmother's ban and wins on her own merit."
+  continuum:
+    - card: c-personal-money-7
+      de: "Transaktionen ohne einen Vermittler um Erlaubnis zu fragen."
+      en: "Transacting without asking any intermediary for permission."
+    - card: c-personal-money-4
+      de: "Mit eigener Zahlungsannahme braucht niemand die Zustimmung eines Zahlungsdienstleisters."
+      en: "Accepting payments yourself needs no payment provider's approval."
+
+S8:
+  de:
+    name: "Der verspottete Außenseiter"
+    adult: "Frühe Anwender werden verlacht und behalten später recht."
+    child: "Der, über den sie gelacht haben, gewinnt."
+    tooltip: "Neue Ideen werden oft zuerst belächelt, weil sie nicht ins gewohnte Bild passen. Wer früh daran festhält, braucht Überzeugung und Geduld, bevor andere den Wert erkennen. In „Die drei Sprachen“ wird der Sohn verstoßen, weil er nur Tiersprachen gelernt hat, und gerade dieses Wissen bringt ihm später Schatz und Ansehen."
+  en:
+    tooltip: "New ideas are often ridiculed at first because they do not fit the familiar picture. Holding on to them early takes conviction and patience before others see the value. In The Three Languages the son is cast out for learning only the speech of animals, and that very knowledge later brings him treasure and respect."
+
+# P: Cypherpunk-Haltung
+
+P1:
+  de:
+    name: "Privatsphäre"
+    adult: "Privatsphäre ist Macht, nicht Geheimniskrämerei für Verbrechen."
+    child: "Nicht jeder muss deine Geheimnisse kennen."
+    tooltip: "Privatsphäre ist die Fähigkeit, selbst zu entscheiden, wer was über einen weiß. Sie schützt vor Manipulation, Erpressung und Diskriminierung und ist Voraussetzung für freie Entscheidungen. Das Cypherpunk-Manifest nennt sie notwendig für eine offene Gesellschaft. In „Einäuglein, Zweiäuglein und Dreiäuglein“ ist Zweiäugleins Zaubertischchen nur sicher, solange niemand zusieht."
+  en:
+    tooltip: "Privacy is the ability to decide for yourself who knows what about you. It protects against manipulation, blackmail and discrimination and is a condition for free choices. The Cypherpunk Manifesto calls it necessary for an open society. In One-Eye, Two-Eyes and Three-Eyes the magic table of Two-Eyes is safe only while nobody watches."
+  continuum:
+    - card: c-personal-data-2
+      de: "Hier beginnt Privatsphäre, mit dem Wissen, warum große Dienste kostenlos sind."
+      en: "Privacy starts here, with knowing why the big services are free."
+    - card: c-personal-data-3
+      de: "Verschlüsselte Messenger und weniger geteilte Daten setzen Privatsphäre praktisch um."
+      en: "Encrypted messengers and less shared data put privacy into practice."
+
+P2:
+  de:
+    name: "Geteilte Geheimnisse"
+    adult: "Kryptografie zwischen Parteien, die einander vertrauen."
+    child: "Ein Passwort, das nur Freunde kennen."
+    tooltip: "Ein geteiltes Geheimnis erlaubt zwei Parteien, sich zu erkennen und vertraulich zu sprechen, während Außenstehende nichts verstehen. Moderne Kryptografie macht das auch über offene Netze sicher möglich. Wird das Geheimnis belauscht, ist der Schutz dahin. In „Rapunzel“ hört der Prinz den Ruf der Zauberin mit und benutzt ihn selbst."
+  en:
+    tooltip: "A shared secret lets two parties recognise each other and speak confidentially while outsiders understand nothing. Modern cryptography makes this safe even over open networks. Once the secret is overheard, the protection is gone. In Rapunzel the prince overhears the witch's call and uses it himself."
+  continuum:
+    - card: c-personal-data-3
+      de: "Verschlüsselte Messenger teilen Schlüssel nur zwischen den Gesprächspartnern."
+      en: "Encrypted messengers share keys only between the people talking."
+
+P3:
+  de:
+    name: "Pseudonymität"
+    adult: "Handeln, ohne die eigene Identität preiszugeben."
+    child: "Du kannst helfen, ohne zu sagen, wer du bist."
+    tooltip: "Pseudonymität erlaubt es, unter einem beständigen Namen zu handeln und Ansehen aufzubauen, ohne die bürgerliche Identität offenzulegen. Bitcoins Erfinder trat nur als Satoshi Nakamoto auf. In „Die Wichtelmänner“ arbeiten kleine Helfer nachts für den Schuster, ohne je ihren Namen zu nennen."
+  en:
+    tooltip: "Pseudonymity allows acting under a consistent name and building a reputation without revealing one's legal identity. Bitcoin's creator appeared only as Satoshi Nakamoto. In The Elves and the Shoemaker little helpers work for the shoemaker at night without ever giving their names."
+  continuum:
+    - card: c-personal-data-7
+      de: "Eine kryptografische Identität braucht keinen Ausweis und keine Plattform."
+      en: "A cryptographic identity needs no ID card and no platform."
+
+P4:
+  de:
+    name: "Code ist Gesetz, gehaltene Versprechen"
+    adult: "Regeln, die alle gleich binden."
+    child: "Versprochen ist versprochen."
+    tooltip: "Regeln wirken nur, wenn sie für alle gleich gelten und nicht nachträglich verbogen werden. Software kann solche Regeln durchsetzen, ohne auf den guten Willen einer Instanz angewiesen zu sein, im Alltag beruht dasselbe Prinzip auf gehaltenen Versprechen. In „Der Froschkönig“ zwingt der König seine Tochter, ihr Versprechen an den Frosch zu halten."
+  en:
+    tooltip: "Rules only work when they bind everyone equally and are not bent after the fact. Software can enforce such rules without relying on any authority's goodwill, in daily life the same principle rests on kept promises. In The Frog King the king makes his daughter keep her promise to the frog."
+  continuum:
+    - card: c-personal-money-6
+      de: "Endgültige Abrechnung ohne Rückbuchung, eine Zahlung gilt, wie vereinbart."
+      en: "Final settlement without chargebacks, a payment stands as agreed."
+
+P5:
+  de:
+    name: "Wissen ist Macht"
+    adult: "Lies den Code, verstehe das System."
+    child: "Lerne die Sprache, dann verstehst du die Welt."
+    tooltip: "Wer versteht, wie ein System funktioniert, ist ihm nicht mehr ausgeliefert. Offener Quellcode macht dieses Verständnis für alle zugänglich, die sich die Mühe machen. In „Die weiße Schlange“ lernt ein Diener die Sprache der Tiere und gewinnt damit Hilfe und Glück."
+  en:
+    tooltip: "Whoever understands how a system works is no longer at its mercy. Open source code makes this understanding available to anyone who takes the trouble. In The White Snake a servant learns the language of animals and wins help and fortune with it."
+  continuum:
+    - card: stage-2
+      de: "Abhängigkeiten zu kennen ist der erste Schritt, der nur Wissen kostet."
+      en: "Knowing your dependencies is the first step, and it costs only knowledge."
+    - card: c-personal-attention-4
+      de: "Ein eigenes Notiz- und Wissenssystem macht Gelerntes dauerhaft nutzbar."
+      en: "Your own notes and knowledge system make learning usable for the long run."
+
+P6:
+  de:
+    name: "Macher"
+    adult: "Cypherpunks schreiben Code, Macher statt Redner."
+    child: "Wer etwas tut, bringt etwas in Gang."
+    tooltip: "Cypherpunks warten nicht auf Gesetze oder Erlaubnis, sie bauen die Werkzeuge, die sie brauchen. Funktionierende Systeme überzeugen mehr als Reden darüber. In „Die Wichtelmänner“ fertigen die kleinen Helfer über Nacht Schuhe, die den Schuster aus der Armut holen."
+  en:
+    tooltip: "Cypherpunks do not wait for laws or permission, they build the tools they need. Working systems persuade more than talk about them. In The Elves and the Shoemaker the little helpers make shoes overnight that lift the shoemaker out of poverty."
+  continuum:
+    - card: c-personal-data-4
+      de: "Selbst betriebene Dienste heißen, selbst zu bauen statt nur zu nutzen."
+      en: "Self-hosted services mean building yourself instead of only consuming."
+    - card: c-personal-energy-4
+      de: "Eigene Hardware und eigene Stromversorgung sind gebaute Unabhängigkeit."
+      en: "Your own hardware and power supply are independence you have built."
+
+# E: Ethik
+
+E1:
+  de:
+    name: "Ehrliche Arbeit wird belohnt"
+    adult: "Leistung vor Privileg."
+    child: "Gute Arbeit bringt guten Lohn."
+    tooltip: "Eine gerechte Ordnung belohnt, was jemand leistet, nicht wer er ist oder wen er kennt. Dafür muss der Lohn ehrlicher Arbeit auch seinen Wert behalten, sonst wird Sparen bestraft. In „Frau Holle“ wird die fleißige Tochter für ihre Arbeit mit Gold überschüttet."
+  en:
+    tooltip: "A fair order rewards what someone achieves, not who they are or whom they know. For that, the pay for honest work must keep its value, otherwise saving is punished. In Mother Holle the diligent daughter is showered with gold for her work."
+  continuum:
+    - card: c-personal-money-1
+      de: "Wenn Ersparnisse durch Inflation schrumpfen, verliert ehrliche Arbeit nachträglich an Wert."
+      en: "When savings shrink through inflation, honest work loses value after the fact."
+
+E2:
+  de:
+    name: "Neid und Nachahmung"
+    adult: "Das Ergebnis ohne die Mühe zu kopieren, scheitert."
+    child: "Haben wollen, was andere haben, reicht nicht."
+    tooltip: "Neid sieht nur das Ergebnis, nicht den Weg dorthin. Wer den Erfolg anderer nachahmt, ohne ihre Arbeit und Haltung zu übernehmen, erntet meist das Gegenteil. In „Frau Holle“ springt die faule Schwester ebenfalls in den Brunnen, will aber nicht arbeiten und kehrt mit Pech bedeckt zurück."
+  en:
+    tooltip: "Envy sees only the outcome, not the path to it. Whoever imitates others' success without adopting their work and attitude usually reaps the opposite. In Mother Holle the lazy sister also jumps into the well but will not work, and returns covered in pitch."
+
+E3:
+  de:
+    name: "Verantwortung über Generationen"
+    adult: "Fürsorge über Generationen hinweg."
+    child: "Behandle die Alten so, wie du selbst behandelt werden willst."
+    tooltip: "Verantwortung über Generationen heißt, Werte, Wissen und Fürsorge so zu pflegen, dass sie weitergegeben werden können. Wer nur an die eigene Zeit denkt, verbraucht, was anderen zusteht. In „Der alte Großvater und der Enkel“ schnitzt das Kind einen Trog für die Eltern und zeigt ihnen, wie sie den Großvater behandeln."
+  en:
+    tooltip: "Stewardship means caring for values, knowledge and people so that they can be handed on. Whoever thinks only of their own time uses up what belongs to others. In The Old Man and His Grandson the child carves a trough for his parents and shows them how they treat the grandfather."
+  continuum:
+    - card: c-personal-money-5
+      de: "Ein geplantes Erbe ist Fürsorge, die über das eigene Leben hinausreicht."
+      en: "A planned inheritance is care that reaches beyond your own life."
+    - card: c-enterprise-health-5
+      de: "Nachfolgepläne sichern, dass Können die nächste Generation erreicht."
+      en: "Succession plans make sure skill reaches the next generation."
+
+E4:
+  de:
+    name: "Eigenes Risiko tragen (Skin in the Game)"
+    adult: "Die Folgen treffen die, die handeln."
+    child: "Was du tust, kommt zu dir zurück."
+    tooltip: "Wer entscheidet, soll auch die Folgen tragen, sonst werden Risiken auf andere abgewälzt. Diese Verbindung von Handeln und Haftung macht Entscheidungen ehrlicher und vorsichtiger. In „Der Nagel“ spart ein Kaufmann sich die Mühe, einen fehlenden Hufnagel ersetzen zu lassen, und verliert am Ende sein Pferd."
+  en:
+    tooltip: "Those who decide should also bear the consequences, otherwise risks are shifted onto others. This link between action and liability makes decisions more honest and more careful. In The Nail a merchant skips having a missing horseshoe nail replaced and loses his horse in the end."
+  continuum:
+    - card: c-personal-health-7
+      de: "Wer die Verantwortung für die eigene Gesundheit übernimmt, trägt auch die Folgen selbst."
+      en: "Taking responsibility for your own health means bearing its consequences yourself."

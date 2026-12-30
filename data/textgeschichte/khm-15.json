@@ -1,0 +1,184 @@
+{
+ "tale": "15",
+ "features": [
+  {
+   "id": "mutter",
+   "de": "„Mutter“ genannt",
+   "en": "called “Mutter”, mother"
+  },
+  {
+   "id": "stiefmutter",
+   "de": "„Stiefmutter“ genannt",
+   "en": "called “Stiefmutter”, stepmother"
+  },
+  {
+   "id": "theuerung",
+   "de": "„Theuerung“ als Ursache der Not",
+   "en": "“Theuerung”, rising prices, as the cause of hardship"
+  },
+  {
+   "id": "batzen",
+   "de": "Kiesel glänzen „wie Batzen“, wie Münzen",
+   "en": "pebbles shine “like Batzen”, like coins"
+  },
+  {
+   "id": "ente",
+   "de": "Die Ente trägt die Kinder über das Wasser",
+   "en": "the duck carries the children across the water"
+  },
+  {
+   "id": "gott",
+   "de": "Erwähnungen Gottes",
+   "en": "mentions of God"
+  },
+  {
+   "id": "hexe",
+   "de": "„Hexe“ genannt",
+   "en": "called “Hexe”, witch"
+  }
+ ],
+ "editions": [
+  {
+   "year": 1812,
+   "edition": 1,
+   "words": 2163,
+   "counts": {
+    "mutter": 11,
+    "stiefmutter": 0,
+    "theuerung": 0,
+    "batzen": 2,
+    "ente": 0,
+    "gott": 3,
+    "hexe": 4
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Gretel_(1812)"
+  },
+  {
+   "year": 1819,
+   "edition": 2,
+   "words": 2107,
+   "counts": {
+    "mutter": 11,
+    "stiefmutter": 0,
+    "theuerung": 0,
+    "batzen": 2,
+    "ente": 3,
+    "gott": 3,
+    "hexe": 4
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1819)"
+  },
+  {
+   "year": 1837,
+   "edition": 3,
+   "words": 2112,
+   "counts": {
+    "mutter": 11,
+    "stiefmutter": 0,
+    "theuerung": 0,
+    "batzen": 2,
+    "ente": 3,
+    "gott": 3,
+    "hexe": 4
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1837)"
+  },
+  {
+   "year": 1840,
+   "edition": 4,
+   "words": 2117,
+   "counts": {
+    "mutter": 2,
+    "stiefmutter": 4,
+    "theuerung": 0,
+    "batzen": 2,
+    "ente": 3,
+    "gott": 2,
+    "hexe": 4
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1840)"
+  },
+  {
+   "year": 1843,
+   "edition": 5,
+   "words": 2624,
+   "counts": {
+    "mutter": 2,
+    "stiefmutter": 1,
+    "theuerung": 1,
+    "batzen": 2,
+    "ente": 5,
+    "gott": 3,
+    "hexe": 7
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1843)"
+  },
+  {
+   "year": 1850,
+   "edition": 6,
+   "words": 2679,
+   "counts": {
+    "mutter": 2,
+    "stiefmutter": 1,
+    "theuerung": 1,
+    "batzen": 2,
+    "ente": 5,
+    "gott": 3,
+    "hexe": 8
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1850)"
+  },
+  {
+   "year": 1857,
+   "edition": 7,
+   "words": 2679,
+   "counts": {
+    "mutter": 2,
+    "stiefmutter": 1,
+    "theuerung": 1,
+    "batzen": 2,
+    "ente": 5,
+    "gott": 3,
+    "hexe": 8
+   },
+   "url": "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1857)"
+  }
+ ],
+ "events": [
+  {
+   "year": 1812,
+   "feature": "mutter",
+   "kind": "present"
+  },
+  {
+   "year": 1840,
+   "feature": "stiefmutter",
+   "kind": "added"
+  },
+  {
+   "year": 1843,
+   "feature": "theuerung",
+   "kind": "added"
+  },
+  {
+   "year": 1812,
+   "feature": "batzen",
+   "kind": "present"
+  },
+  {
+   "year": 1819,
+   "feature": "ente",
+   "kind": "added"
+  },
+  {
+   "year": 1812,
+   "feature": "gott",
+   "kind": "present"
+  },
+  {
+   "year": 1812,
+   "feature": "hexe",
+   "kind": "present"
+  }
+ ]
+}

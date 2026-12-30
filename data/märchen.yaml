@@ -1,0 +1,1098 @@
+# Märchen-Daten: englische Titel (modern und Margaret Hunt 1884), deutsche Übersetzungen der Katalogtexte, Einleitungen der starken Märchen.
+# Hunt-Titel aus dem Inhaltsverzeichnis von Grimm's Household Tales, Volume 1 und 2, auf en.wikisource.org.
+
+"1":
+  en:
+    title: The Frog King
+    hunt: The Frog-King, or Iron Henry
+  de:
+    link: "Der König zwingt die Prinzessin, ihr Versprechen gegenüber dem Frosch zu halten."
+"2":
+  en:
+    title: Cat and Mouse in Partnership
+    hunt: Cat and Mouse in Partnership
+  de:
+    link: "Vorräte für den Winter werden in der Kirche verwahrt und vom vertrauten Partner heimlich aufgefressen."
+    lesson: "Wenn jemand anderes deinen Schatz aufbewahrt, frisst er ihn vielleicht auf."
+    question: "Wo würdest du deinen Schatz verstecken?"
+    chapter: "C2 Gegenparteirisiko"
+  intro:
+    de: "Katze und Maus kaufen gemeinsam ein Töpfchen Fett für den Winter und verstecken es in der Kirche unter dem Altar, wo es sicher scheint. Doch die Katze erfindet dreimal eine Kindstaufe, bei der sie Patin sein soll, und nascht jedes Mal heimlich vom Vorrat. Die Namen der angeblichen Patenkinder, Hautab, Halbaus und Ganzaus, verraten den Schwund Schritt für Schritt, aber die Maus fragt nie nach und geht nie selbst nachsehen. Erst im Winter, als der Topf leer ist, erkennt sie die Wahrheit, und da ist es zu spät. Das Märchen zeigt zweierlei: Wer spart und vorsorgt, handelt klug, doch wer seinen Vorrat einem anderen zur Aufbewahrung überlässt, trägt dessen Risiko mit. Vertrauen ersetzt keine Kontrolle, und ein sicherer Ort nützt nichts, wenn der Partner jederzeit hineinkommt."
+    en: "A cat and a mouse set up house together and buy a little pot of fat for the winter, hiding it under the church altar where surely no one would dare to touch it. Then the cat invents three christenings and slips away each time to lick a little more. The names she gives the godchildren, Top-off, Half-gone and All-gone, spell out the loss, yet the mouse never asks a sharp question or goes to look for herself. When winter comes the pot is empty, and the mouse learns the truth too late. The tale praises putting something aside for hard times, but it also shows the danger of letting someone else guard your savings. A safe place is only as safe as the one who can get into it."
+"3":
+  en:
+    title: Mary's Child
+    hunt: Our Lady's Child
+  de:
+    link: "Die Lüge über die geöffnete Tür hat dauerhafte Folgen."
+"4":
+  en:
+    title: The Story of the Youth Who Went Forth to Learn What Fear Was
+    hunt: The Story of the Youth who went forth to learn what Fear was
+  de:
+    link: "Ein Held, der keine Furcht kennt, gelesen als immun gegen FUD, also gegen Angst, Unsicherheit und Zweifel."
+"5":
+  en:
+    title: The Wolf and the Seven Young Kids
+    hunt: The Wolf and the Seven Little Kids
+  de:
+    link: "Der Wolf verstellt seine Stimme und macht seine Pfote weiß, die Geißlein prüfen das falsche Signal."
+    lesson: "Prüfe mehr als eine Sache, bevor du die Tür öffnest."
+    question: "Woran erkennst du, dass es wirklich Mama ist?"
+    chapter: "V4 Social Engineering"
+  intro:
+    de: "Bevor die Geißenmutter in den Wald geht, warnt sie ihre sieben Kinder: An seiner rauen Stimme und seinen schwarzen Pfoten sollen sie den Wolf erkennen. Der Wolf lernt einfach die Prüfung auswendig. Er frisst Kreide, damit seine Stimme sanft klingt, und lässt sich vom Bäcker Teig und vom Müller Mehl auf die Pfote streichen. Die Geißlein prüfen also, aber sie prüfen nur Merkmale, die der Angreifer längst kennt und fälschen kann. Als eine weiße Pfote am Fenster erscheint, öffnen sie die Tür, und sechs werden verschlungen. Nur das jüngste rettet sich im Uhrkasten und kann der Mutter alles erzählen. Die Geschichte zeigt, wie Täuschung funktioniert: Der Betrüger studiert die Kontrollfragen und richtet sich danach. Wer sicher sein will, prüft mehr als ein Zeichen."
+    en: "Before going into the forest, the mother goat warns her seven kids that the wolf can be known by his rough voice and black feet. The wolf simply learns the test. He eats chalk to soften his voice and has the baker and the miller cover his paw with dough and flour. The kids do check, but they check only the signs the attacker already knows how to fake. When a white paw appears at the window, they open the door, and six of them are swallowed. Only the youngest, hidden in the clock case, survives to tell their mother everything. The story shows how a trickster works: he studies the guard's questions and prepares his answers. Real safety needs more than one signal, ideally something only the true person could know."
+"6":
+  en:
+    title: Faithful John
+    hunt: Faithful John
+  de:
+    link: "Der Diener hütet unter großen Opfern die Geheimnisse, die er von den Raben erfahren hat."
+"7":
+  en:
+    title: The Good Bargain
+"8":
+  en:
+    title: The Wonderful Musician
+"9":
+  en:
+    title: The Twelve Brothers
+    hunt: The Twelve Brothers
+  de:
+    link: "Sieben Jahre Schweigen, um die Brüder zu retten."
+"10":
+  en:
+    title: The Pack of Ragamuffins
+"11":
+  en:
+    title: Brother and Sister
+    hunt: Brother and Sister
+  de:
+    link: "Das Brüderchen widersteht zweimal, trinkt beim dritten Mal und wird verwandelt; später wird eine falsche Königin untergeschoben."
+"12":
+  en:
+    title: Rapunzel
+    hunt: Rapunzel
+  de:
+    link: "Der Diebstahl aus dem Garten kostet ein Kind; das Losungswort wird belauscht und nachgeahmt."
+"13":
+  en:
+    title: The Three Little Men in the Woods
+    hunt: The Three Little Men in the Wood
+  de:
+    link: "Freundlichkeit wird belohnt, Unhöflichkeit bestraft."
+"14":
+  en:
+    title: The Three Spinners
+    hunt: The Three Spinners
+  de:
+    link: "Gegenüber der Königin wird eine unmögliche Leistung behauptet, als Gegenstück zu Rumpelstilzchen zu lesen."
+"15":
+  en:
+    title: Hansel and Gretel
+    link: "Rising prices drive the family out; pebbles (durable) work, bread crumbs (perishable) fail; the cake house is a honeypot; Gretel saves herself"
+    hunt: Hänsel and Grethel
+  de:
+    link: "Die Teuerung treibt die Familie hinaus; Kieselsteine (beständig) funktionieren, Brotkrumen (vergänglich) versagen; das Kuchenhaus als Honeypot; Gretel rettet sich selbst."
+    lesson: "Kieselsteine halten, Brotkrumen nicht. Ein Kuchenhaus ist eine Falle."
+    question: "Warum haben die Kieselsteine funktioniert und die Krumen nicht?"
+    chapter: "M5 Beständigkeit, M3 Teuerung"
+"16":
+  en:
+    title: The Three Snake-Leaves
+"17":
+  en:
+    title: The White Snake
+    hunt: The White Snake
+  de:
+    link: "Der Diener lernt die Sprache der Tiere und gewinnt durch Wissen und Gegenseitigkeit."
+"18":
+  en:
+    title: The Straw, the Coal, and the Bean
+"19":
+  en:
+    title: The Fisherman and His Wife
+    hunt: The Fisherman and his Wife
+  de:
+    link: "Endlose Forderungen an eine Quelle, die nichts zu kosten scheint, und am Ende sitzen beide wieder im Pisspott."
+    lesson: "Immer mehr zu wollen, kann dich alles kosten."
+    question: "Wann ist genug genug?"
+    chapter: "M9 Grenzenlose Wünsche"
+  intro:
+    de: "Ein armer Fischer fängt einen Butt, der in Wahrheit ein verwunschener Prinz ist, und lässt ihn wieder frei. Seine Frau schickt ihn zurück ans Meer: Erst will sie eine Hütte statt des Pisspotts, dann ein steinernes Schloss, dann will sie König, Kaiser und Papst werden. Jeder Wunsch wird erfüllt, und jeder macht sie nur für eine Nacht zufrieden. Mit jeder Bitte wird das Meer dunkler und unruhiger, bis es schwarz tobt, als sie schließlich wie der liebe Gott die Sonne aufgehen lassen will. Da sitzt sie wieder im Pisspott. Das Märchen erzählt von einer Quelle, die scheinbar nichts kostet, und von Wünschen, die keine Grenze kennen. Was ohne Mühe kommt, wird nicht geschätzt, und wer nie genug hat, verliert am Ende auch das, was er hatte."
+    en: "A poor fisherman catches a flounder that turns out to be an enchanted prince, and lets it go. His wife, living in a miserable hovel, sends him back to the shore to ask for a cottage, then a stone castle, then to be king, emperor and pope. Each wish is granted, and each satisfies her for just one night. With every request the sea turns darker and wilder, until it is black and raging when she demands to make the sun rise like God. At that moment everything vanishes and she is back in the hovel. The tale is about a source that seems to cost nothing and about wants that have no ceiling. What comes without effort is not valued, and whoever never has enough ends up losing even what was there."
+"20":
+  en:
+    title: The Brave Little Tailor
+    link: "His boast of \"seven at one blow\" is believed without checking; the king breaks his promise"
+    hunt: The Valiant Little Tailor
+  de:
+    link: "„Sieben auf einen Streich“ wird ungeprüft geglaubt; der König bricht sein Versprechen."
+"21":
+  en:
+    title: Cinderella
+    hunt: Cinderella
+  de:
+    link: "Ein Torwächter verwehrt ihr den Ball; die Vögel helfen bei den Linsen; der Schuh als Beweis, der nur der wahren Besitzerin passt; die Schwestern schneiden sich Zehe und Ferse ab, um ihn zu fälschen."
+    lesson: "Niemand kann dich aufhalten, wenn du bereit bist. Der echte Schuh passt nur der echten Besitzerin."
+    question: "Warum konnten die Schwestern den Schuh nicht tragen?"
+    chapter: "V2 Fälschung, S7 Erlaubnisfrei"
+  intro:
+    de: "Aschenputtel darf nicht zum Fest des Königs, obwohl sie die Bedingung der Stiefmutter erfüllt und die Linsen aus der Asche gelesen hat. Die Tauben helfen ihr beim Auslesen, und der Baum auf dem Grab der Mutter schenkt ihr ein Kleid, sodass sie ohne Erlaubnis zum Ball geht und tanzt. Der Prinz hält am Ende nur einen goldenen Schuh in der Hand. Die Stiefschwestern wollen ihn um jeden Preis tragen, die eine hackt sich die Zehe ab, die andere ein Stück Ferse, doch die Tauben rufen: „Rucke di guck, Blut ist im Schuck.“ Der Schuh ist ein Echtheitsbeweis, der nur einer Einzigen passt. Das Märchen zeigt, wie Torwächter scheitern, wie freiwillige Helfer den Unterschied machen und warum sich ein echter Nachweis nicht fälschen lässt."
+    en: "Cinderella is barred from the king's festival even after she completes the impossible task her stepmother sets, picking lentils out of the ashes. The doves help her sort them, and the tree on her mother's grave gives her a gown, so she goes to the ball without anyone's permission. In the end the prince is left holding a single golden slipper. The stepsisters are desperate to make it fit, one cutting off a toe and the other a piece of her heel, but the doves call out that there is blood in the shoe. The slipper works as proof that only the true owner can provide. The story shows gatekeepers failing, voluntary helpers making the difference, and why genuine proof cannot be faked, however much someone is willing to cut away."
+"22":
+  en:
+    title: The Riddle
+"23":
+  en:
+    title: The Mouse, the Bird, and the Sausage
+    hunt: The Mouse, the Bird, and the Sausage
+  de:
+    link: "Die Arbeitsteilung funktioniert, bis die Rollen getauscht werden."
+"24":
+  en:
+    title: Mother Holle
+    hunt: Mother Holle
+  de:
+    link: "Goldmarie arbeitet und verdient Gold; Pechmarie geht denselben Weg, ohne die Arbeit zu tun."
+    lesson: "Echter Schatz braucht echte Arbeit."
+    question: "Warum bekam Pechmarie Pech statt Gold?"
+    chapter: "M6 Proof of Work"
+  intro:
+    de: "Die fleißige Tochter fällt in den Brunnen und erwacht in einer anderen Welt. Unterwegs zieht sie das Brot aus dem Ofen, schüttelt den Apfelbaum und dient danach treu bei Frau Holle, deren Betten sie so kräftig aufschüttelt, dass es auf der Erde schneit. Zum Abschied regnet Gold auf sie herab. Die faule Schwester will dasselbe, springt absichtlich in den Brunnen, lässt aber Brot und Äpfel links liegen und mag schon am dritten Tag morgens nicht mehr aufstehen. Statt Gold bekommt sie Pech, das ihr Leben lang nicht mehr abgeht. Das Märchen sagt deutlich, dass der Lohn nicht aus dem Weg entsteht, sondern aus der Arbeit, die man unterwegs leistet. Wer nur das Ergebnis kopiert, erhält nicht den Lohn, sondern das Gegenteil."
+    en: "The hardworking daughter falls into a well and wakes in another world. On her way she takes the bread out of the oven, shakes the apple tree, and then serves Mother Holle faithfully, shaking out the bedding so hard that it snows on earth. When she leaves, a shower of gold falls on her. Her lazy sister wants the same reward, so she jumps into the well on purpose, but she walks past the bread and the apples and by the third day cannot be bothered to get up in the morning. Instead of gold she receives pitch that will not wash off. The tale makes a clear point: the reward does not come from following the same path but from the work done along it. Copying the outcome without the effort earns the opposite."
+"25":
+  en:
+    title: The Seven Ravens
+    hunt: The Seven Ravens
+  de:
+    link: "Die Schwester verliert das Knöchelchen, das als Schlüssel dient, und nimmt ihren eigenen Finger als Schlüssel."
+"26":
+  en:
+    title: Little Red Riding Hood
+    hunt: Little Red-Cap
+  de:
+    link: "Vom Weg abkommen, einem Fremden vertrauen, eine vorgetäuschte Großmutter."
+    lesson: "Bleib auf deinem Weg und prüf, wer im Bett liegt."
+    question: "Was sah an der Großmutter merkwürdig aus?"
+    chapter: "V1 Nicht vertrauen, prüfen"
+  intro:
+    de: "Rotkäppchen soll der kranken Großmutter Kuchen und Wein bringen und dabei nicht vom Weg abgehen. Doch der freundliche Wolf schwatzt ihr die schönen Blumen auf, und sie erzählt ihm bereitwillig, wo die Großmutter wohnt. Der Wolf ist schneller, frisst die Alte und legt sich in ihr Bett. Rotkäppchen merkt sehr wohl, dass etwas nicht stimmt: die großen Ohren, die großen Augen, die großen Hände, das entsetzlich große Maul. Sie stellt die richtigen Fragen, zieht aber keine Schlüsse aus den Antworten. Erst der Jäger holt beide wieder heraus. Das Märchen zeigt, wie Betrug meistens beginnt: mit einem netten Gespräch, einer kleinen Ablenkung und einer harmlosen Auskunft. Wer Zweifel hat, sollte ihnen trauen und lieber nachprüfen, wer da wirklich im Bett liegt."
+    en: "Little Red Riding Hood is sent to her sick grandmother with cake and wine and told not to stray from the path. A friendly wolf talks her into picking flowers, and she cheerfully tells him where her grandmother lives. He gets there first, swallows the old woman and climbs into her bed. Little Red Riding Hood does notice that something is off: the big ears, the big eyes, the big hands, the terribly big mouth. She asks all the right questions but does not act on the answers. Only the huntsman saves them both. The story shows how deception usually begins, with a pleasant chat, a small distraction and a harmless piece of information. When something looks wrong, trust that feeling and check who is really lying in the bed."
+"27":
+  en:
+    title: The Bremen Town Musicians
+    hunt: The Bremen Town-Musicians
+  de:
+    link: "Von ihren Herren ausgemustert, steigen sie aus, arbeiten zusammen und nehmen das Haus der Räuber ein."
+    lesson: "Wenn dich niemand will, such dir Freunde und baut gemeinsam etwas Neues."
+    question: "Was können Freunde, was einer allein nicht kann?"
+    chapter: "S2 Ausstieg, S4 Freiwillige Zusammenarbeit"
+  intro:
+    de: "Ein Esel, ein Hund, eine Katze und ein Hahn haben ihren Herren lange gedient und sollen nun beseitigt werden, weil sie alt geworden sind. Statt um Gnade zu bitten, ziehen sie los, denn „etwas Besseres als den Tod findest du überall“. Allein wäre jeder von ihnen verloren, gemeinsam sind sie stark. Im Wald stellen sie sich aufeinander, musizieren auf ihre Art und jagen damit die Räuber aus deren Haus. Als ein Räuber nachts zurückschleicht, kratzt, beißt, tritt und kräht jedes Tier mit dem, was es am besten kann. Nach Bremen kommen sie nie, denn das neue Zuhause gefällt ihnen zu gut. Das Märchen erzählt vom Mut, ein System zu verlassen, das einen nicht mehr will, und von der Kraft einer Gemeinschaft, die man selbst wählt."
+    en: "A donkey, a dog, a cat and a rooster have served their masters for years and are now to be got rid of because they are old. Instead of begging for mercy, they leave, telling each other that something better than death can be found anywhere. Alone each would be lost, together they are formidable. In the forest they climb onto one another's backs, make their own kind of music and frighten the robbers out of their house. When one robber creeps back at night, each animal scratches, bites, kicks or crows with whatever it does best. They never reach Bremen, because they like their new home too much. The tale is about the courage to walk away from a system that no longer wants you, and the strength of freely chosen cooperation."
+"28":
+  en:
+    title: The Singing Bone
+    hunt: The Singing Bone
+  de:
+    link: "Mord und gestohlener Ruhm werden Jahre später von einem singenden Knochen aufgedeckt."
+    lesson: "Die Wahrheit kommt immer ans Licht."
+    question: "Kann man eine Lüge für immer verstecken?"
+    chapter: "V7 Die Wahrheit kommt ans Licht"
+  intro:
+    de: "Ein Wildschwein verwüstet das Land, und der König verspricht dem, der es erlegt, seine Tochter. Der jüngere von zwei Brüdern, arglos und gutherzig, tötet das Tier mit einem Speer, den ihm ein kleines Männlein geschenkt hat. Der ältere erschlägt ihn auf einer Brücke, verscharrt ihn und gibt sich vor dem König als Held aus. Er heiratet die Prinzessin, und viele Jahre scheint die Lüge zu halten. Dann findet ein Hirte ein Knöchlein im Sand unter der Brücke, schnitzt daraus ein Mundstück für sein Horn, und das Horn singt von selbst, was damals geschah. Kein Schweigen und kein Grab können es aufhalten. Das Märchen zeigt, dass gestohlener Ruhm auf Sand gebaut ist und dass sich die Wahrheit irgendwann ihre eigene Stimme sucht."
+    en: "A wild boar ravages the country, and the king promises his daughter to whoever kills it. The younger of two brothers, innocent and kind-hearted, slays it with a spear given to him by a little man. His elder brother strikes him dead on a bridge, buries him and presents himself to the king as the hero. He marries the princess, and for many years the lie seems safe. Then a shepherd finds a small bone in the sand under the bridge, carves it into a mouthpiece for his horn, and the horn begins to sing on its own about what happened. No silence and no grave can stop it. The tale shows that stolen credit rests on nothing solid and that the truth will eventually find a voice of its own."
+"29":
+  en:
+    title: The Devil with the Three Golden Hairs
+    hunt: The Devil with the Three Golden Hairs
+  de:
+    link: "Der gierige König jagt dem Gold nach und muss am Ende selbst als Fährmann übersetzen."
+"30":
+  en:
+    title: The Louse and the Flea
+"31":
+  en:
+    title: The Girl Without Hands
+    hunt: The Girl without Hands
+  de:
+    link: "Der Müller tauscht „was hinter der Mühle steht“ gegen Reichtum, nur für die Erwachsenenseite."
+"32":
+  en:
+    title: Clever Hans
+"33":
+  en:
+    title: The Three Languages
+    hunt: The Three Languages
+  de:
+    link: "Der Sohn wird für sein nutzloses Wissen verspottet, das ihm später einen Schatz einbringt."
+"34":
+  en:
+    title: Clever Elsie
+    hunt: Clever Elsie
+  de:
+    link: "Gelähmt von eingebildeten künftigen Unglücken."
+"35":
+  en:
+    title: The Tailor in Heaven
+"36":
+  en:
+    title: The Wishing-Table, the Gold-Donkey, and the Cudgel in the Sack
+    hunt: The Wishing-Table, the Gold-Ass, and the Cudgel in the Sack
+  de:
+    link: "Der Goldesel erschafft Geld aus dem Nichts; der Wirt vertauscht jedes Stück, das man ihm über Nacht anvertraut."
+    lesson: "Lass deinen Schatz nicht über Nacht bei einem Fremden."
+    question: "Wer sollte deinen Schatz aufbewahren?"
+    chapter: "C2 Gegenparteirisiko, M2 Geld aus dem Nichts"
+  intro:
+    de: "Drei Brüder lernen jeder ein Handwerk und bekommen zum Abschied ein Wunderding: ein Tischchen, das sich auf Zuruf mit Essen deckt, einen Esel, der auf das Wort „Bricklebrit“ Goldstücke speit, und einen Knüppel, der auf Befehl aus dem Sack springt. Die beiden älteren kehren auf dem Heimweg im selben Wirtshaus ein und lassen ihre Schätze über Nacht in der Obhut des Wirts. Der tauscht sie heimlich gegen wertlose Doppelgänger aus, und zu Hause blamieren sich beide vor der ganzen Verwandtschaft. Erst der Jüngste, gewarnt durch die Briefe seiner Brüder, holt mit dem Knüppel alles zurück. Das Märchen spielt mit dem Traum von Reichtum ohne Arbeit und zeigt zugleich, wie gefährlich es ist, seinen Besitz einem Fremden anzuvertrauen, den man nicht kontrollieren kann."
+    en: "Three brothers each learn a trade and receive a marvel as wages: a table that sets itself with food, a donkey that spits out gold coins at the word Bricklebrit, and a cudgel that jumps out of its sack on command. On their way home the two elder brothers stop at the same inn and leave their treasures in the landlord's care overnight. He quietly swaps them for worthless look-alikes, and each brother is humiliated in front of the whole family. Only the youngest, warned by his brothers' letters, uses the cudgel to win everything back. The tale plays with the old dream of wealth without work, and at the same time shows how risky it is to hand your property to a stranger you cannot check."
+"37":
+  en:
+    title: Thumbling
+    hunt: Thumbling
+  de:
+    link: "Klein, aber klug, und nie lange gefangen."
+"38":
+  en:
+    title: The Wedding of Mrs. Fox
+"39":
+  en:
+    title: The Elves and the Shoemaker
+    hunt: The Elves
+  de:
+    link: "Anonyme Erbauer arbeiten nachts und verschwinden, sobald man sie erkennt, eine Parallele zu Satoshi."
+    lesson: "Helfer müssen nicht berühmt sein."
+    question: "Warum sind die Männlein fortgegangen?"
+    chapter: "P3 Pseudonymität, P6 Erbauer"
+  intro:
+    de: "Ein Schuhmacher ist so arm, dass er nur noch Leder für ein einziges Paar Schuhe hat. Er schneidet es abends zu, und am Morgen stehen die Schuhe fertig da, so meisterhaft genäht, dass ein Käufer mehr bezahlt als üblich. Nacht für Nacht geht es so weiter, bis der Mann wieder wohlhabend ist. Kurz vor Weihnachten legt er sich mit seiner Frau auf die Lauer und sieht zwei kleine nackte Männlein flink arbeiten. Aus Dankbarkeit nähen die beiden ihnen winzige Kleider. Die Wichtel ziehen sie an, tanzen zur Tür hinaus und kommen nie wieder. Das Märchen erzählt von Helfern, die nichts für sich verlangen, keinen Namen brauchen und gerade dann verschwinden, als man sie erkennt. Was bleibt, ist ihr Werk, und das trägt weiter."
+    en: "A shoemaker is so poor that he has leather left for only one pair of shoes. He cuts it out in the evening, and in the morning the shoes stand finished, stitched so well that a customer pays more than the usual price. Night after night it happens again, until the man is comfortable once more. Shortly before Christmas he and his wife hide to watch and see two little naked men working at great speed. Out of gratitude the couple sew them tiny clothes. The elves put them on, dance out of the door and never return. The tale is about helpers who ask nothing for themselves, need no name and vanish precisely when they are recognised. What remains is their work, and it keeps the household going."
+"40":
+  en:
+    title: The Robber Bridegroom
+    hunt: The Robber Bridegroom
+  de:
+    link: "Die Braut beweist das Verbrechen bei der Hochzeit mit einem Beweisstück, nur für die Erwachsenenseite."
+"41":
+  en:
+    title: Herr Korbes
+"42":
+  en:
+    title: The Godfather
+"43":
+  en:
+    title: Frau Trude
+"44":
+  en:
+    title: Godfather Death
+    hunt: Godfather Death
+  de:
+    link: "Lebenslichter: Die Zeit ist das einzige Gut mit fest begrenztem Vorrat."
+"45":
+  en:
+    title: Thumbling's Travels
+"46":
+  en:
+    title: Fitcher's Bird
+    hunt: Fitcher's Bird
+  de:
+    link: "Ein verborgener Fleck enthüllt die Wahrheit; die dritte Schwester siegt durch List und Verkleidung, nur für die Erwachsenenseite."
+"47":
+  en:
+    title: The Juniper Tree
+    hunt: The Juniper-Tree
+  de:
+    link: "Das Lied des ermordeten Kindes deckt das Verbrechen auf, nur für die Erwachsenenseite."
+"48":
+  en:
+    title: Old Sultan
+    hunt: Old Sultan
+  de:
+    link: "Der alte Hund wird nach treuen Diensten verstoßen."
+"49":
+  en:
+    title: The Six Swans
+    hunt: The Six Swans
+  de:
+    link: "Sechs Jahre schweigende Arbeit, um den Zauber zu brechen."
+"50":
+  en:
+    title: Sleeping Beauty
+    hunt: Little Briar-Rose
+  de:
+    link: "Es gibt nur zwölf goldene Teller, also wird die dreizehnte weise Frau nicht eingeladen; hundert Jahre Geduld."
+"51":
+  en:
+    title: Foundling-Bird
+    hunt: Fundevogel
+  de:
+    link: "„Verlässt du mich nicht, so verlass ich dich auch nicht“: Gegenseitige Treue schlägt die Verfolgerin."
+"52":
+  en:
+    title: King Thrushbeard
+    hunt: King Thrushbeard
+  de:
+    link: "Hochmut wird gedemütigt."
+"53":
+  en:
+    title: Snow White
+    hunt: Little Snow-White
+  de:
+    link: "Der Spiegel lässt sich nicht zum Lügen bringen; der vergiftete Apfel als Honeypot; die Zwerge schürfen Erz."
+"54":
+  en:
+    title: The Knapsack, the Hat, and the Horn
+"55":
+  en:
+    title: Rumpelstiltskin
+    hunt: Rumpelstiltskin
+  de:
+    link: "Die Prahlerei mit Gold aus Stroh; der König verlangt jede Nacht mehr; der Preis ist das erstgeborene Kind; der Bann bricht, sobald der Name bekannt ist."
+    lesson: "Gold aus Stroh ist zu schön, um wahr zu sein, und der Preis kommt später."
+    question: "Was hat die Königin versprochen, und gehörte es ihr überhaupt?"
+    chapter: "M2 Geld aus dem Nichts, M8 Schulden"
+  intro:
+    de: "Ein Müller prahlt vor dem König, seine Tochter könne Stroh zu Gold spinnen. Der König sperrt sie ein, und jede Nacht wird die Kammer größer und die Forderung höher. Ein Männlein spinnt für sie, erst für ihr Halsband, dann für ihren Ring, und in der dritten Nacht, als sie nichts mehr hat, verspricht sie ihm ihr erstes Kind. Das Gold aus dem Nichts macht sie zur Königin, doch die Rechnung kommt später. Retten kann sie nur ein einziges Geheimnis, der Name des Männleins. Ein Bote belauscht es im Wald, wie es ums Feuer springt und singt: „Ach, wie gut, dass niemand weiß, dass ich Rumpelstilzchen heiß!“ Das Märchen erzählt von Reichtum ohne Gegenwert, von Versprechen auf Kosten der Zukunft und davon, wie ein ausgesprochenes Geheimnis den Bann bricht."
+    en: "A miller boasts to the king that his daughter can spin straw into gold. The king locks her up, and each night the room grows larger and the demand higher. A little man spins for her, first for her necklace, then for her ring, and on the third night, with nothing left to give, she promises him her firstborn child. Gold out of nothing makes her queen, but the bill arrives later. Only one secret can save her: the little man's name. A messenger overhears him hopping round his fire in the woods, gloating that nobody knows he is called Rumpelstiltskin. The tale is about wealth with nothing behind it, promises paid for by the next generation, and how a hidden truth, once spoken aloud, breaks the spell."
+"56":
+  en:
+    title: Sweetheart Roland
+"57":
+  en:
+    title: The Golden Bird
+    hunt: The Golden Bird
+  de:
+    link: "Die Brüder wählen das bequeme Wirtshaus; der Held wählt gegen jeden Rat immer wieder den goldenen statt des hölzernen Käfigs."
+"58":
+  en:
+    title: The Dog and the Sparrow
+"59":
+  en:
+    title: Frederick and Catherine
+    hunt: Frederick and Catherine
+  de:
+    link: "Sie tauscht Gold gegen Tontöpfe, weil sie nicht weiß, was Gold ist."
+"60":
+  en:
+    title: The Two Brothers
+    hunt: The Two Brothers
+  de:
+    link: "Der Marschall zeigt die Drachenköpfe vor; der Held beweist seinen Sieg mit den herausgeschnittenen Zungen."
+"61":
+  en:
+    title: The Little Peasant
+    hunt: The Little Peasant
+  de:
+    link: "Gierige Dorfbewohner folgen einem Schwindel ins Wasser."
+"62":
+  en:
+    title: The Queen Bee
+    hunt: The Queen Bee
+  de:
+    link: "Der Dummling schützt die Tiere, und sie lösen seine Aufgaben."
+"63":
+  en:
+    title: The Three Feathers
+    hunt: The Three Feathers
+  de:
+    link: "Der Dummling leistet die echte Arbeit, während die Brüder Abkürzungen nehmen."
+"64":
+  en:
+    title: The Golden Goose
+    hunt: The Golden Goose
+  de:
+    link: "Wer nach dem Gold greift, bleibt kleben."
+"65":
+  en:
+    title: All-Kinds-of-Fur
+    hunt: Allerleirauh
+  de:
+    link: "Sie flieht vor dem König, verbirgt ihre Identität im Pelzmantel und wird an ihren eigenen Erkennungszeichen enttarnt."
+"66":
+  en:
+    title: The Hare's Bride
+"67":
+  en:
+    title: The Twelve Huntsmen
+    hunt: The Twelve Huntsmen
+  de:
+    link: "Identitätsprüfungen (Erbsen, Spinnräder) scheitern an einem Hinweis von innen."
+"68":
+  en:
+    title: The Thief and His Master
+"69":
+  en:
+    title: Jorinde and Joringel
+"70":
+  en:
+    title: The Three Sons of Fortune
+    hunt: The Three Sons of Fortune
+  de:
+    link: "Hahn, Sense und Katze sind dort ein Vermögen wert, wo man sie nicht kennt."
+"71":
+  en:
+    title: How Six Made Their Way in the World
+    hunt: How Six Men got on in the World
+  de:
+    link: "Der König speist den Soldaten mit drei Hellern ab; sechs Spezialisten arbeiten zusammen und tragen die Schatzkammer davon."
+    lesson: "Viele verschiedene Talente zusammen schlagen einen starken König."
+    question: "Welcher der sechs wärst du gern?"
+    chapter: "S4 Zusammenarbeit, S5 Grenzen der Macht"
+  intro:
+    de: "Ein Soldat hat dem König treu gedient und wird mit drei Hellern Zehrgeld fortgeschickt. Er schwört, sich die Schätze des Reiches zu holen, und sammelt unterwegs fünf Gefährten mit erstaunlichen Gaben: einen, der Bäume wie Halme ausreißt, einen Jäger, der auf zwei Meilen trifft, einen, der mit einem Nasenloch Windmühlen dreht, einen Läufer, schneller als jeder Vogel, und einen, dessen Hut Frost bringt. Jeder für sich wäre machtlos, zusammen sind sie unschlagbar. Sie gewinnen den Wettlauf gegen die Königstochter, überstehen die glühende Eisenstube und tragen am Ende den ganzen Reichtum des Königs in einem Sack davon. Das Märchen zeigt, wie freiwillige Zusammenarbeit verschiedener Talente einen Herrscher in seine Schranken weist, der seine Leute um ihren Lohn betrogen hat."
+    en: "A soldier serves the king loyally and is sent away with three pennies for his trouble. He swears to take the kingdom's treasure and gathers five companions with astonishing gifts: one who pulls up trees like stalks, a huntsman who can hit a target two miles away, one who turns windmills with a single nostril, a runner faster than any bird, and one whose hat brings frost. Alone, each would be powerless, together they cannot be beaten. They win the race against the princess, survive the red-hot iron room and finally carry off the king's entire wealth in a sack. The tale shows how freely joined talents can put limits on a ruler who cheated his people of their due."
+"72":
+  en:
+    title: The Wolf and the Man
+"73":
+  en:
+    title: The Wolf and the Fox
+    hunt: The Wolf and the Fox
+  de:
+    link: "Der Fuchs prüft immer wieder, ob er noch durch das Schlupfloch passt; der gierige Wolf bleibt stecken."
+"74":
+  en:
+    title: The Fox and Godmother Wolf
+"75":
+  en:
+    title: The Fox and the Cat
+    hunt: The Fox and the Cat
+  de:
+    link: "Hundert Kniffe verlieren, ein einziger einfacher Kniff gewinnt."
+"76":
+  en:
+    title: The Pink
+"77":
+  en:
+    title: Clever Gretel
+"78":
+  en:
+    title: The Old Man and His Grandson
+    hunt: The Old Man and his Grandson
+  de:
+    link: "Das Kind ahmt nach, wie die Eltern den Großvater behandeln."
+"79":
+  en:
+    title: The Water Nixie
+"80":
+  en:
+    title: The Death of the Little Hen
+"81":
+  en:
+    title: Brother Lustig
+"82":
+  en:
+    title: Gambling Hansel
+    hunt: Gambling Hansel
+  de:
+    link: "Der Spieler verliert alles."
+"83":
+  en:
+    title: Hans in Luck
+    hunt: Hans in Luck
+  de:
+    link: "Er tauscht einen Klumpen Gold Schritt für Schritt bis hinunter zu einem Stein und fühlt sich doch frei: Wertverlust oder Befreiung, ein Kapitel zum Streiten."
+    lesson: "Wisse, was deine Dinge wert sind, bevor du tauschst."
+    question: "War Hans glücklich oder dumm?"
+    chapter: "M10 Wert, M3 Teuerung"
+  intro:
+    de: "Hans hat sieben Jahre gedient und bekommt als Lohn einen Klumpen Gold, so groß wie sein Kopf. Auf dem Heimweg tauscht er ihn gegen ein Pferd, das Pferd gegen eine Kuh, die Kuh gegen ein Schwein, das Schwein gegen eine Gans und die Gans gegen einen Schleifstein. Bei jedem Tausch redet ihm ein anderer ein, er habe ein gutes Geschäft gemacht, und jedes Mal verliert er Wert, ohne es zu merken. Als schließlich der Stein in den Brunnen fällt, springt Hans vor Freude, weil er nun nichts mehr zu tragen hat. War er ein Narr, der nie wusste, was er besaß? Oder ein freier Mensch, der seine Last abgeworfen hat? Das Märchen lädt zum Streiten ein, über Wert, schleichenden Verlust und darüber, was Freiheit kostet."
+    en: "After seven years of service, Hans is paid with a lump of gold as big as his head. On the way home he trades it for a horse, the horse for a cow, the cow for a pig, the pig for a goose and the goose for a grindstone. Each time someone persuades him that he has made a fine deal, and each time he loses value without noticing. When the stone finally tumbles into a well, Hans jumps for joy, because now he has nothing left to carry. Was he a fool who never knew what he owned, or a free man who shed his burden? The tale invites a good argument about value, slow erosion, and what freedom is really worth."
+"84":
+  en:
+    title: Hans Gets Married
+"85":
+  en:
+    title: The Gold-Children
+    hunt: The Gold-Children
+  de:
+    link: "Der Reichtum aus dem goldenen Fisch verschwindet in dem Augenblick, in dem seine Quelle verraten wird."
+    lesson: "Manche Schätze bleiben nur, solange sie geheim bleiben."
+    question: "Warum ist das Schloss verschwunden?"
+    chapter: "P1 Privatsphäre"
+  intro:
+    de: "Ein armer Fischer fängt einen goldenen Fisch, der ihm für seine Freiheit ein prächtiges Schloss mit einem Schrank voller Speisen schenkt. Es gibt nur eine Bedingung: Er darf niemandem verraten, woher das Glück stammt. Doch seine Frau bohrt so lange nach, bis er es ausplaudert, und im selben Augenblick sitzen beide wieder in ihrer alten Hütte. Beim zweiten Mal geschieht genau dasselbe. Erst beim dritten Fang weist der Fisch den Fischer an, ihn in Stücke zu teilen, und daraus wachsen zwei Goldkinder, zwei goldene Pferde und zwei goldene Lilien. Das Märchen erzählt von einem Reichtum, der nur so lange besteht, wie seine Quelle verborgen bleibt. Nicht jedes Geheimnis ist ein Unrecht, manche schützen einfach das, was man hat."
+    en: "A poor fisherman catches a golden fish which, in exchange for its freedom, gives him a splendid castle with a cupboard full of food. There is one condition: he must never tell anyone where his fortune came from. But his wife presses him until he lets it slip, and at that very moment they are back in their old hut. The second time exactly the same thing happens. Only on the third catch does the fish tell him to cut it into pieces, from which grow two golden children, two golden horses and two golden lilies. The tale describes wealth that lasts only as long as its source stays private. Not every secret hides a wrong, some simply protect what you have."
+"86":
+  en:
+    title: The Fox and the Geese
+"87":
+  en:
+    title: The Poor Man and the Rich Man
+    hunt: The Poor Man and the Rich Man
+  de:
+    link: "Der Arme nimmt den Gast auf und wird belohnt; der Reiche weist ihn ab und verschwendet danach seine Wünsche."
+"88":
+  en:
+    title: The Singing, Springing Lark
+"89":
+  en:
+    title: The Goose Girl
+    hunt: The Goose-Girl
+  de:
+    link: "Die Prinzessin verliert das schützende Tüchlein, und die Kammerjungfer übernimmt ihre Identität."
+"90":
+  en:
+    title: The Young Giant
+"91":
+  en:
+    title: The Gnome
+"92":
+  en:
+    title: The King of the Golden Mountain
+    hunt: The King of the Golden Mountain
+  de:
+    link: "Der Kaufmann verspricht seinen Sohn für Reichtum; der Wunschring wird im Schlaf gestohlen."
+"93":
+  en:
+    title: The Raven
+"94":
+  en:
+    title: The Peasant's Wise Daughter
+    hunt: The Peasant's Wise Daughter
+  de:
+    link: "Wer dem König den goldenen Mörser bringt, von dem verlangt er auch noch den Stößel."
+"95":
+  en:
+    title: Old Hildebrand
+"96":
+  en:
+    title: The Three Little Birds
+"97":
+  en:
+    title: The Water of Life
+    hunt: The Water of Life
+  de:
+    link: "Die Brüder vertauschen das echte Wasser mit Meerwasser und stehlen den Ruhm."
+"98":
+  en:
+    title: Doctor Know-All
+    hunt: Doctor Knowall
+  de:
+    link: "Ein falscher Experte hat durch Glück Erfolg, seine Befähigung prüft niemand."
+"99":
+  en:
+    title: The Spirit in the Bottle
+    hunt: The Spirit in the Bottle
+  de:
+    link: "Das Pflaster verwandelt Eisen in Silber."
+"100":
+  en:
+    title: The Devil's Sooty Brother
+    hunt: The Devil's Sooty Brother
+  de:
+    link: "Sieben harte Jahre bringen den Kehricht ein, der zu Gold wird."
+"101":
+  en:
+    title: Bearskin
+    hunt: Bearskin
+  de:
+    link: "Sieben Jahre Durchhalten für eine Tasche voller Gold, die nie leer wird."
+"102":
+  en:
+    title: The Willow-Wren and the Bear
+    hunt: The Willow-Wren and the Bear
+  de:
+    link: "Kleine Vögel siegen durch Abstimmung untereinander."
+"103":
+  en:
+    title: Sweet Porridge
+    hunt: Sweet Porridge
+  de:
+    link: "Der Topf hört nicht auf, sobald das Stoppwort vergessen ist; die Stadt wird überschwemmt."
+    lesson: "Wenn etwas nie aufhört, gibt es zu viel davon, und zu viel ist ein Problem."
+    question: "Was passiert, wenn der Topf nicht aufhören kann?"
+    chapter: "M1 Feste Obergrenze, M2 Geld aus dem Nichts"
+  intro:
+    de: "Ein armes, frommes Mädchen bekommt von einer alten Frau ein Töpfchen geschenkt. Sagt man „Töpfchen, koch“, kocht es süßen Hirsebrei, sagt man „Töpfchen, steh“, hört es auf. Hunger hat in dem Haus nun niemand mehr. Doch als das Mädchen einmal fort ist, lässt die Mutter den Topf kochen und weiß das Wort nicht mehr, mit dem man ihn anhält. Der Brei füllt die Küche, das Haus, das Nachbarhaus und die ganze Straße, als wolle er die Welt satt machen. Erst das heimkehrende Mädchen kennt das Wort, und wer danach in die Stadt will, muss sich durchessen. Das Märchen zeigt, dass Überfluss ohne Grenze kein Segen bleibt: Was nie aufhört, verliert seinen Wert und wird zur Last. Und es zeigt, wie viel an einem einzigen vergessenen Wort hängen kann."
+    en: "A poor, good girl receives a little pot from an old woman. Say ‘Cook, little pot, cook’ and it makes sweet millet porridge, say ‘Stop, little pot’ and it stops. Hunger has left the house. But one day, while the girl is out, her mother sets the pot cooking and cannot remember the words that stop it. The porridge fills the kitchen, then the house, then the next house and the whole street, as if it meant to feed the entire world. Only the girl, coming home, knows the word, and anyone who wants to get back into town has to eat their way through. The tale shows that plenty without a limit does not stay a blessing, and how much can hang on a single forgotten word."
+"104":
+  en:
+    title: Wise Folks
+    hunt: Wise Folks
+  de:
+    link: "Die Frau überlässt die Kühe einem Fremden, der verspricht, später zu bezahlen."
+"105":
+  en:
+    title: Tales of the Paddock
+"106":
+  en:
+    title: The Poor Miller's Boy and the Cat
+    hunt: The Poor Miller's Boy and the Cat
+  de:
+    link: "Sieben Jahre Dienst, die belohnt werden."
+"107":
+  en:
+    title: The Two Travellers
+    hunt: The Two Travellers
+  de:
+    link: "Der hungernde Schneider gibt seine Augen für Brot."
+"108":
+  en:
+    title: Hans My Hedgehog
+    hunt: Hans The Hedgehog
+  de:
+    link: "Zurückgewiesen, zieht er in den Wald und baut allein eine Herde auf."
+"109":
+  en:
+    title: The Shroud
+"110":
+  en:
+    title: The Jew Among Thorns
+"111":
+  en:
+    title: The Skilful Huntsman
+"112":
+  en:
+    title: The Flail from Heaven
+"113":
+  en:
+    title: The Two Kings' Children
+"114":
+  en:
+    title: The Clever Little Tailor
+"115":
+  en:
+    title: The Bright Sun Brings It to Light
+"116":
+  en:
+    title: The Blue Light
+    hunt: The Blue Light
+  de:
+    link: "Der Soldat wird vom König ohne Lohn entlassen."
+"117":
+  en:
+    title: The Stubborn Child
+"118":
+  en:
+    title: The Three Army Surgeons
+"119":
+  en:
+    title: The Seven Swabians
+    hunt: The Seven Swabians
+  de:
+    link: "Sieben Männer mit einem einzigen Spieß geraten wegen eines Hasen in Panik."
+"120":
+  en:
+    title: The Three Apprentices
+"121":
+  en:
+    title: The King's Son Who Feared Nothing
+"122":
+  en:
+    title: Donkey Cabbages
+    hunt: Donkey Cabbages
+  de:
+    link: "Das goldbringende Vogelherz wird durch Täuschung gestohlen und zurückgewonnen."
+"123":
+  en:
+    title: The Old Woman in the Wood
+"124":
+  en:
+    title: The Three Brothers
+    hunt: The Three Brothers
+  de:
+    link: "Das Haus erbt der Sohn, der sein Handwerk am besten beherrscht."
+"125":
+  en:
+    title: The Devil and His Grandmother
+    hunt: The Devil and his Grandmother
+  de:
+    link: "Ein Peitschenknall macht Geld, mit einem Preis, der in sieben Jahren fällig wird."
+"126":
+  en:
+    title: Ferdinand the Faithful and Ferdinand the Unfaithful
+"127":
+  en:
+    title: The Iron Stove
+"128":
+  en:
+    title: The Lazy Spinner
+    hunt: The Lazy Spinner
+  de:
+    link: "Die faule Frau verstellt Stimmen, um ihren Mann zu täuschen."
+"129":
+  en:
+    title: The Four Skillful Brothers
+    hunt: The Four Skilful Brothers
+  de:
+    link: "Vier Meister verschiedener Künste haben nur gemeinsam Erfolg."
+"130":
+  en:
+    title: One-Eye, Two-Eyes, and Three-Eyes
+    question: Why could only Two-Eyes pick the apples?
+    hunt: One-Eye, Two-Eyes, and Three-Eyes
+  de:
+    link: "Die Schwestern spionieren ihr geheimes Tischlein aus; der Baum mit den goldenen Äpfeln gibt nur seiner rechtmäßigen Besitzerin nach."
+    lesson: "Dein Schatz gehorcht nur dir."
+    question: "Warum konnte nur Zweiäuglein die Äpfel pflücken?"
+    chapter: "C1 Selbstverwahrung, P1 Privatsphäre"
+  intro:
+    de: "Zweiäuglein wird von Mutter und Schwestern verachtet, weil sie nur zwei Augen hat wie gewöhnliche Menschen, und bekommt kaum etwas zu essen. Eine weise Frau verrät ihr einen Spruch: „Zicklein, meck, Tischlein, deck“, und schon steht ein gedeckter Tisch vor ihr. Die Schwestern werden misstrauisch und spionieren ihr nach. Einäuglein schläft dabei ein, doch Dreiäuglein hält das dritte Auge offen, und die Mutter schlachtet die Ziege. Aus deren vergrabenen Eingeweiden wächst ein Baum mit goldenen Äpfeln, die sich nur von Zweiäuglein pflücken lassen, allen anderen weichen die Zweige aus. Als ein Ritter nach einem Apfel fragt, kann nur sie ihn geben. Das Märchen erzählt von einem Schatz, der allein seiner Besitzerin gehorcht, und davon, was verloren geht, wenn Neugierige ein Geheimnis ausspähen."
+    en: "Two-Eyes is scorned by her mother and sisters because she has only two eyes like ordinary people, and she is given scarcely anything to eat. A wise woman teaches her a rhyme that makes her little goat set a full table before her. Her sisters grow suspicious and spy on her. One-Eye falls asleep, but Three-Eyes keeps her third eye open, and the mother kills the goat. From its buried entrails grows a tree with golden apples that only Two-Eyes can pick, the branches pull away from everyone else. When a knight asks for an apple, only she can give it to him. The tale is about a treasure that answers to its owner alone, and about what is lost when prying eyes uncover a secret."
+"131":
+  en:
+    title: Fair Katrinelje and Pif-Paf-Poltrie
+"132":
+  en:
+    title: The Fox and the Horse
+"133":
+  en:
+    title: The Twelve Dancing Princesses
+    hunt: The Shoes that were Danced to Pieces
+  de:
+    link: "Der Soldat tut nur so, als tränke er den Schlaftrunk, und bringt Zweige als Beweis mit."
+"134":
+  en:
+    title: The Six Servants
+    hunt: The Six Servants
+  de:
+    link: "Spezialisten arbeiten zusammen, um die Prüfungen zu bestehen."
+"135":
+  en:
+    title: The White Bride and the Black Bride
+    hunt: The White Bride and the Black One
+  de:
+    link: "Die Stiefschwester wird an die Stelle der wahren Braut geschoben."
+"136":
+  en:
+    title: Iron John
+    hunt: Iron John
+  de:
+    link: "Er verbirgt sein goldenes Haar unter einer Kappe und gewinnt das Turnier, ohne erkannt zu werden."
+"137":
+  en:
+    title: The Three Black Princesses
+"138":
+  en:
+    title: Knoist and His Three Sons
+"139":
+  en:
+    title: The Maid of Brakel
+"140":
+  en:
+    title: Domestic Servants
+"141":
+  en:
+    title: The Lambkin and the Little Fish
+"142":
+  en:
+    title: Simeli Mountain
+    hunt: Simeli Mountain
+  de:
+    link: "Der arme Bruder merkt sich die Worte, die den Berg öffnen; der reiche Bruder vergisst sie im Berg und stirbt."
+    lesson: "Merk dir das Zauberwort, sonst bleibt die Tür zu."
+    question: "Was würdest du tun, um dir ein wichtiges Wort zu merken?"
+    chapter: "C3 Geheimnis als Schlüssel, C4 Verlorene Schlüssel"
+  intro:
+    de: "Ein armer Mann beobachtet aus einem Baum, wie zwölf wilde Räuber vor einem kahlen Berg rufen: „Berg Semsi, Berg Semsi, tu dich auf“, und der Berg öffnet sich. Als sie fort sind, geht er selbst hinein, nimmt sich bescheiden etwas Gold und merkt sich die Worte genau. Sein reicher Bruder wird neugierig, erfährt das Geheimnis und zieht mit einem Wagen los. Drinnen rafft er so viel zusammen, dass er über seiner Gier das Wort vergisst. Er ruft „Berg Simeli“, doch der Berg bleibt zu, und die Räuber finden ihn. Das Märchen zeigt, dass ein Schlüsselwort mehr wert ist als jeder Schatz dahinter: Wer es kennt und behält, kommt hinein und wieder hinaus. Wer es vergisst, bleibt eingeschlossen, so reich er drinnen auch scheint."
+    en: "From a tree, a poor man watches twelve wild robbers stand before a bare mountain and call out, ‘Semsi Mountain, open up’, and the mountain opens. When they have gone, he tries the words himself, takes only a modest share of the gold and keeps the phrase carefully in mind. His rich brother grows curious, learns the secret and sets out with a cart. Inside he grabs so much that in his greed he forgets the word. He calls ‘Simeli Mountain’, but the rock stays shut, and the robbers find him there. The tale shows that the key word is worth more than any treasure behind it. Whoever knows it and keeps it can get in and out again. Whoever forgets it stays locked in, however rich he seems inside."
+"143":
+  en:
+    title: Going Traveling
+"144":
+  en:
+    title: The Donkey
+"145":
+  en:
+    title: The Ungrateful Son
+    hunt: The Ungrateful Son
+  de:
+    link: "Er versteckt das gebratene Huhn vor seinem Vater."
+"146":
+  en:
+    title: The Turnip
+    hunt: The Turnip
+  de:
+    link: "Das ehrliche Geschenk des armen Bruders wird belohnt; das berechnende Geschenk des reichen Bruders bringt ihm eine Rübe ein."
+"147":
+  en:
+    title: The Old Man Made Young Again
+    hunt: The Old Man made Young Again
+  de:
+    link: "Wer das Wunder nachahmt, ohne es zu verstehen, richtet ein Unglück an."
+"148":
+  en:
+    title: The Lord's Animals and the Devil's
+"149":
+  en:
+    title: The Beam
+    hunt: The Beam
+  de:
+    link: "Eine Menge glaubt der Täuschung; ein Mädchen mit einem vierblättrigen Klee sieht die Wahrheit."
+"150":
+  en:
+    title: The Old Beggar Woman
+"151":
+  en:
+    title: The Three Sluggards
+"151a":
+  en:
+    title: The Twelve Idle Servants
+"152":
+  en:
+    title: The Shepherd Boy
+    hunt: The Shepherd Boy
+  de:
+    link: "Die Ewigkeit, erklärt mit einem Diamantberg und einem Vöglein: lange Zeithorizonte."
+"153":
+  en:
+    title: The Star Money
+    hunt: The Star Money
+  de:
+    link: "Sie gibt alles freiwillig her; Taler fallen vom Himmel. Freiwilliges Geben, nicht erzwungenes."
+"154":
+  en:
+    title: The Stolen Pennies
+"155":
+  en:
+    title: Brides on Their Trial
+"156":
+  en:
+    title: Odds and Ends
+    hunt: Odds and Ends
+  de:
+    link: "Die verschwenderische Braut geht leer aus, gewählt wird die Magd, die die Flachsreste aufgehoben hat."
+"157":
+  en:
+    title: The Sparrow and His Four Children
+"158":
+  en:
+    title: The Land of Cockaigne
+    hunt: The Story of Schlauraffen Land
+  de:
+    link: "Ein Land des Überflusses ohne Arbeit, die Fiat-Utopie."
+"159":
+  en:
+    title: The Ditmarsch Tale of Lies
+"160":
+  en:
+    title: A Riddling Tale
+"161":
+  en:
+    title: Snow-White and Rose-Red
+    hunt: Snow-White and Rose-Red
+  de:
+    link: "Ein undankbarer Zwerg hortet gestohlene Schätze."
+"162":
+  en:
+    title: The Wise Servant
+"163":
+  en:
+    title: The Glass Coffin
+"164":
+  en:
+    title: Lazy Harry
+    hunt: Lazy Harry
+  de:
+    link: "Er verplant Gewinne, die er noch nicht hat, und zerbricht dabei den Honigtopf."
+"165":
+  en:
+    title: The Griffin
+"166":
+  en:
+    title: Strong Hans
+"167":
+  en:
+    title: The Peasant in Heaven
+"168":
+  en:
+    title: Lean Lisa
+    hunt: Lean Lisa
+  de:
+    link: "Sie gibt eingebildetes Geld für eine eingebildete Kuh aus."
+"169":
+  en:
+    title: The Hut in the Forest
+    hunt: The Hut in the Forest
+  de:
+    link: "Die Freundlichkeit gegenüber den Tieren entscheidet die Prüfung."
+"170":
+  en:
+    title: Sharing Joy and Sorrow
+"171":
+  en:
+    title: The Wren
+    hunt: The Willow-Wren
+  de:
+    link: "Die Vögel wählen ihren König durch einen Wettflug; der Zaunkönig versteckt sich im Gefieder des Adlers und überlistet so den Konsens."
+"172":
+  en:
+    title: The Sole
+    hunt: The Sole
+  de:
+    link: "Die Fische wählen ihren König durch ein Wettschwimmen."
+"173":
+  en:
+    title: The Bittern and the Hoopoe
+"174":
+  en:
+    title: The Owl
+    hunt: The Owl
+  de:
+    link: "Eine ganze Stadt gerät wegen einer einzigen Eule in Panik."
+"175":
+  en:
+    title: The Moon
+    hunt: The Moon
+  de:
+    link: "Dorfbewohner stehlen den Mond und teilen ihn als Privateigentum unter sich auf."
+"176":
+  en:
+    title: The Duration of Life
+    hunt: The Duration of Life
+  de:
+    link: "Lebensjahre werden zwischen Tieren und Mensch getauscht: Zeit als knappstes Gut."
+"177":
+  en:
+    title: Death's Messengers
+"178":
+  en:
+    title: Master Pfriem
+"179":
+  en:
+    title: The Goose Girl at the Well
+"180":
+  en:
+    title: Eve's Unequal Children
+"181":
+  en:
+    title: The Nixie of the Mill-Pond
+    hunt: The Nix of the Mill-Pond
+  de:
+    link: "Der Müller verspricht „was gerade in seinem Haus geboren wurde“ für Reichtum."
+"182":
+  en:
+    title: The Little Folks' Presents
+    hunt: The Little Folks' Presents
+  de:
+    link: "Kohle wird zu Gold; der gierige Goldschmied kehrt zurück, um mehr zu holen, und verliert beides."
+"183":
+  en:
+    title: The Giant and the Tailor
+"184":
+  en:
+    title: The Nail
+    hunt: The Nail
+  de:
+    link: "Ein ausgelassener Nagel kostet das Pferd: kleine Nachlässigkeit, totaler Verlust."
+"185":
+  en:
+    title: The Poor Boy in the Grave
+"186":
+  en:
+    title: The True Bride
+"187":
+  en:
+    title: The Hare and the Hedgehog
+    hunt: The Hare and the Hedgehog
+  de:
+    link: "Die gleich aussehende Frau am anderen Ende des Ackers: eine Doppelausgabe."
+    lesson: "Jemand kann dich austricksen, indem er so tut, als wäre er zwei."
+    question: "Wie hätte der Hase es herausfinden können?"
+    chapter: "V3 Doppelausgabe"
+  intro:
+    de: "Der Hase spottet über die krummen Beine des Igels, und der Igel fordert ihn zum Wettlauf heraus, um einen goldenen Louisdor und eine Flasche Branntwein. Doch er läuft gar nicht richtig mit: Er stellt seine Frau, die genauso aussieht wie er, ans andere Ende des Ackers. Kaum ist der Hase unten angekommen, ruft sie ihm entgegen: „Ick bün all hier!“ Der Hase traut seinen Augen nicht und rennt zurück, wo ihn der Igel selbst schon erwartet. Dreiundsiebzigmal läuft er hin und her, bis er tot zusammenbricht. Das Märchen zeigt einen Betrug, bei dem einer an zwei Orten zugleich zu sein scheint. Der Hase prüft nie, ob es wirklich derselbe Igel ist, und verlässt sich ganz auf das, was er zu sehen glaubt."
+    en: "The hare mocks the hedgehog's crooked legs, and the hedgehog challenges him to a race for a gold coin and a bottle of brandy. But the hedgehog hardly runs at all. He places his wife, who looks exactly like him, at the far end of the field. As soon as the hare arrives there, she calls out that she is already here. The hare cannot believe it and races back, only to find the hedgehog waiting at the start. Seventy-three times he runs up and down, until he collapses and dies. The tale shows a trick in which one player seems to be in two places at once. The hare never checks whether it is really the same hedgehog and trusts only what he thinks he sees."
+"188":
+  en:
+    title: Spindle, Shuttle, and Needle
+    hunt: The Spindle, the Shuttle, and the Needle
+  de:
+    link: "Der Prinz wählt die ärmste, aber fleißigste Braut."
+"189":
+  en:
+    title: The Peasant and the Devil
+    hunt: The Peasant and the Devil
+  de:
+    link: "Der Bauer überlistet den Teufel mit den Bedingungen des Handels, über und unter der Erde."
+"190":
+  en:
+    title: The Crumbs on the Table
+"191":
+  en:
+    title: The Sea-Hare
+    hunt: The Sea-Hare
+  de:
+    link: "Die Prinzessin sieht aus ihrem Turm mit zwölf Fenstern alles; es gewinnt der Freier, der sich vor der totalen Überwachung verbergen kann."
+    lesson: "Nicht alles muss von allen gesehen werden."
+    question: "Ist es gerecht, alle die ganze Zeit zu beobachten?"
+    chapter: "P1 Privatsphäre, S6 Zensurresistenz"
+  intro:
+    de: "Eine Prinzessin hat oben in ihrem Schloss einen Saal mit zwölf Fenstern, durch die sie alles sieht, was auf der Erde geschieht. Wer um sie wirbt, muss sich so verstecken, dass sie ihn nicht findet, sonst ist sein Kopf verloren, und schon stecken siebenundneunzig auf Pfählen. Ein junger Mann, der zuvor einem Raben, einem Fisch und einem Fuchs das Leben geschenkt hat, wagt es trotzdem. Im Rabenei und im Bauch des Fisches entdeckt sie ihn noch, wenn auch nur mit Mühe. Dann verwandelt ihn der Fuchs in ein Meerhäschen, und er verkriecht sich unter ihrem eigenen Zopf, wohin kein Fenster reicht. Sie nimmt ihn zum Mann, und er verrät ihr nie, wie es gelang. Das Märchen fragt, wie viel Macht entsteht, wenn jemand alles sehen kann, und wie wertvoll ein Rückzugsort bleibt."
+    en: "A princess has a hall at the top of her castle with twelve windows through which she can see everything on earth. Any suitor must hide so well that she cannot find him, or he loses his head, and ninety-seven heads already sit on stakes. A young man who once spared a raven, a fish and a fox decides to try. Hidden in the raven's egg and in the fish's belly, he is still found, though only with effort. Then the fox turns him into a little sea-hare, and he slips under the princess's own braid, where no window can reach. She marries him, and he never tells her how he did it. The tale asks how much power comes from seeing everything, and how precious a place to hide remains."
+"192":
+  en:
+    title: The Master Thief
+    hunt: The Master-Thief
+  de:
+    link: "Der Dieb beweist, dass er alles stehlen kann, was der Graf bewacht."
+"193":
+  en:
+    title: The Drummer
+"194":
+  en:
+    title: The Ear of Corn
+    hunt: The Ear of Corn
+  de:
+    link: "Der Überfluss wird entzogen, nachdem Brot verschwendet wurde."
+"195":
+  en:
+    title: The Grave Mound
+"196":
+  en:
+    title: Old Rinkrank
+"197":
+  en:
+    title: The Crystal Ball
+"198":
+  en:
+    title: Maid Maleen
+    hunt: Maid Maleen
+  de:
+    link: "Eine untergeschobene Braut nimmt den Platz der wahren ein."
+"199":
+  en:
+    title: The Boots of Buffalo Leather
+"200":
+  en:
+    title: The Golden Key
+    hunt: The Golden Key
+  de:
+    link: "Ein Junge findet einen goldenen Schlüssel und ein Kästchen; das Märchen endet, bevor es sich öffnet."
+"KL1":
+  en:
+    title: Saint Joseph in the Forest
+"KL2":
+  en:
+    title: The Twelve Apostles
+"KL3":
+  en:
+    title: The Rose
+"KL4":
+  en:
+    title: Poverty and Humility Lead to Heaven
+"KL5":
+  en:
+    title: God's Food
+    hunt: God's Food
+  de:
+    link: "Die reiche Schwester verweigert der armen Schwester das Brot."
+"KL6":
+  en:
+    title: The Three Green Twigs
+"KL7":
+  en:
+    title: Our Lady's Little Glass
+"KL8":
+  en:
+    title: The Old Mother
+"KL9":
+  en:
+    title: The Heavenly Wedding
+"KL10":
+  en:
+    title: The Hazel Branch

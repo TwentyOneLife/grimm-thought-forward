@@ -1,0 +1,266 @@
+# Questions for KHM 15 Hänsel und Gretel. Age bands: klein (3 to 6), kind (7 to 11), gross (12 and adults).
+# "Bitcoin" only in band gross. Related ids may point to other tales (see fragen-19.yaml).
+# Fields per language:
+#   question  the question itself
+#   answer    our interpretation
+#   learn     why ask it: which thinking skill it trains and why that matters later (required for tales with a book)
+#   talk      klein and kind only: how a conversation can go, lines alternate grown-up, child, grown-up, ...
+#   next      a follow-up question that carries the idea into the child's own life
+
+- id: khm15-klein
+  tale: "15"
+  age: klein
+  concepts: [M5]
+  de:
+    question: Warum haben die Kieselsteine den Weg gezeigt und die Brotkrümel nicht?
+    answer: Die Kieselsteine sind liegen geblieben, auch in der Nacht. Die Brotkrümel haben die Vögel gefressen. Steine bleiben, Brot bleibt nicht.
+    learn: Zwei Dinge vergleichen und den Grund für den Unterschied finden. Schon Dreijährige können sortieren, was bleibt und was verschwindet. Daraus wächst später eine große Idee, manche Dinge behalten ihren Wert über die Zeit, andere werden aufgebraucht. Wer fragt „Warum hat das geklappt und das nicht?“, beginnt, in Ursachen zu denken.
+    talk:
+      - Was hat Hänsel beim ersten Mal auf den Weg gelegt?
+      - Steine!
+      - Und beim zweiten Mal?
+      - Brot.
+      - Was ist mit dem Brot passiert?
+      - Die Vögel haben es gefressen.
+      - Kann ein Vogel einen Stein fressen?
+      - Nein! Der ist viel zu hart.
+      - Was würdest du also nehmen, wenn du den Weg nach Hause finden willst?
+    next: Was bleibt liegen, wo du es hinlegst, und was verschwindet? Schaut euch zusammen im Zimmer um.
+  en:
+    question: Why did the pebbles show the way, but the bread crumbs did not?
+    answer: The pebbles stayed where they were, even at night. The birds ate the bread crumbs. Stones stay, bread does not.
+    learn: Comparing two things and finding the reason for the difference. Even three-year-olds can sort what stays and what disappears. A big idea grows from that later, some things keep their value over time, others get used up. A child who asks "Why did this work and that not?" is starting to think in causes.
+    talk:
+      - What did Hansel put on the path the first time?
+      - Stones!
+      - And the second time?
+      - Bread.
+      - What happened to the bread?
+      - The birds ate it.
+      - Can a bird eat a stone?
+      - No! It's much too hard.
+      - So what would you use if you wanted to find your way home?
+    next: What stays where you put it, and what disappears? Look around the room together.
+
+- id: khm15-klein-2
+  tale: "15"
+  age: klein
+  concepts: [V5]
+  de:
+    question: Warum ist Gretel vor dem Kuchenhaus stehen geblieben?
+    answer: Gretel hat sich gewundert. Wer baut ein Haus aus Kuchen und lässt es einfach im Wald stehen? Wenn dir etwas komisch vorkommt, darfst du stehen bleiben und fragen.
+    learn: Merken, wenn etwas seltsam ist, und wissen, dass man stehen bleiben und fragen darf. Das ist der erste Schritt zu kritischem Denken, nicht alles, was schön aussieht, ist auch gut. Loben Sie jedes „Aber warum?“, das dabei kommt.
+    talk:
+      - Würdest du von einem Haus aus Kuchen naschen?
+      - Ja!
+      - Ich auch, es sieht lecker aus. Wer hat es wohl gebaut?
+      - Ein Bäcker?
+      - Mitten im Wald, wo niemand wohnt?
+      - Hm. Das ist komisch.
+      - Genau. Und wenn etwas komisch ist, was können wir dann tun?
+      - Stehen bleiben und fragen.
+    next: Hat dir schon einmal jemand etwas angeboten, das fast zu schön war? Was hast du gemacht?
+  en:
+    question: Why did Gretel stop in front of the cake house?
+    answer: Gretel was puzzled. Who builds a house out of cake and just leaves it in the forest? If something seems strange to you, you may stop and ask.
+    learn: Noticing when something is strange, and knowing that it is fine to stop and ask. This is the first step towards critical thinking, not everything that looks nice is good. Praise every "But why?" that comes up.
+    talk:
+      - Would you nibble at a house made of cake?
+      - Yes!
+      - Me too, it looks yummy. Who do you think built it?
+      - A baker?
+      - In the middle of the forest, where nobody lives?
+      - Hmm. That's strange.
+      - Exactly. And when something is strange, what can we do?
+      - Stop and ask.
+    next: Has anyone ever offered you something that was almost too nice? What did you do?
+
+- id: khm15-kind
+  tale: "15"
+  age: kind
+  concepts: [V5]
+  related: [khm26-kind]
+  de:
+    question: Was war am Lebkuchenhaus zu schön, um wahr zu sein?
+    answer: Es war gratis, es war süß, und es stand genau da, wo zwei hungrige Kinder vorbeikamen. Die Hexe hatte es mit Absicht so gebaut. Wenn etwas genau das ist, was du dir gerade am meisten wünschst, und nichts kostet, lohnt es sich, zweimal hinzuschauen.
+    learn: Hinter einem Angebot die Absicht suchen, wer hat etwas davon, wenn ich zugreife? Kinder zwischen 7 und 11 begegnen dem in Spielen mit Käufen, in der Werbung und bei Gratisangeboten. Die Frage „Wer hat das gebaut, und warum?“ können sie ein Leben lang verwenden.
+    talk:
+      - Warum hat die Hexe ihr Haus ausgerechnet aus Kuchen gebaut?
+      - Weil Kinder Kuchen mögen.
+      - Genau. Und warum steht es mitten im Wald?
+      - Weil sich dort Kinder verlaufen.
+      - Für wen war das Haus also wirklich gut?
+      - Für die Hexe. Sie wollte die Kinder fangen.
+      - Kennst du noch etwas, das am Anfang gratis und süß ist?
+      - Spiele, bei denen man später bezahlen muss!
+    next: Denk an eine Werbung, die du heute gesehen hast. Was soll sie bei dir bewirken, und wer hat etwas davon?
+  en:
+    question: What was too good to be true about the gingerbread house?
+    answer: It was free, it was sweet, and it stood exactly where two hungry children would pass. The witch built it like that on purpose. When something is exactly what you want most right now and costs nothing, it is worth looking twice.
+    learn: Looking for the intention behind an offer, who gains if I take it? Children aged 7 to 11 meet this in games with in-app purchases, in advertising and in free offers. "Who built this, and why?" is a question they can use for the rest of their lives.
+    talk:
+      - Why do you think the witch built her house out of cake, of all things?
+      - Because children like cake.
+      - Exactly. And why is it in the middle of the forest?
+      - Because that's where children get lost.
+      - So who was the house really good for?
+      - For the witch. She wanted to catch them.
+      - Do you know anything else that is free and sweet at the start?
+      - Games where you have to pay later!
+    next: Think of an advert you saw today. What does it want you to do, and who gains from it?
+
+- id: khm15-kind-2
+  tale: "15"
+  age: kind
+  concepts: [V1]
+  related: [khm5-kind, khm187-kind]
+  de:
+    question: Warum hat die Hexe den Trick mit dem Knochen nicht bemerkt?
+    answer: Weil sie nicht richtig hingeschaut hat. Sie hat nur gefühlt und dann geglaubt, was sie fühlte. Hänsel hat ihr einen falschen Beweis hingehalten. Wer etwas wirklich wissen will, schaut genau hin und prüft selbst.
+    learn: Den Unterschied zwischen Glauben und Prüfen. Die Hexe hat ihren Fingern vertraut und wurde getäuscht, weil sie nicht auf eine zweite Art nachgeprüft hat. Kinder lernen, dass ein einzelner Hinweis noch kein Beweis ist und dass eine zweite Prüfung, hinschauen, nachfragen, vergleichen, vor Tricks schützt. Die Frage öffnet auch ein ehrliches Gespräch darüber, wann ein Trick in Ordnung ist.
+    talk:
+      - Die Hexe hat einen Knochen gefühlt und dachte, es ist ein Finger. Wie hätte sie es merken können?
+      - Mit den Augen hinschauen!
+      - Aber ihre Augen waren schlecht.
+      - Dann hätte sie jemand anderen fragen können. Oder Hänsel wiegen.
+      - Gute Idee. Was machst du, wenn du nicht sicher bist, ob etwas stimmt?
+      - Ich prüfe es noch auf eine andere Art.
+    next: Durfte Hänsel die Hexe austricksen? Wann ist ein Trick fair, und wann nicht?
+  en:
+    question: Why did the witch not notice the trick with the bone?
+    answer: Because she did not look properly. She only felt, and then believed what she felt. Hansel held out false proof. If you really want to know something, look closely and check for yourself.
+    learn: The difference between believing and checking. The witch trusted her fingers and was fooled because she did not check in a second way. Children learn that one clue is not yet proof, and that a second check, looking, asking, comparing, protects you from tricks. The question also opens an honest talk about when a trick is all right.
+    talk:
+      - The witch felt a bone and thought it was a finger. How could she have found out?
+      - By looking with her eyes!
+      - But her eyes were bad.
+      - Then she could have asked someone else. Or weighed Hansel.
+      - Good idea. What do you do when you are not sure something is true?
+      - I check it another way.
+    next: Was Hansel allowed to trick the witch? When is a trick fair, and when is it not?
+
+- id: khm15-kind-3
+  tale: "15"
+  age: kind
+  concepts: [S1]
+  de:
+    question: Gretel ist die Kleinere. Wie hat sie es trotzdem geschafft, ihren Bruder zu retten?
+    answer: Sie hat nicht mit Kraft gekämpft, sondern mit einer klugen Idee. Sie hat so getan, als wüsste sie nicht, wie man in den Ofen schaut, und die Hexe hat es ihr vorgemacht. Auch Kleine können sich selbst helfen, wenn sie genau aufpassen.
+    learn: Probleme lösen ohne Kraft, beobachten, abwarten, nachdenken, handeln. Kinder fühlen sich oft klein und machtlos. Die Frage zeigt ihnen, dass Aufmerksamkeit und eine gute Idee stärker sein können als Größe. Fragen Sie nach einem Moment, in dem Ihr Kind selbst etwas gelöst hat, und lassen Sie es stolz darauf sein.
+    talk:
+      - Hätte Gretel die Hexe mit Kraft wegschubsen können?
+      - Nein, die Hexe war größer.
+      - Was hat sie stattdessen benutzt?
+      - Einen Trick. Sie hat so getan, als wüsste sie es nicht.
+      - Woher wusste sie, dass der Trick klappen würde?
+      - Sie hat die Hexe die ganze Zeit beobachtet.
+      - Wann hast du zuletzt etwas mit einer guten Idee gelöst, statt mit Kraft?
+    next: Was hättest du an Gretels Stelle gemacht?
+  en:
+    question: Gretel is the smaller one. How did she still manage to save her brother?
+    answer: She did not fight with strength, but with a clever idea. She pretended not to know how to look into the oven, and the witch showed her. Small people can help themselves too, if they pay close attention.
+    learn: Solving problems without strength, watch, wait, think, act. Children often feel small and powerless. This question shows them that attention and a good idea can be stronger than size. Ask about a moment when your child solved something on their own, and let them be proud of it.
+    talk:
+      - Could Gretel have pushed the witch away with strength?
+      - No, the witch was bigger.
+      - So what did she use instead?
+      - A trick. She pretended she didn't know how.
+      - How did she know the trick would work?
+      - She watched the witch the whole time.
+      - When did you last solve something with a good idea instead of strength?
+    next: What would you have done in Gretel's place?
+
+- id: khm15-kind-4
+  tale: "15"
+  age: kind
+  concepts: [M10]
+  related: [khm83-kind]
+  de:
+    question: Hänsel findet die Perlen besser als die Kieselsteine. Hast du recht, Hänsel?
+    answer: Perlen sind teurer, das stimmt. Aber der Kieselstein hat die beiden nach Hause gebracht, als sie in Not waren. Etwas kann viel wert sein, weil es dir geholfen hat, nicht nur, weil es glänzt.
+    learn: Über Wert nachdenken, der Preis ist das eine, was etwas für dich getan hat, das andere. Kinder lernen, „teuer“ von „wertvoll für mich“ zu unterscheiden. Das hilft später bei Kaufentscheidungen und bei der Dankbarkeit für einfache, nützliche Dinge.
+    talk:
+      - Wenn du wählen dürftest, eine Perle oder den Kieselstein?
+      - Die Perle, die glänzt mehr.
+      - Und welcher hat Hänsel und Gretel nach Hause gebracht?
+      - Der Kieselstein.
+      - Was war in dieser Nacht also mehr wert?
+      - Der Kieselstein. Aber die Perle kostet mehr.
+      - Beides kann stimmen. Hast du etwas, das nicht teuer ist, dir aber viel bedeutet?
+    next: Hast du zu Hause einen „Kieselstein“, etwas Einfaches, das du nie eintauschen würdest?
+  en:
+    question: Hansel thinks the pearls are better than the pebbles. Is he right?
+    answer: Pearls cost more, that is true. But the pebble brought the two of them home when they were in trouble. Something can be worth a lot because it helped you, not only because it shines.
+    learn: Thinking about value, the price is one thing, what something did for you is another. Children learn to tell "expensive" from "valuable to me". That helps later with spending decisions, and with gratitude for simple, useful things.
+    talk:
+      - If you could choose, a pearl or the pebble?
+      - The pearl, it's shinier.
+      - And which one brought Hansel and Gretel home?
+      - The pebble.
+      - So which one was worth more that night?
+      - The pebble. But the pearl costs more.
+      - Both can be true. Do you have something that is not expensive but means a lot to you?
+    next: Do you have a "pebble" at home, something simple you would never swap?
+
+- id: khm15-gross
+  tale: "15"
+  age: gross
+  concepts: [M3]
+  related: [khm103-gross]
+  de:
+    question: Für dieselbe Münze gibt es erst ein ganzes, dann ein halbes Brot. Was hat sich verändert, das Brot oder die Münze?
+    answer: Das Brot ist dasselbe geblieben, die Münze auch, zumindest äußerlich. Verändert hat sich, was die Münze kauft. Wenn mehr Geld im Umlauf ist als Waren oder die Ernte schlecht ausfällt, sinkt die Kaufkraft. Die Grimms nennen das *Theuerung*. Wer spart, verliert dabei still, ohne dass ihm jemand etwas wegnimmt. Bitcoin ist ein Versuch, Geld zu schaffen, dessen Menge niemand vermehren kann.
+    learn: Nennwert und Kaufkraft auseinanderhalten. Ein Preis ist ein Verhältnis zwischen Geld und Ware, und beide Seiten können sich bewegen. Wer das verstanden hat, fragt bei jeder Preissteigerung, welche Seite sich verändert hat. Ein guter Einstieg in Gespräche über Ersparnisse, Löhne und darüber, warum dasselbe Gehalt über die Jahre weniger kauft.
+    next: Wie viel hat ein Brot vor 20 Jahren gekostet, und wie viele Minuten Arbeit waren das damals und heute?
+  en:
+    question: The same coin buys a whole loaf, then half a loaf. What changed, the bread or the coin?
+    answer: The bread stayed the same, and so did the coin, at least on the outside. What changed is what the coin buys. When more money circulates than goods, or a harvest fails, purchasing power falls. The Grimms call it *Theuerung*, rising prices. Savers lose quietly, without anyone taking anything from them. Bitcoin is an attempt to create money whose supply nobody can expand.
+    learn: Separating face value from purchasing power. A price is a ratio between money and goods, and either side can move. Whoever understands that asks, with every price rise, which side changed. A good opening for talks about savings, wages, and why the same salary buys less over the years.
+    next: What did a loaf of bread cost 20 years ago, and how many minutes of work was that then and now?
+
+- id: khm15-gross-2
+  tale: "15"
+  age: gross
+  concepts: [M5]
+  related: [khm19-gross]
+  de:
+    question: Kiesel oder Brot, was macht einen guten Wertspeicher aus?
+    answer: Brot ist nützlich, aber es verdirbt oder wird gefressen. Ein Kiesel ist nutzlos, aber er übersteht die Nacht. Ein Wertspeicher muss vor allem eines können, die Zeit überstehen, ohne dass ihn jemand anderes aufzehrt, sei es durch Verderb, durch Diebstahl oder durch Verwässerung. Genau diese Eigenschaft ist der Kern der Debatte um hartes Geld.
+    learn: Erst Kriterien festlegen, dann urteilen, Haltbarkeit, Knappheit, wer es aufzehren oder verwässern kann. Die Frage trainiert, in Eigenschaften zu denken statt in Meinungen, und lässt sich auf jede Anlage übertragen, vom Sparbuch über Gold bis zu Bitcoin.
+    next: Ordnen Sie Sparbuch, Gold, Immobilie und Bitcoin nach den drei Gefahren Verderb, Diebstahl und Verwässerung. Wo sind Sie sich uneinig?
+  en:
+    question: Pebble or bread, what makes a good store of value?
+    answer: Bread is useful, but it spoils or gets eaten. A pebble is useless, but it survives the night. A store of value has to do one thing above all, survive time without being consumed by someone else, whether through decay, theft or dilution. That property is the core of the debate about hard money.
+    learn: Setting criteria first, judging second, durability, scarcity, who can consume or dilute it. The question trains thinking in properties instead of opinions, and it carries over to any asset, from a savings account to gold to Bitcoin.
+    next: Rank a savings account, gold, a house and Bitcoin by the three threats of decay, theft and dilution. Where do you disagree?
+
+- id: khm15-gross-3
+  tale: "15"
+  age: gross
+  concepts: [V5, V1]
+  de:
+    question: Welche Lebkuchenhäuser begegnen uns heute?
+    answer: Gratisdienste, die mit deinen Daten bezahlt werden. Renditeversprechen, die zu gut klingen. Plattformen, die dich erst verwöhnen und dann festhalten. Das Muster ist immer gleich, ein süßes Angebot genau dann, wenn du es brauchst, und ein Preis, der erst später sichtbar wird. Die Hexe mästet Hänsel nicht für ihn, sondern für sich.
+    learn: Muster erkennen, dieselbe Anreizstruktur taucht an sehr verschiedenen Stellen auf. Wer sich angewöhnt zu fragen, wer zahlt, wann und womit, ist besser vor Manipulation geschützt als mit jeder Liste konkreter Warnungen.
+    next: In welches Lebkuchenhaus sind Sie selbst schon gegangen, und wann haben Sie es gemerkt?
+  en:
+    question: Which gingerbread houses do we meet today?
+    answer: Free services paid for with your data. Promises of returns that sound too good. Platforms that pamper you first and then lock you in. The pattern is always the same, a sweet offer exactly when you need it, and a price that only appears later. The witch does not fatten Hansel for his sake, but for hers.
+    learn: Recognising patterns, the same incentive structure shows up in very different places. Getting used to asking who pays, when, and with what protects you from manipulation better than any list of specific warnings.
+    next: Which gingerbread house did you yourself walk into, and when did you notice?
+
+- id: khm15-gross-4
+  tale: "15"
+  age: gross
+  concepts: [S1]
+  related: [khm27-gross]
+  de:
+    question: Gretel rettet sich selbst. Was heißt Selbstverantwortung, wenn keine Rettung von außen kommt?
+    answer: Im Märchen kommt kein Jäger und keine Fee. Gretel beobachtet, wartet auf den richtigen Moment und handelt. Souveränität beginnt nicht mit großen Systemen, sondern mit der Haltung, sich selbst helfen zu können, und mit dem Wissen, das man dafür braucht.
+    learn: Über Abhängigkeit nachdenken, wo verlasse ich mich auf Rettung von außen, und was könnte ich selbst lernen? Die Frage wirkt am besten als ehrliche Selbsteinschätzung, nicht als Belehrung.
+    next: Nennen Sie eine Sache, bei der Sie sich heute auf andere verlassen und die Sie dieses Jahr selbst lernen könnten.
+  en:
+    question: Gretel saves herself. What does self-reliance mean when no rescue comes from outside?
+    answer: In the tale no huntsman and no fairy arrives. Gretel watches, waits for the right moment and acts. Sovereignty does not begin with big systems, but with the attitude that you can help yourself, and with the knowledge it takes.
+    learn: Thinking about dependence, where do I rely on rescue from outside, and what could I learn to do myself? The question works best as an honest self-assessment, not as a lecture.
+    next: Name one thing you rely on others for today that you could learn to do yourself this year.

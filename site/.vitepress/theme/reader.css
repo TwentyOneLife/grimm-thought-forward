@@ -1,0 +1,135 @@
+/* Tale page v3: age-aware sections, how-to box, read aloud, full-screen picture book, talk guide, tale tiles. */
+
+/* ---------- sections with the heading in the summary, greyed out when they do not fit the age ---------- */
+details.sg-sec > summary, details.sg-grownups > summary { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+details.sg-sec > summary::-webkit-details-marker, details.sg-grownups > summary::-webkit-details-marker { display: none; }
+details.sg-sec > summary::before, details.sg-grownups > summary::before { content: '▸'; color: var(--vp-c-brand-1); transition: transform .15s; display: inline-block; }
+details.sg-sec[open] > summary::before, details.sg-grownups[open] > summary::before { transform: rotate(90deg); }
+details.sg-sec:not([open]) > summary::after { content: none; }
+details.sg-sec > summary h2 { display: inline; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.35rem; color: var(--vp-c-text-1); }
+.sg-fit { font-size: 12px; border: 1px solid var(--vp-c-divider); border-radius: 999px; padding: 0 8px; color: var(--vp-c-text-2); font-weight: 500; }
+.sg-sec-note { flex-basis: 100%; font-size: 13px; font-weight: 400; color: var(--vp-c-text-3); padding-left: 22px; }
+html[data-age="klein"] .sg-tale details.sg-sec:not([data-fit~="klein"]),
+html[data-age="kind"] .sg-tale details.sg-sec:not([data-fit~="kind"]),
+html[data-age="gross"] .sg-tale details.sg-sec:not([data-fit~="gross"]) { opacity: .5; }
+html[data-age="klein"] .sg-tale details.sg-sec:not([data-fit~="klein"]):hover,
+html[data-age="kind"] .sg-tale details.sg-sec:not([data-fit~="kind"]):hover,
+html[data-age="gross"] .sg-tale details.sg-sec:not([data-fit~="gross"]):hover { opacity: .85; }
+
+details.sg-grownups { margin: 32px 0 24px; border-top: 2px solid var(--vp-c-divider); padding-top: 12px; }
+details.sg-grownups > summary { cursor: pointer; padding: 8px 0 12px; }
+.sg-grownups-title { font-size: 1.15rem; font-weight: 700; color: var(--vp-c-text-1); }
+html[data-age="klein"] details.sg-grownups:not([open]), html[data-age="kind"] details.sg-grownups:not([open]) { opacity: .5; }
+/* Inside the open grown-ups group, the adult sections are not greyed again */
+html[data-age] details.sg-grownups[open] details.sg-sec { opacity: 1; }
+
+/* How to use this page: one text per age */
+.sg-howto { border-left: 4px solid var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-radius: 0 10px 10px 0; padding: 4px 18px; margin: 16px 0 24px; }
+.sg-howto-title { font-weight: 700; margin-bottom: 0 !important; }
+.sg-howto-age { display: none; }
+html[data-age="klein"] .sg-howto-age[data-for="klein"], html[data-age="kind"] .sg-howto-age[data-for="kind"],
+html[data-age="gross"] .sg-howto-age[data-for="gross"], html:not([data-age]) .sg-howto-age[data-for="kind"] { display: block; }
+
+/* Child-friendly tale page: no outline column, no concept chips for the youngest, bigger type */
+html[data-age="klein"] .sg-tale .VPDoc .aside, html[data-age="kind"] .sg-tale .VPDoc .aside { display: none; }
+html[data-age="klein"] .sg-tale .sg-chiprow { display: none; }
+html[data-age="klein"] .sg-kids p { font-size: 1.6rem; line-height: 1.85; }
+.sg-verse { font-style: italic; padding-left: 1em; border-left: 3px solid var(--vp-c-brand-soft); }
+
+/* ---------- read aloud ---------- */
+.sg-reader { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 4px; }
+.sg-read-btn { display: inline-flex; gap: 8px; align-items: center; background: var(--vp-c-brand-1); color: var(--vp-c-bg); border-radius: 999px; padding: 10px 22px; font-size: 1.1rem; font-weight: 700; }
+.sg-read-btn.alt { background: transparent; color: var(--vp-c-brand-1); border: 2px solid var(--vp-c-brand-1); }
+.sg-read-btn.on { background: var(--sg-fam-E); }
+.sg-read-small { font-size: 14px; text-decoration: underline; color: var(--vp-c-text-2); }
+.sg-voice { font-size: 13px; color: var(--vp-c-text-2); display: inline-flex; gap: 6px; align-items: center; }
+.sg-voice select { border: 1px solid var(--vp-c-divider); border-radius: 6px; padding: 2px 6px; background: var(--vp-c-bg); color: var(--vp-c-text-1); max-width: 220px; }
+.sg-reader-note { flex-basis: 100%; font-size: 13px !important; color: var(--vp-c-text-3); margin: 0 !important; }
+.sg-s { border-radius: 4px; transition: background-color .2s; }
+.sg-s.reading { background: rgba(255, 214, 102, .45); box-shadow: 0 0 0 3px rgba(255, 214, 102, .45); }
+.dark .sg-s.reading { background: rgba(255, 214, 102, .22); box-shadow: 0 0 0 3px rgba(255, 214, 102, .22); }
+::highlight(sg-word) { background-color: #ffd23f; color: #1b1b1b; }
+
+/* Full-screen picture book: the picture fills the screen and drifts slowly (Ken Burns), the text sits on top */
+.sg-book { position: fixed; inset: 0; z-index: 200; background: #111; color: #1b1b1b; overflow: hidden; outline: none; }
+.sg-book-stage { position: absolute; inset: 0; overflow: hidden; }
+.sg-book-img { width: 100%; height: 100%; object-fit: cover; animation: sg-kb 28s ease-in-out infinite alternate; }
+.sg-book-img.kb0 { transform-origin: 50% 70%; }
+.sg-book-img.kb1 { transform-origin: 30% 60%; }
+.sg-book-img.kb2 { transform-origin: 70% 65%; }
+.sg-book-img.kb3 { transform-origin: 50% 40%; }
+@keyframes sg-kb { from { transform: scale(1.02); } to { transform: scale(1.4); } }
+@media (prefers-reduced-motion: reduce) { .sg-book-img { animation: none; } }
+.sg-book-text {
+  position: absolute; top: 3vh; left: 50%; transform: translateX(-50%); width: min(900px, 92vw); max-height: 52vh; overflow: auto;
+  background: rgba(255, 250, 238, .9); border-radius: 18px; padding: 14px 28px; box-shadow: 0 8px 30px rgba(0, 0, 0, .25);
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.55;
+}
+html[data-age="klein"] .sg-book-text { font-size: clamp(1.1rem, 2.3vw, 1.6rem); }
+.sg-book-text p { margin: .45em 0; }
+.sg-book-text em { color: #2f6b3f; }
+.sg-book-text .sg-s.reading { background: rgba(255, 210, 63, .55); box-shadow: 0 0 0 3px rgba(255, 210, 63, .55); }
+.sg-book-bar { position: absolute; bottom: 3vh; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center;
+  background: rgba(20, 20, 20, .7); color: #fff; border-radius: 999px; padding: 8px 14px; }
+.sg-book-bar button { color: #fff; font-size: 1.2rem; padding: 6px 12px; border-radius: 999px; }
+.sg-book-bar button:disabled { opacity: .3; }
+.sg-book-bar button.play { background: #2f6b3f; font-weight: 700; font-size: 1.05rem; }
+.sg-book-bar .count { font-size: 14px; opacity: .85; }
+
+/* ---------- questions: why ask, sample talk, follow-up ---------- */
+.sg-q-sub { font-weight: 700; font-size: 14px; color: var(--vp-c-text-2); margin: 14px 0 2px !important; }
+.sg-q-talk { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 6px 0 !important; font-size: 15px; }
+.sg-q-talk dt { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--vp-c-text-3); padding-top: 3px; }
+.sg-q-talk dt.child { color: #c27c0e; }
+.sg-q-talk dd { margin: 0; }
+.sg-q-next { border-top: 1px dashed var(--vp-c-divider); padding-top: 8px; }
+
+/* ---------- tale tiles: three per row, the finished book spans two rows so there are no gaps ---------- */
+.sg-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; }
+.sg-card.full { grid-row: span 2; }
+@media (max-width: 1100px) { .sg-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .sg-cards { grid-template-columns: 1fr; } .sg-card.full { grid-row: auto; } }
+.sg-card.full img { flex: 1 1 auto; min-height: 200px; width: 100%; object-fit: cover; }
+.sg-card.full .sg-card-lesson { flex: 0 0 auto; }
+
+/* ---------- wide pages: content as wide as the header ---------- */
+.sg-wide .VPDoc .content-container { max-width: none !important; }
+.sg-wide .sg-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+/* Long adult texts keep a readable line length; the children's version and pictures use the full width */
+.sg-tale details.sg-sec:not(.sg-kids) p, .sg-tale details.sg-sec:not(.sg-kids) li, .sg-tale .sg-howto, .sg-tale .vp-doc > div > p { max-width: 90ch; }
+.sg-tale .sg-kids .sg-spread { max-width: 1100px; }
+
+/* ---------- voices page ---------- */
+.sg-voices ul { list-style: none; padding: 0 !important; }
+.sg-voices li { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; border: 1px solid var(--vp-c-divider); border-radius: 8px; padding: 8px 12px; margin: 6px 0 !important; }
+.sg-voices li.on { border-color: var(--vp-c-brand-1); box-shadow: 0 0 0 1px var(--vp-c-brand-1); }
+.sg-voices .play { font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; background: var(--vp-c-brand-soft); }
+.sg-voices .name { font-weight: 600; flex: 1 1 260px; }
+.sg-voices .where { font-size: 12px; border-radius: 999px; padding: 1px 8px; border: 1px solid var(--vp-c-divider); }
+.sg-voices .where.online { color: var(--sg-fam-E); border-color: var(--sg-fam-E); }
+.sg-voices .where.local { color: var(--sg-fam-S); border-color: var(--sg-fam-S); }
+.sg-voices .code { font-size: 12px; color: var(--vp-c-text-3); font-family: var(--vp-font-family-mono); }
+.sg-voices .use { font-size: 13px; border: 1px solid var(--vp-c-brand-1); color: var(--vp-c-brand-1); border-radius: 999px; padding: 3px 12px; }
+.sg-voices li.on .use { background: var(--vp-c-brand-1); color: var(--vp-c-bg); }
+
+/* Picture book text beside the characters on wide screens, at the top on narrow ones */
+@media (min-width: 900px) {
+  .sg-book-text.left, .sg-book-text.right { top: 4vh; transform: none; width: min(560px, 42vw); max-height: 78vh; }
+  .sg-book-text.left { left: 3vw; }
+  .sg-book-text.right { left: auto; right: 3vw; }
+}
+
+/* ---------- references: [n] links with tooltip, list entries ---------- */
+a.sg-ref { position: relative; font-size: .78em; vertical-align: super; text-decoration: none; padding: 0 1px; }
+a.sg-ref::after {
+  content: attr(data-tip); position: absolute; left: 50%; bottom: 140%; transform: translateX(-50%); z-index: 40;
+  width: max-content; max-width: min(340px, 80vw); white-space: normal; text-align: left; font-size: 13px; line-height: 1.45;
+  background: var(--vp-c-bg-elv); color: var(--vp-c-text-1); border: 1px solid var(--vp-c-divider); border-radius: 8px;
+  padding: 8px 10px; box-shadow: var(--vp-shadow-3); opacity: 0; pointer-events: none; transition: opacity .15s; vertical-align: baseline;
+}
+a.sg-ref:hover::after, a.sg-ref:focus-visible::after { opacity: 1; }
+ol.sg-refs { font-size: 14px; }
+ol.sg-refs li { margin: 6px 0 !important; scroll-margin-top: 90px; }
+ol.sg-refs li:target { background: var(--vp-c-brand-soft); border-radius: 6px; }
+.sg-ref-host { font-size: 12px; color: var(--vp-c-text-3); }
+.sg-ref-note { font-size: 13px; color: var(--vp-c-text-2); }

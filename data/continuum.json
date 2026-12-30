@@ -1,0 +1,492 @@
+{
+ "source": "https://twentyone.life/the-sovereign-continuum",
+ "snapshot": "2026-12-29",
+ "scales": {
+  "personal": {
+   "en": "Personal",
+   "de": "Persönlich"
+  },
+  "enterprise": {
+   "en": "Enterprise",
+   "de": "Unternehmen"
+  },
+  "state": {
+   "en": "State",
+   "de": "Staat"
+  }
+ },
+ "pillars": {
+  "money": {
+   "en": "Money",
+   "de": "Geld"
+  },
+  "health": {
+   "en": "Health",
+   "de": "Gesundheit"
+  },
+  "data": {
+   "en": "Data",
+   "de": "Daten"
+  },
+  "attention": {
+   "en": "Attention",
+   "de": "Aufmerksamkeit"
+  },
+  "energy": {
+   "en": "Energy",
+   "de": "Energie"
+  }
+ },
+ "stages": {
+  "1": {
+   "en": "Dependent",
+   "de": "Abhängig"
+  },
+  "2": {
+   "en": "Aware",
+   "de": "Bewusst"
+  },
+  "3": {
+   "en": "De-risking",
+   "de": "Absichern"
+  },
+  "4": {
+   "en": "Control",
+   "de": "Kontrolle"
+  },
+  "5": {
+   "en": "Resilient",
+   "de": "Resilient"
+  },
+  "6": {
+   "en": "Parallel",
+   "de": "Parallel"
+  },
+  "7": {
+   "en": "Sovereign",
+   "de": "Souverän"
+  }
+ },
+ "cards": {
+  "c-personal-money-1": {
+   "en": "Salary goes to the bank and out as consumer debt. Savings in fiat money lose value to inflation.",
+   "de": "Das Gehalt geht auf die Bank und als Konsumkredit wieder hinaus. Ersparnisse in Fiatgeld verlieren durch Inflation an Wert."
+  },
+  "c-personal-money-2": {
+   "en": "You understand how inflation erodes purchasing power over the years, and you start learning about Bitcoin.",
+   "de": "Du verstehst, wie Inflation über die Jahre deine Kaufkraft auffrisst, und fängst an, dich mit Bitcoin zu beschäftigen."
+  },
+  "c-personal-money-3": {
+   "en": "Savings are spread out, and a first Bitcoin allocation exists.",
+   "de": "Deine Ersparnisse sind verteilt, und eine erste Bitcoin-Position gibt es."
+  },
+  "c-personal-money-4": {
+   "en": "Bitcoin in self-custody on a hardware wallet, plus emergency reserves. You can accept payments yourself, for example with BTCPay Server.",
+   "de": "Bitcoin in Selbstverwahrung auf einer Hardware-Wallet, dazu Notreserven. Du kannst selbst Zahlungen annehmen, zum Beispiel mit BTCPay Server."
+  },
+  "c-personal-money-5": {
+   "en": "Multisig, keys stored in several places, inheritance planned, and your own Lightning node.",
+   "de": "Multisig, Schlüssel an mehreren Orten, geplantes Erbe und dein eigener Lightning-Node."
+  },
+  "c-personal-money-6": {
+   "en": "A peer-to-peer Bitcoin economy runs alongside your bank: direct settlement, no chargebacks.",
+   "de": "Eine Peer-to-Peer-Bitcoin-Wirtschaft läuft neben deiner Bank: direkte Abwicklung, keine Rückbuchungen."
+  },
+  "c-personal-money-7": {
+   "en": "You can transact, save and settle without asking any intermediary for permission.",
+   "de": "Du kannst zahlen, sparen und abrechnen, ohne irgendeinen Mittelsmann um Erlaubnis zu fragen."
+  },
+  "c-personal-health-1": {
+   "en": "Processed food and reactive healthcare: you see a doctor only when you are ill.",
+   "de": "Verarbeitetes Essen und reaktive Medizin: Du gehst nur zum Arzt, wenn du krank bist."
+  },
+  "c-personal-health-2": {
+   "en": "You read labels, understand macronutrients and start to exercise.",
+   "de": "Du liest Etiketten, verstehst Makronährstoffe und fängst an, Sport zu machen."
+  },
+  "c-personal-health-3": {
+   "en": "You cook real food and cut down on ultra-processed products.",
+   "de": "Du kochst echtes Essen und reduzierst stark verarbeitete Produkte."
+  },
+  "c-personal-health-4": {
+   "en": "You source food locally, know your own health markers and track them proactively.",
+   "de": "Du kaufst regional, kennst deine eigenen Gesundheitswerte und behältst sie aktiv im Blick."
+  },
+  "c-personal-health-5": {
+   "en": "Food storage, practical first-aid skills, and strong metabolic and physical capacity.",
+   "de": "Vorräte, praktische Erste-Hilfe-Kenntnisse und eine starke körperliche und metabolische Verfassung."
+  },
+  "c-personal-health-6": {
+   "en": "Direct relationships with farmers and butchers, and a wider range of care alongside the conventional system.",
+   "de": "Direkter Kontakt zu Bauern und Metzgern und ein breiteres Angebot an Versorgung neben dem klassischen System."
+  },
+  "c-personal-health-7": {
+   "en": "High personal health agency: the medical system treats illness, you take care of health.",
+   "de": "Hohe Eigenverantwortung für deine Gesundheit: Das medizinische System behandelt Krankheit, um die Gesundheit kümmerst du dich."
+  },
+  "c-personal-data-1": {
+   "en": "Google, Apple and the cloud for everything. Data is given away for convenience.",
+   "de": "Google, Apple und die Cloud für alles. Daten werden gegen Bequemlichkeit eingetauscht."
+  },
+  "c-personal-data-2": {
+   "en": "Privacy awareness: you understand why the big services are free. You are the product.",
+   "de": "Bewusstsein für Privatsphäre: Du verstehst, warum die großen Dienste kostenlos sind. Du bist das Produkt."
+  },
+  "c-personal-data-3": {
+   "en": "Encrypted messengers, a VPN, and less data shared.",
+   "de": "Verschlüsselte Messenger, ein VPN und weniger geteilte Daten."
+  },
+  "c-personal-data-4": {
+   "en": "Your own backups and self-hosted services, including generating your own wallet seed.",
+   "de": "Eigene Backups und selbst gehostete Dienste, bis hin zur selbst erzeugten Wallet-Seed."
+  },
+  "c-personal-data-5": {
+   "en": "Redundant encrypted backups and self-hosted critical services.",
+   "de": "Redundante verschlüsselte Backups und selbst gehostete kritische Dienste."
+  },
+  "c-personal-data-6": {
+   "en": "Nostr, your own node and open protocols alongside the mainstream platforms.",
+   "de": "Nostr, dein eigener Node und offene Protokolle neben den großen Plattformen."
+  },
+  "c-personal-data-7": {
+   "en": "Your digital life survives the loss of any platform. Your identity is cryptographic, not granted by a platform.",
+   "de": "Dein digitales Leben übersteht den Verlust jeder Plattform. Deine Identität ist kryptografisch und nicht von einer Plattform verliehen."
+  },
+  "c-personal-attention-1": {
+   "en": "The algorithm controls what you see, and hours a day disappear into scrolling.",
+   "de": "Der Algorithmus bestimmt, was du siehst, und Stunden am Tag verschwinden im Scrollen."
+  },
+  "c-personal-attention-2": {
+   "en": "You recognise manipulation and understand how algorithms capture attention.",
+   "de": "Du erkennst Manipulation und verstehst, wie Algorithmen Aufmerksamkeit einfangen."
+  },
+  "c-personal-attention-3": {
+   "en": "Fewer notifications, toxic feeds left behind, information curated.",
+   "de": "Weniger Benachrichtigungen, toxische Feeds verlassen, Informationen bewusst ausgewählt."
+  },
+  "c-personal-attention-4": {
+   "en": "A deliberate information diet and your own notes and knowledge system.",
+   "de": "Eine bewusste Informationsdiät und dein eigenes Notiz- und Wissenssystem."
+  },
+  "c-personal-attention-5": {
+   "en": "Deep work, strong critical thinking and digital discipline.",
+   "de": "Deep Work, starkes kritisches Denken und digitale Disziplin."
+  },
+  "c-personal-attention-6": {
+   "en": "Value-for-value information networks: Nostr, podcasts, books.",
+   "de": "Value-for-Value-Informationsnetze: Nostr, Podcasts, Bücher."
+  },
+  "c-personal-attention-7": {
+   "en": "Your attention follows your own priorities. Time goes to learning and family, not consumption.",
+   "de": "Deine Aufmerksamkeit folgt deinen eigenen Prioritäten. Zeit geht ins Lernen und in die Familie, nicht in den Konsum."
+  },
+  "c-personal-energy-1": {
+   "en": "Completely dependent on the grid, with no contingency.",
+   "de": "Komplett vom Stromnetz abhängig, ohne jeden Plan B."
+  },
+  "c-personal-energy-2": {
+   "en": "You understand your energy use and the risks.",
+   "de": "Du kennst deinen Energieverbrauch und die Risiken."
+  },
+  "c-personal-energy-3": {
+   "en": "Backup battery, power banks and basic supplies.",
+   "de": "Notfallakku, Powerbanks und ein Grundvorrat."
+  },
+  "c-personal-energy-4": {
+   "en": "Solar panels and battery storage for the essentials; your services run on your own hardware.",
+   "de": "Solarmodule und Batteriespeicher für das Nötigste; deine Dienste laufen auf eigener Hardware."
+  },
+  "c-personal-energy-5": {
+   "en": "Redundant power, heating and water, for example a solar-powered node with a local network fallback.",
+   "de": "Redundanz bei Strom, Wärme und Wasser, zum Beispiel ein solarbetriebener Node mit lokalem Netz als Rückfallebene."
+  },
+  "c-personal-energy-6": {
+   "en": "Grid plus own generation, and participation in a microgrid.",
+   "de": "Netz plus eigene Erzeugung und die Teilnahme an einem Microgrid."
+  },
+  "c-personal-energy-7": {
+   "en": "You can function independently for long periods: own keys, own power, own node.",
+   "de": "Du kommst lange Zeit unabhängig aus: eigene Schlüssel, eigener Strom, eigener Node."
+  },
+  "c-enterprise-money-1": {
+   "en": "One bank, debt financing, and a single payment provider for all revenue.",
+   "de": "Eine Bank, Fremdfinanzierung und ein einziger Zahlungsanbieter für alle Einnahmen."
+  },
+  "c-enterprise-money-2": {
+   "en": "Treasury understands counterparty, currency and payment-rail risk.",
+   "de": "Das Treasury versteht Gegenpartei-, Währungs- und Zahlungswegerisiken."
+  },
+  "c-enterprise-money-3": {
+   "en": "Several banks, currencies and payment providers, with basic treasury controls.",
+   "de": "Mehrere Banken, Währungen und Zahlungsanbieter, dazu grundlegende Treasury-Kontrollen."
+  },
+  "c-enterprise-money-4": {
+   "en": "Own treasury controls, direct settlement capability and a Bitcoin allocation.",
+   "de": "Eigene Treasury-Kontrollen, direkte Abwicklungsfähigkeit und eine Bitcoin-Position."
+  },
+  "c-enterprise-money-5": {
+   "en": "Multiple payment rails, diverse counterparties and liquidity reserves.",
+   "de": "Mehrere Zahlungswege, vielfältige Gegenparteien und Liquiditätsreserven."
+  },
+  "c-enterprise-money-6": {
+   "en": "Bitcoin and other settlement alongside banking, Lightning for micropayments.",
+   "de": "Bitcoin und andere Abwicklung neben dem Bankwesen, Lightning für Kleinstzahlungen."
+  },
+  "c-enterprise-money-7": {
+   "en": "The business keeps operating when any single financial provider fails or excludes it.",
+   "de": "Das Geschäft läuft weiter, wenn ein einzelner Finanzanbieter ausfällt oder das Unternehmen ausschließt."
+  },
+  "c-enterprise-health-1": {
+   "en": "Burnout, dependency on external talent and no succession planning.",
+   "de": "Burnout, Abhängigkeit von externen Fachkräften und keine Nachfolgeplanung."
+  },
+  "c-enterprise-health-2": {
+   "en": "The health and skills risks of the workforce are understood.",
+   "de": "Die Gesundheits- und Kompetenzrisiken der Belegschaft sind verstanden."
+  },
+  "c-enterprise-health-3": {
+   "en": "Well-being programmes, first knowledge transfer and a skills map.",
+   "de": "Wohlbefindensprogramme, erster Wissenstransfer und eine Kompetenzlandkarte."
+  },
+  "c-enterprise-health-4": {
+   "en": "Critical knowledge stays in house, and key-person risk is reduced.",
+   "de": "Kritisches Wissen bleibt im Haus, und das Risiko durch Schlüsselpersonen ist verringert."
+  },
+  "c-enterprise-health-5": {
+   "en": "Succession plans, cross-skilling and distributed expertise.",
+   "de": "Nachfolgepläne, Cross-Skilling und verteiltes Fachwissen."
+  },
+  "c-enterprise-health-6": {
+   "en": "Internal academies and external talent networks at the same time.",
+   "de": "Interne Akademien und externe Talentnetzwerke gleichzeitig."
+  },
+  "c-enterprise-health-7": {
+   "en": "Human capability survives the loss of key people or vendor relationships.",
+   "de": "Die menschliche Leistungsfähigkeit übersteht den Verlust von Schlüsselpersonen oder Lieferantenbeziehungen."
+  },
+  "c-enterprise-data-1": {
+   "en": "One hyperscaler or SaaS ecosystem for everything, with no exit plan.",
+   "de": "Ein Hyperscaler oder ein SaaS-Ökosystem für alles, ohne Ausstiegsplan."
+  },
+  "c-enterprise-data-2": {
+   "en": "Data residency and vendor lock-in risks are understood.",
+   "de": "Datenstandort- und Lock-in-Risiken sind verstanden."
+  },
+  "c-enterprise-data-3": {
+   "en": "Multi-cloud, data portability, data classification and privacy controls.",
+   "de": "Multi-Cloud, Datenportabilität, Datenklassifizierung und Datenschutzkontrollen."
+  },
+  "c-enterprise-data-4": {
+   "en": "Own keys, own identity, and critical data under direct control of the company.",
+   "de": "Eigene Schlüssel, eigene Identität und kritische Daten unter direkter Kontrolle des Unternehmens."
+  },
+  "c-enterprise-data-5": {
+   "en": "Exit plans, disaster recovery, portable workloads and vendor-neutral architecture.",
+   "de": "Ausstiegspläne, Disaster Recovery, portable Workloads und anbieterneutrale Architektur."
+  },
+  "c-enterprise-data-6": {
+   "en": "Open-source and sovereign platforms alongside the hyperscalers.",
+   "de": "Open-Source- und souveräne Plattformen neben den Hyperscalern."
+  },
+  "c-enterprise-data-7": {
+   "en": "Critical business functions survive provider failure or geopolitical disruption.",
+   "de": "Kritische Geschäftsfunktionen überstehen Anbieterausfälle oder geopolitische Störungen."
+  },
+  "c-enterprise-attention-1": {
+   "en": "Vendors, consultants and media narratives drive the strategy.",
+   "de": "Lieferanten, Berater und Mediennarrative bestimmen die Strategie."
+  },
+  "c-enterprise-attention-2": {
+   "en": "The dependency of information and decisions is recognised.",
+   "de": "Die Abhängigkeit bei Informationen und Entscheidungen ist erkannt."
+  },
+  "c-enterprise-attention-3": {
+   "en": "Several intelligence sources and internal research capability.",
+   "de": "Mehrere Informationsquellen und eigene Recherchekompetenz."
+  },
+  "c-enterprise-attention-4": {
+   "en": "Own data, analytics and decision infrastructure, sovereign by design: no telemetry, no call-home.",
+   "de": "Eigene Daten-, Analyse- und Entscheidungsinfrastruktur, souverän von Anfang an: keine Telemetrie, kein Nach-Hause-Telefonieren."
+  },
+  "c-enterprise-attention-5": {
+   "en": "Decisions hold up against misinformation, market panic and outside narrative pressure.",
+   "de": "Entscheidungen halten Desinformation, Marktpanik und äußerem Erzähldruck stand."
+  },
+  "c-enterprise-attention-6": {
+   "en": "Independent intelligence alongside external input.",
+   "de": "Unabhängige Erkenntnisse neben externem Input."
+  },
+  "c-enterprise-attention-7": {
+   "en": "Strategy follows the company's own evidence and objectives.",
+   "de": "Die Strategie folgt den eigenen Belegen und Zielen des Unternehmens."
+  },
+  "c-enterprise-energy-1": {
+   "en": "One grid, one data centre, one cloud region.",
+   "de": "Ein Netz, ein Rechenzentrum, eine Cloud-Region."
+  },
+  "c-enterprise-energy-2": {
+   "en": "Energy and operational dependencies are mapped.",
+   "de": "Energie- und Betriebsabhängigkeiten sind erfasst."
+  },
+  "c-enterprise-energy-3": {
+   "en": "UPS, backup generators and several suppliers.",
+   "de": "USV, Notstromaggregate und mehrere Lieferanten."
+  },
+  "c-enterprise-energy-4": {
+   "en": "On-site generation and storage, and self-hosted critical systems.",
+   "de": "Eigene Erzeugung und Speicherung vor Ort und selbst betriebene kritische Systeme."
+  },
+  "c-enterprise-energy-5": {
+   "en": "Multiple sites, microgrids and storage.",
+   "de": "Mehrere Standorte, Microgrids und Speicher."
+  },
+  "c-enterprise-energy-6": {
+   "en": "Grid, renewables and microgrids side by side.",
+   "de": "Netz, erneuerbare Energien und Microgrids nebeneinander."
+  },
+  "c-enterprise-energy-7": {
+   "en": "Critical operations survive a grid or supplier failure.",
+   "de": "Kritische Abläufe überstehen einen Ausfall des Netzes oder eines Lieferanten."
+  },
+  "c-state-money-1": {
+   "en": "Foreign debt, reserves in foreign currency, and settlement that depends on others.",
+   "de": "Auslandsschulden, Reserven in Fremdwährung und eine Abwicklung, die von anderen abhängt."
+  },
+  "c-state-money-2": {
+   "en": "Monetary and geopolitical dependencies are recognised.",
+   "de": "Monetäre und geopolitische Abhängigkeiten sind erkannt."
+  },
+  "c-state-money-3": {
+   "en": "Diversified reserves and diversified trade settlement.",
+   "de": "Diversifizierte Reserven und diversifizierte Handelsabwicklung."
+  },
+  "c-state-money-4": {
+   "en": "Domestic monetary and payment infrastructure, strategic reserves and an independent central bank.",
+   "de": "Eigene Geld- und Zahlungsinfrastruktur, strategische Reserven und eine unabhängige Zentralbank."
+  },
+  "c-state-money-5": {
+   "en": "Resilient domestic settlement and banking infrastructure, including the capability for capital controls.",
+   "de": "Widerstandsfähige inländische Abwicklungs- und Bankinfrastruktur, einschließlich der Fähigkeit zu Kapitalverkehrskontrollen."
+  },
+  "c-state-money-6": {
+   "en": "Alternative international settlement channels, new multilateral payment rails and bilateral currency swaps.",
+   "de": "Alternative internationale Abwicklungskanäle, neue multilaterale Zahlungswege und bilaterale Währungsswaps."
+  },
+  "c-state-money-7": {
+   "en": "The monetary system keeps working under external financial pressure or exclusion.",
+   "de": "Das Geldsystem funktioniert auch unter äußerem finanziellem Druck oder Ausschluss weiter."
+  },
+  "c-state-health-1": {
+   "en": "Imported medicine and equipment, and a reactive healthcare system.",
+   "de": "Importierte Medikamente und Geräte und ein reaktives Gesundheitssystem."
+  },
+  "c-state-health-2": {
+   "en": "Critical dependencies in the health supply chain are mapped.",
+   "de": "Kritische Abhängigkeiten in der medizinischen Lieferkette sind erfasst."
+  },
+  "c-state-health-3": {
+   "en": "Diversified medical supply chains and domestic generic production.",
+   "de": "Diversifizierte medizinische Lieferketten und inländische Generikaproduktion."
+  },
+  "c-state-health-4": {
+   "en": "Domestic essential healthcare capability, including vaccine production.",
+   "de": "Eigene grundlegende Gesundheitsversorgung, einschließlich Impfstoffproduktion."
+  },
+  "c-state-health-5": {
+   "en": "Strategic stockpiles, surge capacity and domestic pharmaceutical manufacturing.",
+   "de": "Strategische Vorräte, Reservekapazitäten und inländische Arzneimittelherstellung."
+  },
+  "c-state-health-6": {
+   "en": "Several public, private and local healthcare networks with distributed emergency capacity.",
+   "de": "Mehrere öffentliche, private und lokale Versorgungsnetze mit verteilten Notfallkapazitäten."
+  },
+  "c-state-health-7": {
+   "en": "Critical healthcare keeps working during external disruption or a supply blockade.",
+   "de": "Die kritische Gesundheitsversorgung funktioniert auch bei äußeren Störungen oder einer Lieferblockade."
+  },
+  "c-state-data-1": {
+   "en": "Critical state functions depend on foreign clouds and platforms.",
+   "de": "Kritische staatliche Funktionen hängen von ausländischen Clouds und Plattformen ab."
+  },
+  "c-state-data-2": {
+   "en": "Digital sovereignty reaches the policy agenda: EU debates and national cloud plans.",
+   "de": "Digitale Souveränität kommt auf die politische Agenda: EU-Debatten und nationale Cloud-Pläne."
+  },
+  "c-state-data-3": {
+   "en": "A sovereign cloud strategy, classification of critical data and enforcement of data protection law.",
+   "de": "Eine souveräne Cloud-Strategie, die Klassifizierung kritischer Daten und die Durchsetzung des Datenschutzrechts."
+  },
+  "c-state-data-4": {
+   "en": "National control of critical data, identity systems and state cloud infrastructure.",
+   "de": "Nationale Kontrolle über kritische Daten, Identitätssysteme und staatliche Cloud-Infrastruktur."
+  },
+  "c-state-data-5": {
+   "en": "Redundant national digital infrastructure, disaster recovery and sovereignty-by-design procurement.",
+   "de": "Redundante nationale digitale Infrastruktur, Disaster Recovery und Beschaffung nach dem Prinzip Souveränität von Anfang an."
+  },
+  "c-state-data-6": {
+   "en": "Domestic and European alternatives, national clouds and open-source stacks alongside global platforms.",
+   "de": "Heimische und europäische Alternativen, nationale Clouds und Open-Source-Stacks neben globalen Plattformen."
+  },
+  "c-state-data-7": {
+   "en": "Critical digital state functions cannot be switched off or accessed from outside without consent.",
+   "de": "Kritische digitale Staatsfunktionen können von außen weder abgeschaltet noch ohne Zustimmung eingesehen werden."
+  },
+  "c-state-attention-1": {
+   "en": "Foreign platforms dominate the domestic information space.",
+   "de": "Ausländische Plattformen beherrschen den heimischen Informationsraum."
+  },
+  "c-state-attention-2": {
+   "en": "Information and influence risks are recognised, such as election interference and social media manipulation.",
+   "de": "Informations- und Einflussrisiken sind erkannt, etwa Wahlbeeinflussung und Manipulation in sozialen Medien."
+  },
+  "c-state-attention-3": {
+   "en": "A diverse domestic media landscape and investment in public broadcasting.",
+   "de": "Eine vielfältige heimische Medienlandschaft und Investitionen in den öffentlichen Rundfunk."
+  },
+  "c-state-attention-4": {
+   "en": "Independent intelligence and research capability, and own analytical infrastructure.",
+   "de": "Eigene Nachrichtendienst- und Forschungskompetenz und eigene Analyseinfrastruktur."
+  },
+  "c-state-attention-5": {
+   "en": "Institutions and population are resilient to information operations, with strong media literacy.",
+   "de": "Institutionen und Bevölkerung sind widerstandsfähig gegen Informationsoperationen, mit starker Medienkompetenz."
+  },
+  "c-state-attention-6": {
+   "en": "Decentralised public, private and local information networks and alternative communication infrastructure.",
+   "de": "Dezentrale öffentliche, private und lokale Informationsnetze und alternative Kommunikationsinfrastruktur."
+  },
+  "c-state-attention-7": {
+   "en": "National decisions stay autonomous under external information pressure.",
+   "de": "Nationale Entscheidungen bleiben auch unter äußerem Informationsdruck eigenständig."
+  },
+  "c-state-energy-1": {
+   "en": "Dependence on imported energy and fuel, as with Russian gas in Europe before 2022.",
+   "de": "Abhängigkeit von importierter Energie und Brennstoffen, wie beim russischen Gas in Europa vor 2022."
+  },
+  "c-state-energy-2": {
+   "en": "The strategic dependency is recognised and critical flows are mapped.",
+   "de": "Die strategische Abhängigkeit ist erkannt und kritische Ströme sind erfasst."
+  },
+  "c-state-energy-3": {
+   "en": "Diversified suppliers and transit routes, for example new LNG terminals.",
+   "de": "Diversifizierte Lieferanten und Transitrouten, zum Beispiel neue LNG-Terminals."
+  },
+  "c-state-energy-4": {
+   "en": "Significant domestic generation: nuclear, wind, solar or hydro.",
+   "de": "Eine erhebliche eigene Erzeugung: Kernkraft, Wind, Sonne oder Wasser."
+  },
+  "c-state-energy-5": {
+   "en": "Grid redundancy, strategic gas and oil reserves, and independence in heating.",
+   "de": "Netzredundanz, strategische Gas- und Ölreserven und Unabhängigkeit bei der Wärme."
+  },
+  "c-state-energy-6": {
+   "en": "A mix of nuclear, renewables, fossil and storage, and regional energy alliances.",
+   "de": "Ein Mix aus Kernkraft, Erneuerbaren, Fossilen und Speichern sowie regionale Energieallianzen."
+  },
+  "c-state-energy-7": {
+   "en": "Critical national functions survive an external energy cutoff for a long time.",
+   "de": "Kritische nationale Funktionen überstehen lange einen äußeren Energiestopp."
+  }
+ }
+}
