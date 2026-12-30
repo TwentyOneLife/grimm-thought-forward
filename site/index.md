@@ -1,9 +1,9 @@
 ---
 layout: home
-title: Grimm's Tales, Read Sovereign
+title: Grimm's Tales - Thought Forward
 hero:
   name: Grimm's Tales
-  text: read sovereign
+  text: thought forward
   tagline: "211 tales of the Brothers Grimm, connected to 42 ideas about sound money, verifying instead of believing, self-custody, sovereignty, privacy and ethics. Children start with a tale, adults start with an idea."
   image:
     src: /bilder/khm-15/kinder/ds04.svg

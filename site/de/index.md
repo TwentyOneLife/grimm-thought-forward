@@ -1,9 +1,9 @@
 ---
 layout: home
-title: Grimms Märchen, souverän gelesen
+title: Grimms Märchen - Weitergedacht
 hero:
   name: Grimms Märchen
-  text: souverän gelesen
+  text: weitergedacht
   tagline: "211 Märchen der Brüder Grimm, verbunden mit 42 Ideen über gutes Geld, Prüfen statt Glauben, Selbstverwahrung, Souveränität, Privatsphäre und Ethik. Kinder beginnen mit einem Märchen, Erwachsene mit einer Idee."
   image:
     src: /bilder/khm-15/kinder/ds04.svg
