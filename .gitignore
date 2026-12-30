@@ -1,4 +1,5 @@
 node_modules/
 site/.vitepress/cache/
+site/.vitepress/data/
 site/.vitepress/dist/
 *.log
