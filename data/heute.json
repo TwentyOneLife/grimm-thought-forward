@@ -1,0 +1,34 @@
+{
+  "fetched": "2026-12-31",
+  "sources": {
+    "hicpMonth": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?unit=RCH_A&geo=DE&geo=EA&geo=EU27_2020&coicop18=TOTAL&coicop18=CP01&coicop18=NRG&lastTimePeriod=1",
+    "hicpYear": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_ainr?geo=DE&geo=EA&geo=EU27_2020&coicop18=TOTAL&sinceTimePeriod=2022",
+    "ecbDepositRate": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata"
+  },
+  "values": {
+    "hicp 2026-11 EU27_2020 TOTAL": 3.7,
+    "hicp 2026-11 EA TOTAL": 3.7,
+    "hicp 2026-11 DE TOTAL": 2.7,
+    "hicp 2026-11 EU27_2020 CP01": 1,
+    "hicp 2026-11 EA CP01": 1.3,
+    "hicp 2026-11 DE CP01": 0.7,
+    "hicp 2026-11 EU27_2020 NRG": 16.3,
+    "hicp 2026-11 EA NRG": 17.9,
+    "hicp 2026-11 DE NRG": 7.9,
+    "hicp 2026-11 highest": "RO 6.7, BG 6, LT 6",
+    "hicp 2026-11 lowest": "SE 1.6, CZ 2, SK 2.2",
+    "hicp year 2022 EU27_2020": 9.2,
+    "hicp year 2023 EU27_2020": 6.4,
+    "hicp year 2024 EU27_2020": 2.6,
+    "hicp year 2025 EU27_2020": 2.5,
+    "hicp year 2022 EA": 8.4,
+    "hicp year 2023 EA": 5.4,
+    "hicp year 2024 EA": 2.4,
+    "hicp year 2025 EA": 2.1,
+    "hicp year 2022 DE": 8.7,
+    "hicp year 2023 DE": 6,
+    "hicp year 2024 DE": 2.5,
+    "hicp year 2025 DE": 2.3,
+    "ecb deposit rate 2026-12-31": 2.75
+  }
+}
