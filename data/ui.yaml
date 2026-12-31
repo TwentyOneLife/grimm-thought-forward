@@ -154,6 +154,7 @@ de:
   timelineKind_werk: Märchen und Bücher
   timelineKind_politik: Politik
   timelineKind_not: Hunger, Geld, Alltag
+  timelineFilter: Anzeigen
   colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
   colouringDownload: Malbild zum Ausdrucken (PDF)
   showAll: Alles zeigen (ab 12)
@@ -335,13 +336,14 @@ en:
   timelinePause: Pause
   timelinePrev: One year back
   timelineNext: One year on
-  timelineHome: The brothers live in
+  timelineHome: Home of the brothers
   timelineMapLabel: Map with the places in the lives of the Brothers Grimm
   timelineMapNote: "Schematic map: places by their location, without borders. Dashed, the way of the brothers up to the chosen year."
   timelineKind_leben: Lives of the brothers
   timelineKind_werk: Tales and books
   timelineKind_politik: Politics
   timelineKind_not: Hunger, money, everyday life
+  timelineFilter: Show
   colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
   colouringDownload: Colouring page to print (PDF)
   showAll: Show everything (12+)

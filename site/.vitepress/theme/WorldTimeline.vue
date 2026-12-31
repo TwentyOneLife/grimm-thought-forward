@@ -27,11 +27,20 @@ const B = { lonMin: 1.4, lonMax: 17.4, latMin: 47.7, latMax: 53.2 }
 const W = 640, H = Math.round(W * ((B.latMax - B.latMin) / ((B.lonMax - B.lonMin) * Math.cos((50.5 * Math.PI) / 180))))
 const xy = (o: any) => [((o.lon - B.lonMin) / (B.lonMax - B.lonMin)) * W, ((B.latMax - o.lat) / (B.latMax - B.latMin)) * H]
 const LEFT = new Set(['frankfurt', 'marburg', 'wien'])
+const ABOVE = new Set(['goettingen']) // label above the dot where neighbours are close
 const orte = data.orte as Record<string, any>
 const KIND = ['leben', 'werk', 'politik', 'not']
 
-const upTo = computed(() => data.ereignisse.filter((e: any) => e.jahr <= year.value))
-const thisYear = computed(() => data.ereignisse.filter((e: any) => e.jahr === year.value))
+// Legend as filter: each kind can be switched on and off (at least one stays on), list and map follow
+const active = ref<string[]>([...KIND])
+const toggle = (k: string) => {
+  const on = active.value.includes(k)
+  if (on && active.value.length === 1) return
+  active.value = on ? active.value.filter((x) => x !== k) : [...active.value, k]
+}
+const shown = computed(() => data.ereignisse.filter((e: any) => active.value.includes(e.art)))
+const upTo = computed(() => shown.value.filter((e: any) => e.jahr <= year.value))
+const thisYear = computed(() => shown.value.filter((e: any) => e.jahr === year.value))
 const list = computed(() => [...upTo.value].reverse())
 const home = computed(() => [...data.wohnorte].reverse().find((w: any) => w.ab <= year.value))
 const route = computed(() => data.wohnorte.filter((w: any) => w.ab <= year.value).map((w: any) => xy(orte[w.ort]).map((v) => v.toFixed(1)).join(',')).join(' '))
@@ -69,11 +78,14 @@ const refs = (r: string) => String(r).split(/\s+/)
       <g v-for="p in places" :key="p.k" :class="['place', { home: home && home.ort === p.k, now: p.now, future: !p.seen }]">
         <circle v-if="p.now" :cx="p.at[0]" :cy="p.at[1]" r="16" class="pulse" />
         <circle :cx="p.at[0]" :cy="p.at[1]" :r="home && home.ort === p.k ? 8 : 5" />
-        <text :x="p.at[0] + (LEFT.has(p.k) ? -11 : 11)" :y="p.at[1] + 4" :text-anchor="LEFT.has(p.k) ? 'end' : 'start'">{{ p.name }}</text>
+        <text :x="ABOVE.has(p.k) ? p.at[0] : p.at[0] + (LEFT.has(p.k) ? -11 : 11)" :y="ABOVE.has(p.k) ? p.at[1] - 12 : p.at[1] + 4" :text-anchor="ABOVE.has(p.k) ? 'middle' : LEFT.has(p.k) ? 'end' : 'start'">{{ p.name }}</text>
       </g>
     </svg>
     <p class="sg-tl-note">{{ t.timelineMapNote }}</p>
-    <div class="sg-tl-legend"><span v-for="k in KIND" :key="k" :class="['k', k]">{{ t['timelineKind_' + k] }}</span></div>
+    <div class="sg-tl-legend" role="group" :aria-label="t.timelineFilter">
+      <span class="sg-tl-filter-label">{{ t.timelineFilter }}:</span>
+      <button v-for="k in KIND" :key="k" type="button" :class="['k', k, { off: !active.includes(k) }]" :aria-pressed="active.includes(k)" @click="toggle(k)">{{ t['timelineKind_' + k] }}</button>
+    </div>
     <ol class="sg-tl-list">
       <li v-for="(e, i) in list" :key="i" :class="['k', e.art, { now: e.jahr === year }]">
         <span class="y">{{ e.jahr }}</span>
@@ -105,7 +117,10 @@ const refs = (r: string) => String(r).split(/\s+/)
 @keyframes sg-pulse { from { opacity: 1; transform: scale(.6); } to { opacity: 0; transform: scale(1.5); } }
 @media (prefers-reduced-motion: reduce) { .sg-tl-map .place.now circle.pulse { animation: none; } }
 .sg-tl-note { font-size: 12px !important; color: var(--vp-c-text-3); margin: 4px 0 8px !important; }
-.sg-tl-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--vp-c-text-2); }
+.sg-tl-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; color: var(--vp-c-text-2); }
+.sg-tl-filter-label { margin-right: 2px; }
+.sg-tl-legend button { display: inline-flex; align-items: center; border: 1.5px solid var(--kc); border-radius: 999px; padding: 3px 12px; color: var(--vp-c-text-1); background: color-mix(in srgb, var(--kc) 16%, transparent); cursor: pointer; }
+.sg-tl-legend button.off { opacity: .45; background: transparent; border-style: dashed; text-decoration: line-through; }
 .sg-tl-legend .k::before, .sg-tl-list .k .y::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; background: var(--kc); }
 .k.leben { --kc: var(--sg-fam-S); } .k.werk { --kc: var(--sg-fam-M); } .k.politik { --kc: var(--sg-fam-V); } .k.not { --kc: var(--sg-fam-E); }
 .sg-tl-list { list-style: none; padding: 0 !important; margin: 12px 0 0 !important; max-height: 340px; overflow: auto; }
