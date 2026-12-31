@@ -113,7 +113,7 @@ thead .sg-tip { top: calc(100% + 4px); }
 .sg-meta { font-size: 14px; color: var(--vp-c-text-2); }
 .sg-lesson { font-size: 1.15rem; }
 .sg-kids em { color: var(--vp-c-brand-1); }
-img.sg-pic { display: block; width: 100%; border-radius: 12px; margin: 24px 0 12px; box-shadow: var(--vp-shadow-2); }
+img.sg-pic { display: block; width: 100%; height: auto; border-radius: 12px; margin: 24px 0 12px; box-shadow: var(--vp-shadow-2); }
 img.sg-hist { display: block; max-height: 520px; width: auto; max-width: 100%; margin: 20px auto 4px; border-radius: 6px; box-shadow: var(--vp-shadow-2); }
 .sg-caption { text-align: center; font-size: 12px !important; color: var(--vp-c-text-3); margin-top: 0 !important; }
 .sg-orig p { font-family: Georgia, 'Times New Roman', serif; }

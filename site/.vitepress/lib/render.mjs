@@ -76,6 +76,8 @@ export function short(text, n = 160) {
 // Preview image for social links: PNG per tale and language (tools/art/build-previews.mjs), else the site default.
 const previewFile = (tale, lang) => `/bilder/${tale.slug}/vorschau-${lang}.png`
 const hasPreview = (tale, lang) => existsSync(join(root, 'site', 'public', previewFile(tale, lang)))
+// The WebP version of a picture where tools/art/build-web-bilder.mjs made one (much smaller and faster than PNG or SVG)
+const webFile = (file) => { const w = file.replace(/\.(png|svg)$/, '.webp'); return existsSync(join(root, 'site', 'public', w)) ? w : file }
 const preview = (tale, lang) => (hasPreview(tale, lang) ? previewFile(tale, lang) : '/bilder/vorschau-start.png')
 function seo(tale, lang) {
   return {
@@ -122,7 +124,7 @@ function renderTale(tale, lang) {
     book ? `<p class="sg-sub">${ESC(book[lang].subtitle)}</p>` : '',
     `<p class="sg-meta">${series}${khm} · ${t.rating}: ${t.ratingLabels[tale.rating]}${tale.ageNote ? ` · ${t.ageNote}` : ''}</p>`,
     // Main picture (the same spread as on the tale tile), as the 1200 x 630 preview so it loads fast on phones
-    hasPreview(tale, lang) ? `<div class="sg-hero">\n\n![${ATTR(L.title)}](${previewFile(tale, lang)}){width=1200 height=630}\n\n</div>` : '',
+    hasPreview(tale, lang) ? `<div class="sg-hero">\n\n![${ATTR(L.title)}](${webFile(previewFile(tale, lang))}){width=1200 height=630 fetchpriority=high}\n\n</div>` : '',
     chips(tale.concepts),
     // On phones the header has no room for "Who is reading?", so the page shows it here (reader.css)
     '<div class="sg-age-mobile"><AgeSelector compact /></div>',
@@ -167,7 +169,7 @@ function renderTale(tale, lang) {
   const refs = existsSync(refsFile) ? YAML.parse(readFileSync(refsFile, 'utf8')) || [] : []
   const { list: refList, cite } = citations(refs, lang)
   // Colouring page as a printable PDF (tools/art/build-malbild-download.mjs)
-  const malbild = `/bilder/${tale.slug}/malbild-${lang}.pdf`
+  const malbild = `/bilder/${tale.slug}/colouring-page-${lang}.pdf`
   const download = existsSync(join(root, 'site', 'public', malbild)) ? `<div class="sg-download" data-fit="${AGE_FIT.all}">\n\n[${t.colouringDownload}](${malbild}){target="_blank" download=""}\n\n<span>${ESC(t.colouringNote)}</span>\n\n</div>` : ''
   // The tale in its time: the shared summary and a link to the full page, then what belongs to this tale only
   const worldBody = [worldSummary(lang), `[${t.worldMore} →](${P}/world)`, has(f.world) ? cite(read(...dir, lang, f.world)) : ''].filter(Boolean).join('\n\n')
@@ -219,7 +221,8 @@ function storyHtml(md, tale, t, focus, lang) {
     // English pages use the pictures with the English caption band (kinder/en/), if present
     const sub = lang !== 'de' && existsSync(join(root, 'site', 'public', 'bilder', tale.slug, 'kinder', lang)) ? `${lang}/` : ''
     const file = `/bilder/${tale.slug}/kinder/${sub}ds${String(d).padStart(2, '0')}.svg`
-    const pic = existsSync(join(root, 'site', 'public', file)) ? `![${t.sketch} ${d}](${file}){.sg-pic}` : ''
+    // lazy: the browser loads a picture only once its section is open and it scrolls near, never while the section is closed
+    const pic = existsSync(join(root, 'site', 'public', file)) ? `![${t.sketch} ${d}](${webFile(file)}){.sg-pic loading=lazy width=1600 height=800}` : ''
     const text = parts[i + 1].trim().split(/\n\n+/).map(para).join('\n')
     blocks.push(`<div class="sg-spread" data-n="${d}"${focus[d] ? ` data-focus="${focus[d]}"` : ''}>\n\n${pic}\n\n${text}\n\n</div>`)
   }

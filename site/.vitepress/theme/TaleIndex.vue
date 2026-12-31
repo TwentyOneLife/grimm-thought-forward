@@ -9,7 +9,7 @@ const strong = tales.filter((x: any) => x.strong).sort((a: any, b: any) => (a.or
 <template>
   <div class="sg-cards">
     <article v-for="x in strong" :key="x.id" :class="['sg-card', { full: x.book }]" :style="{ '--tale': x.color }">
-      <img v-if="x.book" :src="withBase(`/bilder/${x.slug}/kinder/${lang === 'de' ? '' : lang + '/'}ds09.svg`)" alt="" loading="lazy" />
+      <img v-if="x.book" :src="withBase(`/bilder/${x.slug}/kinder/${lang === 'de' ? '' : lang + '/'}ds09.webp`)" alt="" loading="lazy" />
       <span class="sg-card-num"><strong v-if="x.band">{{ t.seriesNo.replace('{n}', x.band) }} · </strong>KHM {{ x.num }}<template v-if="x.ageNote"> · {{ t.ageNote }}</template></span>
       <a class="sg-card-title" :href="link(`/tales/${x[lang].slug}`)">{{ x[lang].title }}</a>
       <span class="sg-card-lesson">{{ x[lang].lesson }}</span>
