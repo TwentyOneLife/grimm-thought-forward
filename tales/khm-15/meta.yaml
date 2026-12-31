@@ -2,8 +2,8 @@
 tale: "15"
 # Our own series number, printed on the cover and shown on the site. Assigned in order of release, never reused.
 band: 1
-# ISBN per language edition (free KDP ISBN, paperback). German assigned by KDP on 2026-12-30.
-isbn: { de: "9798158995033" }
+# ISBN per language edition (free KDP ISBN, paperback). German assigned by KDP on 2026-12-30, English on 2026-12-31.
+isbn: { de: "9798158995033", en: "9798159341655" }
 # Series name (decided 2026-12-30), per language; KDP needs one series per language
 reihe: { de: "Grimms Märchen - Weitergedacht", en: "Grimm's Tales - Thought Forward" }
 # Title vignette: strip cut from this spread (the pebble path in the moonlight)
