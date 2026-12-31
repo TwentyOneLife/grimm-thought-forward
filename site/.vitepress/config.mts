@@ -29,7 +29,8 @@ const absolute = (path: string) => SITE + encodeURI(path.replace(/^\//, ''))
 const jsonLd = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c')
 
 const prefix = (lang: string) => (lang === ROOT ? '' : `/${lang}`)
-const strong = tales.filter((t) => t.strong)
+// Strong tales in book order (data/farben.yaml), so sidebar and previous/next links follow the series
+const strong = tales.filter((t) => t.strong).sort((a: any, b: any) => (a.order ?? 99) - (b.order ?? 99))
 
 function themeFor(lang: string): DefaultTheme.Config {
   const t = (ui as any)[lang]

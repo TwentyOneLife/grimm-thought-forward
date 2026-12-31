@@ -1,22 +1,24 @@
-# Colour per tale (pastel, from the series palette): website accent and book spine. One entry per strong tale, never reused.
-# Generated once on 2026-12-31 from the pastel spine gradient of the series (Hänsel und Gretel keeps the green of Band 1); edit by hand from now on.
-15: "#b9c79a"   # Hänsel und Gretel
-2: "#c3ce9a"   # Katze und Maus in Gesellschaft
-5: "#ccd49b"   # Der Wolf und die sieben jungen Geißlein
-19: "#d6d897"   # Von dem Fischer und seiner Frau
-21: "#ded28a"   # Aschenputtel
-24: "#e7cd7e"   # Frau Holle
-26: "#e7c87e"   # Rotkäppchen
-27: "#e1c389"   # Die Bremer Stadtmusikanten
-28: "#dabf93"   # Der singende Knochen
-36: "#dcba97"   # Tischchen deck dich, Goldesel und Knüppel aus dem Sack
-39: "#dfb69a"   # Die Wichtelmänner
-55: "#e1b19b"   # Rumpelstilzchen
-71: "#dda998"   # Sechse kommen durch die ganze Welt
-83: "#d9a194"   # Hans im Glück
-85: "#d2a29d"   # Die Goldkinder
-103: "#c5b0b6"   # Der süße Brei
-130: "#b9becf"   # Einäuglein, Zweiäuglein und Dreiäuglein
-142: "#b8c6d3"   # Simeliberg
-187: "#bbcdd0"   # Der Hase und der Igel
-191: "#bfd3cc"   # Das Meerhäschen
+# Series plan: book number (band) per strong tale and its colour (website accent and book spine).
+# The colours run as a rainbow through the design palette (Laub hell, Gelb, Weg, Erde, Haut, Wange, Ziegel, Rot, Blau, Himmel) in book order,
+# so the spines side by side and the tale tiles read as one rainbow. Released books also carry band in tales/<id>/meta.yaml.
+# To change the order: swap the tale keys below, then run node tools/art/build-farben.mjs to recolour.
+- { band: 1, tale: "15", farbe: "#aebb82" }   # Hänsel und Gretel
+- { band: 2, tale: "2", farbe: "#c8c27e" }   # Katze und Maus in Gesellschaft
+- { band: 3, tale: "5", farbe: "#e1c87a" }   # Der Wolf und die sieben jungen Geißlein
+- { band: 4, tale: "19", farbe: "#e4c57e" }   # Von dem Fischer und seiner Frau
+- { band: 5, tale: "21", farbe: "#d8bd88" }   # Aschenputtel
+- { band: 6, tale: "24", farbe: "#d3b994" }   # Frau Holle
+- { band: 7, tale: "26", farbe: "#e1c5a6" }   # Rotkäppchen
+- { band: 8, tale: "27", farbe: "#efd1b8" }   # Die Bremer Stadtmusikanten
+- { band: 9, tale: "28", farbe: "#ecbfa9" }   # Der singende Knochen
+- { band: 10, tale: "36", farbe: "#e6a896" }   # Tischchen deck dich, Goldesel und Knüppel aus dem Sack
+- { band: 11, tale: "39", farbe: "#da927e" }   # Die Wichtelmänner
+- { band: 12, tale: "55", farbe: "#c77d63" }   # Rumpelstilzchen
+- { band: 13, tale: "71", farbe: "#b7694a" }   # Sechse kommen durch die ganze Welt
+- { band: 14, tale: "83", farbe: "#b85a43" }   # Hans im Glück
+- { band: 15, tale: "85", farbe: "#b94b3d" }   # Die Goldkinder
+- { band: 16, tale: "103", farbe: "#a25f61" }   # Der süße Brei
+- { band: 17, tale: "130", farbe: "#847f93" }   # Einäuglein, Zweiäuglein und Dreiäuglein
+- { band: 18, tale: "142", farbe: "#809fb8" }   # Simeliberg
+- { band: 19, tale: "187", farbe: "#a7bec8" }   # Der Hase und der Igel
+- { band: 20, tale: "191", farbe: "#cfddd8" }   # Das Meerhäschen

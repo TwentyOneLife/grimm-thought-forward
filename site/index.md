@@ -31,4 +31,8 @@ features:
     details: "Every rating comes from one public catalogue. Sources are the 1857 edition, Margaret Hunt's 1884 translation and public domain pictures. Choose who is reading at the top, and the pages adapt."
     link: /method
     linkText: How we rate
+  - title: The World of the Brothers Grimm
+    details: "Napoleon, dozens of small states with their own coins, years of hunger and a revolution: the time in which the tales were collected, from 1806 to 1857, with checked sources."
+    link: /world
+    linkText: Into the Grimms' time
 ---

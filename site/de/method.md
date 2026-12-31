@@ -6,6 +6,8 @@ title: Methode
 
 ## Bewertung
 
+Wir haben alle 211 Märchen der Ausgabe von 1857 gelesen, KHM 1 bis 200, 151a und die zehn Kinderlegenden, und jedem dieselbe Frage gestellt: Zeigt die Geschichte selbst einen unserer 42 Begriffe, etwa bleibenden Wert, Prüfen vor dem Vertrauen oder den eigenen Schatz sicher zu bewahren? Jedes Märchen bekam eine Bewertung von 0 bis 3 und dazu die Begriffe, die es trägt. Wir haben das gemacht, damit die Reihe auf Märchen steht, in deren Handlung die Idee wirklich steckt, und nicht auf Deutungen, die einer Geschichte übergestülpt werden. Die Bewertung entscheidet, was aus einem Märchen wird, von der eigenen Seite mit Bilderbuch bis zum Weglassen, und weil alles in einem offenen Katalog steht, kann jeder unsere Entscheidungen prüfen und widersprechen.
+
 | Bewertung | Bedeutung | Verwendung |
 | --- | --- | --- |
 | 3 stark | Die Handlung selbst trägt die Idee | Eigene Seite, Bilderbuch und Kapitel für Erwachsene |
@@ -43,6 +45,6 @@ Keine Cookies, kein Tracking, keine Analyse. Alle Bilder liegen auf dieser Websi
 
 Die Begriffe verweisen, wo es wirklich passt, auf die Karten des [Sovereign Continuum](https://twentyone.life/the-sovereign-continuum?lang=de), einer Landkarte der Souveränität in sieben Stufen. Die Märchen zeigen die Ideen in Bildern, das Continuum zeigt, wie man sie im eigenen Leben Schritt für Schritt umsetzt.
 
-## Lizenzen (Vorschlag)
+## Lizenzen
 
 Programmcode unter AGPL-3.0. Nacherzählungen, Deutungen und eigene Bilder unter CC BY-SA 4.0, der Copyleft-Lizenz für Texte und Bilder. Originaltexte und historische Bilder bleiben gemeinfrei.

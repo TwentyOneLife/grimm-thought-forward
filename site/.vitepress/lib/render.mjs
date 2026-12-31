@@ -181,8 +181,8 @@ function renderTale(tale, lang) {
     refList ? section({ title: t.taleReferences, id: ids.refs, fit: 'adults', body: refList }) : '',
   ].filter(Boolean).join('\n\n')
   return [...head,
-    // About: what the tale is about, how to use the page for the chosen age, the book. Open for 12+.
-    section({ title: t.aboutTitle, id: ids.about, open: 'gross', cls: 'sg-about', body: [
+    // About: what the tale is about, how to use the page for the chosen age, the book. Starts closed for every age.
+    section({ title: t.aboutTitle, id: ids.about, cls: 'sg-about', body: [
       `<p class="sg-about-sub">${ESC(t.taleIntro)}</p>`, L.intro,
       `<div class="sg-howto">\n<p class="sg-howto-title">${ESC(t.howToTitle)}</p>\n${howTo}\n</div>`,
       `<p class="sg-about-sub">${ESC(t.taleBook)}</p>`, t.taleBookText,

@@ -31,4 +31,8 @@ features:
     details: "Jede Bewertung stammt aus einem öffentlichen Katalog. Quellen sind die Ausgabe von 1857 und gemeinfreie Bilder. Wähle oben, wer liest, und die Seiten passen sich an."
     link: /de/method
     linkText: So bewerten wir
+  - title: Die Welt der Brüder Grimm
+    details: "Napoleon, Dutzende Kleinstaaten mit eigenen Münzen, Hungerjahre und eine Revolution: die Zeit, in der die Märchen gesammelt wurden, von 1806 bis 1857, mit geprüften Quellen."
+    link: /de/world
+    linkText: In die Zeit der Grimms
 ---

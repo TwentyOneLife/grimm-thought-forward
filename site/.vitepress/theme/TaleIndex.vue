@@ -3,7 +3,7 @@ import { withBase } from 'vitepress'
 import Concept from './Concept.vue'
 import { tales, useI18n } from './lib'
 const { lang, t, link } = useI18n()
-const strong = tales.filter((x: any) => x.strong)
+const strong = tales.filter((x: any) => x.strong).sort((a: any, b: any) => (a.order ?? 99) - (b.order ?? 99)) // book order
 </script>
 
 <template>

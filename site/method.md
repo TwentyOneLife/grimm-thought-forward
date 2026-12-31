@@ -6,6 +6,8 @@ title: Method
 
 ## Rating
 
+We read all 211 tales of the 1857 edition, KHM 1 to 200, 151a and the ten children's legends, and asked the same question of each one: does the story itself show one of our 42 concepts, such as lasting value, checking before trusting, or keeping your own treasure safe? Every tale got one rating from 0 to 3, and with it the concepts it carries. We did this so that the series rests on tales where the idea really lives in the plot, not on interpretations forced onto a story. The rating decides what we make of a tale, from its own page and picture book down to leaving it out, and because everything sits in one open catalogue, anyone can check our choices and challenge them.
+
 | Rating | Meaning | Use |
 | --- | --- | --- |
 | 3 strong | The plot itself carries the idea | Own page, picture book and adult chapter |
@@ -43,6 +45,6 @@ No cookies, no tracking, no analytics. All pictures are hosted on this site, so 
 
 Where the fit is real, concepts link to cards of the [Sovereign Continuum](https://twentyone.life/the-sovereign-continuum?lang=en), a map of sovereignty in seven stages. The tales show the ideas in pictures, the Continuum shows how to put them into practice in your own life, step by step.
 
-## Licences (proposed)
+## Licences
 
 Code under AGPL-3.0. Retellings, interpretations and original pictures under CC BY-SA 4.0, the copyleft licence for texts and pictures. Source texts and historical pictures remain public domain.

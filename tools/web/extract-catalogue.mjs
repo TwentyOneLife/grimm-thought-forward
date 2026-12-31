@@ -96,13 +96,17 @@ for (const [num, , lesson, question, chapter] of tableRows(section(/^## Strong t
 }
 const t28 = tales.find((t) => t.key === '28')
 if (t28) t28.ageNote = '8+'
-// Tale colours (data/farben.yaml): website accent and book spine, one per strong tale, all different
-const farben = yaml('data/farben.yaml')
+// Series plan (data/farben.yaml): planned book number and colour per strong tale (website order and accent, book spine)
+const plan = yaml('data/farben.yaml')
 for (const t of tales.filter((x) => x.strong)) {
-  t.color = farben[t.key]
-  need(/^#[0-9a-f]{6}$/i.test(t.color || ''), `tale ${t.key}: missing colour in data/farben.yaml`)
+  const p = plan.find((x) => String(x.tale) === t.key)
+  need(p, `tale ${t.key}: missing in data/farben.yaml`)
+  t.order = p?.band
+  t.color = p?.farbe
+  need(/^#[0-9a-f]{6}$/i.test(t.color || ''), `tale ${t.key}: missing colour in data/farben.yaml (run node tools/art/build-farben.mjs)`)
 }
-need(new Set(Object.values(farben)).size === Object.keys(farben).length, 'data/farben.yaml: a colour is used twice')
+need(new Set(plan.map((p) => p.farbe)).size === plan.length, 'data/farben.yaml: a colour is used twice')
+need(plan.map((p) => p.band).sort((a, b) => a - b).every((b, i) => b === i + 1), 'data/farben.yaml: book numbers must run 1, 2, 3 ... without gaps')
 
 // ---------- Translations ----------
 const begriffe = yaml('data/begriffe.yaml')
@@ -163,6 +167,7 @@ for (const dir of readdirSync(join(root, 'tales'))) {
   t.book = dir
   need(Number.isInteger(meta.band), `tales/${dir}: missing series number (band)`)
   t.band = meta.band
+  need(t.order === undefined || t.order === meta.band, `tales/${dir}: band ${meta.band} differs from data/farben.yaml (${t.order})`)
   books[t.key] = { folder: dir, ...meta }
   for (const lang of LANGS) {
     need(meta[lang]?.title && meta[lang]?.intro, `tales/${dir}: missing ${lang} title or intro`)
