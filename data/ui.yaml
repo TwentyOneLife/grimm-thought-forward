@@ -156,7 +156,7 @@ de:
   timelineKind_not: Hunger, Geld, Alltag
   timelineFilter: Anzeigen
   thenNowTitle: Damals und heute
-  thenNowIntro: Wie lange musste ein einfacher Arbeiter für Brot, Butter, Fleisch, Bier, Gold oder ein Buch arbeiten, und wie viele Menschen wanderten aus? Wähle ein Jahr und vergleiche es mit heute. Arbeitszeit ist Preis geteilt durch Stundenlohn, so kürzen sich die Währungen heraus.
+  thenNowIntro: Wie lange musste ein einfacher Arbeiter für Brot, Butter, Fleisch, Bier, Gold oder ein Buch arbeiten, und wie viele Menschen wanderten aus? Arbeitszeit ist Preis geteilt durch Stundenlohn, so kürzen sich die Währungen heraus.
   thenNowYear: Jahr
   thenNowToday: Heute
   thenNowLowest: Niedrigster Lohn
@@ -176,6 +176,13 @@ de:
   thenNowDestinations: Wohin
   thenNowAssumptions: Annahmen und Grenzen
   thenNowSources: Quellen
+  thenNowItem: Ware
+  thenNowTable: Alle Werte als Tabelle
+  thenNowEra: Zeit der Grimms
+  thenNowCourse: Der Verlauf von 1812 bis heute
+  thenNowLogNote: "Logarithmische Achse: jede Linie steht für zehnmal so viel Arbeitszeit wie die vorige."
+  thenNowFactor: "{n}-mal so viel Arbeit"
+  thenNowOverview: "Auf einen Blick: Arbeitszeit 1812 und heute"
   thenNowLinkText: Arbeitsstunden für Brot, Gold und mehr, Auswanderung
   colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
   colouringDownload: Malbild zum Ausdrucken (PDF)
@@ -367,7 +374,7 @@ en:
   timelineKind_not: Hunger, money, everyday life
   timelineFilter: Show
   thenNowTitle: Then and now
-  thenNowIntro: How long did a simple worker have to work for bread, butter, meat, beer, gold or a book, and how many people emigrated? Choose a year and compare it with today. Working time is price divided by hourly wage, so the currencies cancel out.
+  thenNowIntro: How long did a simple worker have to work for bread, butter, meat, beer, gold or a book, and how many people emigrated? Working time is price divided by hourly wage, so the currencies cancel out.
   thenNowYear: Year
   thenNowToday: Today
   thenNowLowest: Lowest wage
@@ -387,6 +394,13 @@ en:
   thenNowDestinations: Where to
   thenNowAssumptions: Assumptions and limits
   thenNowSources: Sources
+  thenNowItem: Item
+  thenNowTable: All values as a table
+  thenNowEra: "The Grimms' time"
+  thenNowCourse: The course from 1812 to today
+  thenNowLogNote: "Logarithmic axis: each line stands for ten times the working time of the one before."
+  thenNowFactor: "{n} times as much work"
+  thenNowOverview: "At a glance: working time in 1812 and today"
   thenNowLinkText: hours of work for bread, gold and more, emigration
   colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
   colouringDownload: Colouring page to print (PDF)
