@@ -246,6 +246,8 @@ function renderWorld(lang) {
   return [
     `# ${t.worldTitle}`,
     `<p class="sg-lead">${fmt(summary)}</p>`,
+    // Interactive timeline and map (data/welt/zeitleiste.yaml); its events are also told in the text below
+    `## ${t.timelineTitle}`, t.timelineIntro, '<WorldTimeline />',
     // ### sections of the shared text become the page's own ## sections
     cite(rest.join('\n\n')).replace(/^### /gm, '## '),
     `## ${t.worldTales}`,

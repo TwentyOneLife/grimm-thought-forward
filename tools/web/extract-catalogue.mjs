@@ -237,7 +237,20 @@ const uiKeys = new Set(LANGS.flatMap((l) => Object.keys(ui[l] ?? {})))
 for (const lang of LANGS) for (const k of uiKeys) need(ui[lang]?.[k] !== undefined, `ui: missing ${lang}.${k}`)
 
 // House style: no em or en dashes in generated text.
-const allText = JSON.stringify({ families, concepts, tales, questions, ui })
+// ---------- Timeline of the page "The World of the Brothers Grimm" (data/welt/zeitleiste.yaml) ----------
+const zeitleiste = existsSync(join(root, 'data', 'welt', 'zeitleiste.yaml')) ? yaml('data/welt/zeitleiste.yaml') : null
+if (zeitleiste) {
+  const worldRefs = new Set((yaml('data/welt/references.yaml') || []).map((r) => String(r.nr)))
+  for (const e of zeitleiste.ereignisse) {
+    need(zeitleiste.orte[e.ort], `timeline ${e.jahr}: unknown place ${e.ort}`)
+    for (const r of String(e.ref).split(/\s+/)) need(worldRefs.has(r), `timeline ${e.jahr}: unknown reference ${r}`)
+    for (const lang of LANGS) need(e[lang], `timeline ${e.jahr}: missing ${lang} text`)
+  }
+  for (const w of zeitleiste.wohnorte) need(zeitleiste.orte[w.ort], `timeline home ${w.ab}: unknown place ${w.ort}`)
+}
+
+const allText = JSON.stringify({ families, concepts, tales, questions, ui, zeitleiste })
+
 need(!/[–—]/.test(allText), 'em or en dash found in data')
 
 // ---------- Self-check against the catalogue's own claims ----------
@@ -273,6 +286,7 @@ if (!process.argv.includes('--check') && !problems.length) {
   write('questions.json', questions)
   write('books.json', books)
   write('ui.json', ui)
+  if (zeitleiste) write('zeitleiste.json', zeitleiste)
   write('continuum.json', { source: continuum.source, scales: continuum.scales, pillars: continuum.pillars, stages: continuum.stages })
   console.log('wrote site/.vitepress/data')
 }

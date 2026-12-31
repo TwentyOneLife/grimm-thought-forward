@@ -141,6 +141,19 @@ de:
   taleParents: Für Eltern
   taleWorld: Das Märchen in seiner Zeit
   taleReferences: Referenzen
+  timelineTitle: Zeitleiste und Karte
+  timelineIntro: "Zieh den Regler oder drück auf Abspielen: Die Karte zeigt, wo die Brüder lebten, welchen Weg sie gingen und was in ihrer Zeit geschah, Jahr für Jahr."
+  timelinePlay: Abspielen
+  timelinePause: Anhalten
+  timelinePrev: Ein Jahr zurück
+  timelineNext: Ein Jahr weiter
+  timelineHome: Wohnort der Brüder
+  timelineMapLabel: Karte mit den Orten im Leben der Brüder Grimm
+  timelineMapNote: "Schematische Karte: Orte nach ihrer Lage, ohne Grenzen. Gestrichelt der Weg der Brüder bis zum gewählten Jahr."
+  timelineKind_leben: Leben der Brüder
+  timelineKind_werk: Märchen und Bücher
+  timelineKind_politik: Politik
+  timelineKind_not: Hunger, Geld, Alltag
   colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
   colouringDownload: Malbild zum Ausdrucken (PDF)
   showAll: Alles zeigen (ab 12)
@@ -316,6 +329,19 @@ en:
   taleParents: For parents
   taleWorld: The tale in its time
   taleReferences: References
+  timelineTitle: Timeline and map
+  timelineIntro: "Move the slider or press play: the map shows where the brothers lived, the way they went and what happened in their time, year by year."
+  timelinePlay: Play
+  timelinePause: Pause
+  timelinePrev: One year back
+  timelineNext: One year on
+  timelineHome: The brothers live in
+  timelineMapLabel: Map with the places in the lives of the Brothers Grimm
+  timelineMapNote: "Schematic map: places by their location, without borders. Dashed, the way of the brothers up to the chosen year."
+  timelineKind_leben: Lives of the brothers
+  timelineKind_werk: Tales and books
+  timelineKind_politik: Politics
+  timelineKind_not: Hunger, money, everyday life
   colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
   colouringDownload: Colouring page to print (PDF)
   showAll: Show everything (12+)

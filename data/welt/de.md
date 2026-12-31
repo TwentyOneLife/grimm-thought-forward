@@ -1,6 +1,6 @@
 Die Brüder Grimm sammelten und überarbeiteten ihre Märchen zwischen 1806 und 1857, in einem Deutschland zerfallender Reiche, französischer Besatzung, Dutzender Kleinstaaten mit eigenen Münzen, Hungerjahren und schließlich einer Revolution. Wie diese Welt aussah und was Brot, Geld und Grenzen für einfache Familien bedeuteten, erzählen wir einmal für alle Märchen auf einer eigenen Seite.
 
-### Von Napoleon bis zur Revolution
+### Von Napoleon bis zum Tod der Brüder
 
 Als Jacob und Wilhelm Grimm um 1806 in Kassel begannen, Märchen zu sammeln, zerfiel gerade die Ordnung, in der sie aufgewachsen waren [W1]. Am 6. August 1806 legte Kaiser Franz II. die Krone des Heiligen Römischen Reiches nieder, nachdem sich einflussreiche Reichsfürsten mit Napoleon verbündet hatten [W2]. Im selben Jahr vertrieben französische Truppen den hessischen Kurfürsten, 1807 wurde Kassel Hauptstadt des neuen Königreichs Westphalen unter Napoleons Bruder Jérôme [W1]. Dessen Verfassung von 1807 versprach Gleichheit vor dem Gesetz, hob die Leibeigenschaft auf und führte französische Münzen, Maße und Gewichte ein [W3]. Jacob Grimm verwaltete von 1808 bis 1813 die Privatbibliothek des Königs [W4]. 1813 brach das Königreich zusammen, und der Kurfürst kehrte zurück [W1].
 
@@ -11,6 +11,8 @@ Nach Napoleons Niederlage ordnete der Wiener Kongress Deutschland neu. Die Bunde
 1837 traf die Politik die Brüder selbst. König Ernst August hob am 1. November das hannoversche Staatsgrundgesetz auf. Sieben Göttinger Professoren protestierten, darunter Jacob und Wilhelm Grimm. Am 14. Dezember 1837 wurden alle sieben entlassen, Jacob wurde des Landes verwiesen [W10]. Jacob kehrte nach Kassel zurück, 1841 zogen beide Brüder nach Berlin [W4] [W5].
 
 Auf den Vormärz folgte die Revolution [W9] [W11]. Am 18. Mai 1848 trat in der Frankfurter Paulskirche die Nationalversammlung zusammen. Sie beschloss im Dezember 1848 die Grundrechte und im März 1849 eine Reichsverfassung, die scheiterte, als der preußische König die Kaiserkrone ablehnte [W12]. Jacob Grimm saß als parteiloser Abgeordneter für Mülheim an der Ruhr in der Versammlung und legte sein Mandat im Oktober nieder [W4].
+
+Jacob zog sich danach aus dem politischen Leben zurück [W4]. Seit 1841 lebten beide Brüder in Berlin, wohin die Preußische Akademie der Wissenschaften sie berufen hatte, und arbeiteten am größten Werk ihres Lebens, dem „Deutschen Wörterbuch“ [W4] [W5]. Der erste Band erschien 1854, Jacob bearbeitete die Buchstaben A, B, C und F bis zum Wort „Frucht“ [W4]. 1857 erschien die siebte und letzte Ausgabe der Kinder- und Hausmärchen, die die Brüder selbst betreuten, bei Dieterich in Göttingen [W20]. Wilhelm Grimm starb am 16. Dezember 1859 in Berlin an einer Blutvergiftung [W5]. Jacob arbeitete allein weiter, 1860 und 1862 gab er den zweiten und dritten Band des Wörterbuchs heraus. Am 20. September 1863 starb er in Berlin an den Folgen eines Schlaganfalls [W4].
 
 ### Hunger, Teuerung und viele Währungen
 

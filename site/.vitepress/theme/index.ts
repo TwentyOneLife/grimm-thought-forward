@@ -12,6 +12,7 @@ import TaleQuestions from './TaleQuestions.vue'
 import TextHistory from './TextHistory.vue'
 import StoryReader from './StoryReader.vue'
 import VoiceSampler from './VoiceSampler.vue'
+import WorldTimeline from './WorldTimeline.vue'
 import { applyAge, initAge, setAge } from './age'
 import { LANGS, ROOT } from '../../../tools/config.mjs'
 import './custom.css'
@@ -54,6 +55,7 @@ export default {
     app.component('TextHistory', TextHistory)
     app.component('StoryReader', StoryReader)
     app.component('VoiceSampler', VoiceSampler)
+    app.component('WorldTimeline', WorldTimeline)
     if (typeof window !== 'undefined') {
       // Apply the stored age after hydration and after every page change.
       // Language links (the switcher's <a hreflang>): point them at the translated page of a tale.

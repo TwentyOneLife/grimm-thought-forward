@@ -1,0 +1,59 @@
+# Interactive timeline and map on the page "The World of the Brothers Grimm" (component WorldTimeline).
+# Every event cites one or more references of data/welt/references.yaml (ref: "W4" or "W11 W15"). kind: leben (their lives), werk (tales and books),
+# politik (politics), not (hunger, money, everyday life). Places: approximate coordinates of the town centre.
+orte:
+  hanau: { lat: 50.13, lon: 8.92, de: Hanau, en: Hanau }
+  kassel: { lat: 51.32, lon: 9.49, de: Kassel, en: Kassel }
+  marburg: { lat: 50.81, lon: 8.77, de: Marburg, en: Marburg }
+  paris: { lat: 48.86, lon: 2.35, de: Paris, en: Paris }
+  wien: { lat: 48.21, lon: 16.37, de: Wien, en: Vienna }
+  weimar: { lat: 50.98, lon: 11.33, de: Weimar, en: Weimar }
+  goettingen: { lat: 51.54, lon: 9.93, de: Göttingen, en: Göttingen }
+  berlin: { lat: 52.52, lon: 13.40, de: Berlin, en: Berlin }
+  frankfurt: { lat: 50.11, lon: 8.68, de: Frankfurt am Main, en: Frankfurt am Main }
+  nuernberg: { lat: 49.45, lon: 11.08, de: Nürnberg, en: Nuremberg }
+  tambora: { lat: 48.0, lon: 15.6, de: "Europa (Jahr ohne Sommer)", en: "Europe (year without a summer)", ohnePunkt: true }
+# Where the brothers lived (both, unless noted), for the highlighted home on the map
+wohnorte:
+  - { ab: 1785, ort: hanau }
+  - { ab: 1798, ort: kassel }
+  - { ab: 1802, ort: marburg }
+  - { ab: 1806, ort: kassel }
+  - { ab: 1830, ort: goettingen }
+  - { ab: 1837, ort: kassel }
+  - { ab: 1841, ort: berlin }
+ereignisse:
+  - { jahr: 1785, ort: hanau, art: leben, ref: W4, de: "4. Januar: Jacob Grimm wird in Hanau geboren.", en: "4 January: Jacob Grimm is born in Hanau." }
+  - { jahr: 1786, ort: hanau, art: leben, ref: W5, de: "24. Februar: Wilhelm Grimm wird in Hanau geboren.", en: "24 February: Wilhelm Grimm is born in Hanau." }
+  - { jahr: 1798, ort: kassel, art: leben, ref: W4, de: "Beide besuchen das Lyceum Fridericianum in Kassel.", en: "Both attend the Lyceum Fridericianum in Kassel." }
+  - { jahr: 1802, ort: marburg, art: leben, ref: W4, de: "Studium der Rechte in Marburg, bei Friedrich Carl von Savigny.", en: "They study law in Marburg, under Friedrich Carl von Savigny." }
+  - { jahr: 1805, ort: paris, art: leben, ref: W4, de: "Jacob hilft Savigny in Paris und lernt dort die Arbeit mit alten Handschriften.", en: "Jacob helps Savigny in Paris and learns to work with old manuscripts." }
+  - { jahr: 1806, ort: wien, art: politik, ref: W2, de: "6. August: Kaiser Franz II. legt die Krone nieder, das Heilige Römische Reich endet.", en: "6 August: Emperor Francis II lays down the crown, the Holy Roman Empire ends." }
+  - { jahr: 1806, ort: kassel, art: werk, ref: W1, de: "In Kassel beginnen die Brüder, Märchen zu sammeln.", en: "In Kassel the brothers begin to collect fairy tales." }
+  - { jahr: 1807, ort: kassel, art: politik, ref: W3, de: "Kassel wird Hauptstadt des Königreichs Westphalen unter Napoleons Bruder Jérôme, mit französischen Münzen, Maßen und Gewichten.", en: "Kassel becomes capital of the Kingdom of Westphalia under Napoleon's brother Jérôme, with French coins, measures and weights." }
+  - { jahr: 1808, ort: kassel, art: leben, ref: W4, de: "Jacob leitet die Privatbibliothek König Jérômes auf Schloss Wilhelmshöhe.", en: "Jacob runs King Jérôme's private library at Wilhelmshöhe Palace." }
+  - { jahr: 1809, ort: weimar, art: leben, ref: W5, de: "Wilhelm trifft auf der Rückreise von einer Kur Goethe in Weimar.", en: "On his way back from a cure, Wilhelm meets Goethe in Weimar." }
+  - { jahr: 1812, ort: kassel, art: werk, ref: W4, de: "Kurz vor Weihnachten erscheint der erste Band der Kinder- und Hausmärchen, 900 Exemplare.", en: "Just before Christmas the first volume of the Kinder- und Hausmärchen appears, 900 copies." }
+  - { jahr: 1813, ort: kassel, art: politik, ref: W1, de: "Das Königreich Westphalen bricht zusammen, der Kurfürst kehrt zurück.", en: "The Kingdom of Westphalia collapses, the Elector returns." }
+  - { jahr: 1814, ort: wien, art: politik, ref: W4, de: "Jacob reist mit der hessischen Delegation zum Wiener Kongress.", en: "Jacob travels with the Hessian delegation to the Congress of Vienna." }
+  - { jahr: 1815, ort: frankfurt, art: politik, ref: W9, de: "Der Deutsche Bund entsteht, 35 Fürstentümer und vier Freie Städte.", en: "The German Confederation is founded, 35 principalities and four free cities." }
+  - { jahr: 1815, ort: kassel, art: werk, ref: W4, de: "Der zweite Band der Kinder- und Hausmärchen erscheint, 1.100 Exemplare.", en: "The second volume of the Kinder- und Hausmärchen appears, 1,100 copies." }
+  - { jahr: 1816, ort: tambora, art: not, ref: W13, de: "Das Jahr ohne Sommer: Ernten fallen aus, Getreide wird teuer.", en: "The year without a summer: harvests fail, grain becomes expensive." }
+  - { jahr: 1817, ort: tambora, art: not, ref: W14, de: "Hungersnot, die Lebensmittelpreise erreichen im Mai und Juni ihren Höchststand.", en: "Famine, food prices peak in May and June." }
+  - { jahr: 1819, ort: kassel, art: werk, ref: W5, de: "Zweite Auflage der Märchen, Wilhelm betreut die Sammlung von nun an allein.", en: "Second edition of the tales; from now on Wilhelm edits the collection alone." }
+  - { jahr: 1825, ort: kassel, art: werk, ref: W6 W5, de: "Die illustrierte Kleine Ausgabe macht die Märchen weltberühmt. Wilhelm heiratet Dorothea Wild.", en: "The illustrated Small Edition makes the tales world famous. Wilhelm marries Dorothea Wild." }
+  - { jahr: 1830, ort: goettingen, art: leben, ref: W5, de: "Die Brüder gehen an die Universität Göttingen.", en: "The brothers move to the University of Göttingen." }
+  - { jahr: 1834, ort: kassel, art: not, ref: W18, de: "1. Januar: Der Deutsche Zollverein tritt in Kraft, Kurhessen gehört zu den Gründern.", en: "1 January: the German Customs Union comes into force, with Hesse-Kassel among its founders." }
+  - { jahr: 1835, ort: nuernberg, art: not, ref: W19, de: "7. Dezember: die erste deutsche Eisenbahn fährt von Nürnberg nach Fürth.", en: "7 December: the first German railway runs from Nuremberg to Fürth." }
+  - { jahr: 1837, ort: goettingen, art: politik, ref: W10, de: "Die Göttinger Sieben protestieren gegen die Aufhebung der Verfassung, die Brüder werden entlassen, Jacob des Landes verwiesen.", en: "The Göttingen Seven protest against the repeal of the constitution; the brothers are dismissed and Jacob is expelled." }
+  - { jahr: 1838, ort: kassel, art: werk, ref: W4, de: "In Kassel beginnen die Arbeiten am Deutschen Wörterbuch.", en: "In Kassel work begins on the German dictionary." }
+  - { jahr: 1841, ort: berlin, art: leben, ref: W5, de: "Umzug nach Berlin, beide werden Mitglieder der Preußischen Akademie der Wissenschaften.", en: "Move to Berlin; both become members of the Prussian Academy of Sciences." }
+  - { jahr: 1846, ort: berlin, art: not, ref: W11, de: "Missernten und Kartoffelfäule, Roggen und Kartoffeln werden für viele unbezahlbar.", en: "Failed harvests and potato blight; rye and potatoes become unaffordable for many." }
+  - { jahr: 1847, ort: berlin, art: not, ref: W11 W15, de: "Hungerunruhen, in Berlin werden rund 30 Bäckereien geplündert. Rund 80.000 Menschen wandern aus.", en: "Hunger riots; in Berlin about 30 bakeries are looted. About 80,000 people emigrate." }
+  - { jahr: 1848, ort: frankfurt, art: politik, ref: W12, de: "18. Mai: Die Nationalversammlung tritt in der Paulskirche zusammen, Jacob ist Abgeordneter.", en: "18 May: the National Assembly meets in St Paul's Church; Jacob is a member." }
+  - { jahr: 1849, ort: frankfurt, art: politik, ref: W12, de: "Die Reichsverfassung scheitert, der preußische König lehnt die Kaiserkrone ab.", en: "The imperial constitution fails when the Prussian king rejects the imperial crown." }
+  - { jahr: 1854, ort: berlin, art: werk, ref: W4, de: "Der erste Band des Deutschen Wörterbuchs erscheint.", en: "The first volume of the German dictionary appears." }
+  - { jahr: 1857, ort: goettingen, art: werk, ref: W20, de: "Siebte und letzte Ausgabe der Märchen, die die Brüder selbst betreuen, bei Dieterich in Göttingen.", en: "Seventh and last edition of the tales edited by the brothers, published by Dieterich in Göttingen." }
+  - { jahr: 1859, ort: berlin, art: leben, ref: W5, de: "16. Dezember: Wilhelm Grimm stirbt in Berlin.", en: "16 December: Wilhelm Grimm dies in Berlin." }
+  - { jahr: 1860, ort: berlin, art: werk, ref: W4, de: "Jacob gibt den zweiten Band des Wörterbuchs heraus, 1862 den dritten.", en: "Jacob publishes the second volume of the dictionary, in 1862 the third." }
+  - { jahr: 1863, ort: berlin, art: leben, ref: W4, de: "20. September: Jacob Grimm stirbt in Berlin.", en: "20 September: Jacob Grimm dies in Berlin." }

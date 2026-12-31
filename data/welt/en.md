@@ -1,6 +1,6 @@
 The Brothers Grimm collected and reworked their tales between 1806 and 1857, in a Germany of collapsing empires, French occupation, dozens of small states with their own coins, years of hunger and finally revolution. What that world looked like, and what bread, money and borders meant to ordinary families, is told once for all tales on its own page.
 
-### From Napoleon to Revolution
+### From Napoleon to the Brothers' Deaths
 
 When Jacob and Wilhelm Grimm began collecting fairy tales in Kassel around 1806, the order they had grown up in was falling apart [W1]. On 6 August 1806, Emperor Francis II laid down the crown of the Holy Roman Empire after powerful imperial princes had allied themselves with Napoleon [W2]. In the same year French troops drove out the Elector of Hesse, and in 1807 Kassel became the capital of the new Kingdom of Westphalia under Napoleon's brother Jérôme [W1]. Its constitution of 1807 promised equality before the law, abolished serfdom and introduced French coinage, weights and measures [W3]. From 1808 to 1813 Jacob Grimm ran the king's private library [W4]. In 1813 the kingdom collapsed and the Elector returned [W1].
 
@@ -11,6 +11,8 @@ After Napoleon's defeat, the Congress of Vienna reorganised Germany. The Federal
 In 1837 politics reached the brothers themselves. King Ernest Augustus repealed the Hanoverian constitution on 1 November. Seven professors at Göttingen protested, Jacob and Wilhelm Grimm among them. On 14 December 1837 all seven were dismissed, and Jacob was expelled from the country [W10]. Jacob went back to Kassel, and in 1841 both brothers moved to Berlin [W4] [W5].
 
 The *Vormärz* years ended in revolution [W9] [W11]. On 18 May 1848 the National Assembly met in St Paul's Church in Frankfurt. It passed basic rights in December 1848 and an imperial constitution in March 1849, which failed when the King of Prussia refused the imperial crown [W12]. Jacob Grimm sat in the assembly as an independent member for Mülheim an der Ruhr and gave up his seat in October [W4].
+
+Afterwards Jacob withdrew from political life [W4]. Since 1841 both brothers had lived in Berlin, where the Prussian Academy of Sciences had called them, and worked on the largest work of their lives, the *Deutsches Wörterbuch*, the German dictionary [W4] [W5]. The first volume appeared in 1854; Jacob wrote the letters A, B, C and F up to the word "Frucht", fruit [W4]. In 1857 the seventh and last edition of the *Kinder- und Hausmärchen* that the brothers edited themselves was published by Dieterich in Göttingen [W20]. Wilhelm Grimm died in Berlin on 16 December 1859 of blood poisoning [W5]. Jacob worked on alone and published the second and third volumes of the dictionary in 1860 and 1862. He died in Berlin on 20 September 1863 after a stroke [W4].
 
 ### Hunger, Rising Prices and Many Currencies
 
