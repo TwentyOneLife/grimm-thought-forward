@@ -4,6 +4,17 @@ import families from './data/families.json' with { type: 'json' }
 import concepts from './data/concepts.json' with { type: 'json' }
 import tales from './data/tales.json' with { type: 'json' }
 import ui from './data/ui.json' with { type: 'json' }
+import { conceptPaths, pagePaths, talePaths } from './lib/render.mjs'
+
+// Local search reads each page's source file. Tale, concept and shared pages are generated ([slug].md + paths), so
+// their file is empty for the search; hand it the generated Markdown instead (search option _render below).
+const generated = new Map<string, string>()
+for (const lang of LANGS) {
+  const p = lang === ROOT ? '' : `${lang}/`
+  for (const r of talePaths(lang)) generated.set(`${p}tales/${r.params.slug}.md`.normalize('NFC'), r.content)
+  for (const r of conceptPaths(lang)) generated.set(`${p}concepts/${r.params.slug}.md`.normalize('NFC'), r.content)
+  for (const r of pagePaths(lang)) generated.set(`${p}${r.params.page}.md`.normalize('NFC'), r.content)
+}
 
 export { BASE, SITE } // public address from tools/config.mjs, for canonical, hreflang, Open Graph and sitemap
 
@@ -169,7 +180,18 @@ export default defineConfig({
     return head
   },
   themeConfig: {
-    search: { provider: 'local', options: { locales: searchLocales } },
+    search: {
+      provider: 'local',
+      options: {
+        locales: searchLocales,
+        async _render(src: string, env: any, md: any) {
+          const content = src.trim() || generated.get(String(env.relativePath).normalize('NFC')) || ''
+          if (!content) return ''
+          const html = await md.renderAsync(content, env)
+          return env.frontmatter?.search === false ? '' : html
+        },
+      },
+    },
     socialLinks: [{ icon: 'github', link: REPO_URL }],
   },
 })

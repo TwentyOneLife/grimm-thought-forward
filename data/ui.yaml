@@ -98,26 +98,26 @@ de:
   matrixCarries: trägt
   taleIntro: Worum es geht
   taleChildren: Kinderfassung
-  taleChildrenNote: Zum Vorlesen, mit großer Schrift und vielen Bildern. Die Bilder sind vorläufige Skizzen.
-  taleGuide: Erklärt für Kinder, und für alle, die vorlesen
-  taleOriginal: Originalfassung von 1857
+  taleChildrenNote: Zum Vorlesen, mit großer Schrift und einem Bild für jede Doppelseite des Buches.
+  taleGuide: Für Kinder erklärt
+  taleOriginal: Das Original von 1857
   taleOriginalNote: Der vollständige Text der Brüder Grimm, mit allen grausamen Stellen. Für Ältere und Erwachsene.
-  taleInterpretation: Deutung für Erwachsene
+  taleInterpretation: Deutung
   taleSources: Quellen und Auswahl
   taleChanges: Was wir in der Kinderfassung geändert haben
-  taleBook: Das Bilderbuch
-  taleBookText: Diese Kinderfassung ist der Text eines Bilderbuchs mit 36 Seiten (21,6 × 21,6 cm). Das Buch führt mit einem QR-Code auf diese Seite zurück.
+  taleBook: Das Buch
+  taleBookText: "Diese Kinderfassung gibt es auch als Bilderbuch, als Wendebuch: von vorn für Kinder, von hinten das Original und die Deutung für die Großen. Ein QR-Code im Buch führt auf diese Seite zurück."
   seriesNo: Band {n}
   khmNote: KHM ist die übliche Nummer in den Kinder- und Hausmärchen der Brüder Grimm, Ausgabe 1857.
   fitKids: 3 bis 11
   fitAll: alle Alter
   fitAdults: ab 12
   forGrownups: Für Ältere und Erwachsene
-  forGrownupsNote: Originaltext mit allen grausamen Stellen, Textgeschichte, Deutung und Quellen.
+  forGrownupsNote: Das Original mit allen grausamen Stellen, die Deutung, die Zeit der Grimms, wie sich das Märchen verändert hat, und alle Quellen.
   howToTitle: So nutzen Sie diese Seite
-  howToKlein: Sie haben 3 bis 6 gewählt. Lesen Sie zuerst die **Kinderfassung** gemeinsam, oder drücken Sie **Lies mir vor** und hören Sie zusammen zu. Im **Bilderbuch im Vollbild** füllt jedes Bild den Bildschirm. Danach öffnen Sie die **Fragen zum Gespräch**, zu jeder Frage gibt es unsere Antwort und ein Beispiel, wie das Gespräch laufen kann. Wenn Sie die Geschichte in einfachen Worten erklären möchten, hilft **Erklärt für Kinder**. Alles für Erwachsene ist grau und bleibt zu.
-  howToKind: Du bist zwischen 7 und 11? Lies die **Kinderfassung** selbst, oder drück **Lies mir vor**. Mit **Bilderbuch im Vollbild** wird jedes Bild groß. Danach warten die **Fragen zum Gespräch**, am besten mit jemandem, der mitredet. Unter jeder Frage steht unsere Antwort, aber denk erst selbst nach. Wer vorliest, findet Hilfe unter **Erklärt für Kinder**. Die Teile für Erwachsene sind grau und bleiben zu.
-  howToGross: Für Ältere und Erwachsene. Der **Originaltext von 1857** ist vollständig, mit allen grausamen Stellen und den alten Bildern. Die **Textgeschichte** zeigt, wie sich das Märchen von 1812 bis 1857 verändert hat, die **Deutung** liest es als Geschichte über Geld und Selbstvertrauen, und unter **Quellen und Auswahl** steht, woher die Texte kommen. Wenn Sie einem Kind vorlesen, wählen Sie oben das Alter des Kindes.
+  howToKlein: Sie haben 3 bis 6 gewählt. Lesen Sie die **Kinderfassung** gemeinsam, oder drücken Sie **Lies mir vor** und hören Sie zusammen zu. Im **Bilderbuch im Vollbild** füllt jedes Bild den Bildschirm. Danach passen die **Fragen zum Gespräch** für dieses Alter. Mehr zeigt die Seite, wenn Sie oben ein höheres Alter wählen.
+  howToKind: Du bist zwischen 7 und 11? Lies die **Kinderfassung** selbst, oder drück **Lies mir vor**. Mit **Bilderbuch im Vollbild** wird jedes Bild groß. **Für Kinder erklärt** sagt in einfachen Worten, worum es geht, und die **Fragen zum Gespräch** besprichst du am besten mit jemandem, der mitredet. Denk erst selbst nach, bevor du die Antwort liest.
+  howToGross: "Sie sehen alles. Oben die Kinderfassung und die Fragen für jedes Alter, darunter der Teil **für Ältere und Erwachsene**: das **Original von 1857** mit allen grausamen Stellen und den alten Bildern, die **Deutung**, **das Märchen in seiner Zeit**, **wie sich das Märchen verändert hat** und alle **Quellen**. Wenn Sie einem Kind vorlesen, wählen Sie oben sein Alter, dann zeigt die Seite nur, was dazu passt."
   readMe: Lies mir vor
   readPause: Pause
   readContinue: Weiterlesen
@@ -138,9 +138,18 @@ de:
   qNext: Weiterfragen
   voicesLink: Stimmen vergleichen
   schemaGenre: Märchen
-  taleParents: Für Eltern, so arbeiten Sie mit diesem Märchen
-  taleWorld: Die Welt, in der das Märchen entstand
+  taleParents: Für Eltern
+  taleWorld: Das Märchen in seiner Zeit
   taleReferences: Referenzen
+  colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
+  colouringDownload: Malbild zum Ausdrucken (PDF)
+  showAll: Alles zeigen (ab 12)
+  moreForGrownups: "Für Ältere und Erwachsene gibt es hier noch mehr: das Original, die Deutung, die Zeit der Grimms und alle Quellen."
+  worldTales: Märchen mit eigenem Kapitel zu ihrer Zeit
+  worldMore: "Mehr dazu: Die Welt der Brüder Grimm"
+  worldDescription: "Kriege, Kleinstaaten mit eigenen Münzen, Hungerjahre und Revolution: die Zeit, in der die Brüder Grimm ihre Märchen sammelten, von 1806 bis 1857, mit geprüften Quellen."
+  worldTitle: Die Welt der Brüder Grimm
+  aboutTitle: Über dieses Märchen und diese Seite
   referencesNote: Alle Adressen am {date} aufgerufen und auf echten Inhalt geprüft.
   voicesLang_de: Deutsche Stimmen
   voicesLang_en: Englische Stimmen
@@ -264,26 +273,26 @@ en:
   matrixCarries: carries
   taleIntro: What it is about
   taleChildren: Children's version
-  taleChildrenNote: For reading aloud, with large type and many pictures. The pictures are provisional sketches.
-  taleGuide: Explained for children, and for everyone who reads aloud
-  taleOriginal: Original version, 1884 translation
+  taleChildrenNote: For reading aloud, with large type and one picture for every double page of the book.
+  taleGuide: Explained for children
+  taleOriginal: The original, in the 1884 translation
   taleOriginalNote: The complete text as the Brothers Grimm wrote it, in Margaret Hunt's translation, with all the cruel parts. For older readers and adults.
-  taleInterpretation: Interpretation for adults
+  taleInterpretation: Interpretation
   taleSources: Sources and choices
   taleChanges: What we changed in the children's version
-  taleBook: The picture book
-  taleBookText: This children's version is the text of a 36-page picture book (21.6 × 21.6 cm), first in German. The book links back to this page with a QR code.
+  taleBook: The book
+  taleBookText: "This children's version is also a picture book, a flip book: from the front for children, from the back the original and the interpretation for grown-ups. A QR code in the book leads back to this page."
   seriesNo: Book {n}
   khmNote: KHM is the standard number in the Grimms' Children's and Household Tales, 1857 edition.
   fitKids: 3 to 11
   fitAll: all ages
   fitAdults: 12+
   forGrownups: For older readers and adults
-  forGrownupsNote: The original text with all its cruelty, how the tale changed, the interpretation and the sources.
+  forGrownupsNote: "The original with all its cruel parts, the interpretation, the Grimms' time, how the tale changed, and all sources."
   howToTitle: How to use this page
-  howToKlein: You chose 3 to 6. Read the **children's version** together first, or press **Read me** and listen together. **Picture book, full screen** fills the screen with each picture. Then open **Questions to talk about**, each question comes with our answer and an example of how the talk can go. If you want to explain the story in simple words, **Explained for children** helps. Everything for adults is grey and stays closed.
-  howToKind: Are you between 7 and 11? Read the **children's version** yourself, or press **Read me**. **Picture book, full screen** makes every picture big. Then the **Questions to talk about** are waiting, best with someone who joins in. Our answer is under each question, but think for yourself first. Whoever reads aloud finds help under **Explained for children**. The parts for adults are grey and stay closed.
-  howToGross: For older readers and adults. The **original version** is complete, with all its cruelty and the old pictures. **How the tale changed** shows how it developed from 1812 to 1857, the **interpretation** reads it as a story about money and self-reliance, and **Sources and choices** explains where the texts come from. If you are reading to a child, choose the child's age at the top.
+  howToKlein: "You chose 3 to 6. Read the **children's version** together, or press **Read me** and listen together. **Picture book, full screen** fills the screen with each picture. Then the **Questions to talk about** for this age are waiting. Choose an older age at the top to see more."
+  howToKind: "Are you between 7 and 11? Read the **children's version** yourself, or press **Read me**. **Picture book, full screen** makes every picture big. **Explained for children** says in simple words what the story is about, and the **Questions to talk about** are best with someone who joins in. Think for yourself before you read our answer."
+  howToGross: "You see everything. At the top the children's version and the questions for every age, below them the part **for older readers and adults**: **the original** with all its cruel parts and the old pictures, the **interpretation**, **the tale in its time**, **how the tale changed** and all **sources**. If you are reading to a child, choose the child's age at the top and the page shows only what fits."
   readMe: Read me
   readPause: Pause
   readContinue: Continue
@@ -304,9 +313,18 @@ en:
   qNext: Ask next
   voicesLink: Compare voices
   schemaGenre: Fairy tale
-  taleParents: For parents, how to work with this tale
-  taleWorld: The world in which the tale was written
+  taleParents: For parents
+  taleWorld: The tale in its time
   taleReferences: References
+  colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
+  colouringDownload: Colouring page to print (PDF)
+  showAll: Show everything (12+)
+  moreForGrownups: "There is more here for older readers and adults: the original, the interpretation, the Grimms' time and all sources."
+  worldTales: Tales with their own chapter on their time
+  worldMore: "Read more: The World of the Brothers Grimm"
+  worldDescription: "Wars, small states with their own coins, years of hunger and revolution: the time in which the Brothers Grimm collected their tales, from 1806 to 1857, with checked sources."
+  worldTitle: The World of the Brothers Grimm
+  aboutTitle: About this tale and this page
   referencesNote: All addresses accessed on {date} and checked for real content.
   voicesLang_de: German voices
   voicesLang_en: English voices

@@ -12,7 +12,7 @@ import TaleQuestions from './TaleQuestions.vue'
 import TextHistory from './TextHistory.vue'
 import StoryReader from './StoryReader.vue'
 import VoiceSampler from './VoiceSampler.vue'
-import { applyAge, initAge } from './age'
+import { applyAge, initAge, setAge } from './age'
 import { LANGS, ROOT } from '../../../tools/config.mjs'
 import './custom.css'
 import './reader.css'
@@ -58,18 +58,32 @@ export default {
       // Apply the stored age after hydration and after every page change.
       // Language links (the switcher's <a hreflang>): point them at the translated page of a tale.
       // Jumping to an anchor inside closed sections (for example a reference entry): open them first.
+      // A target hidden for the chosen age (search result, reference link, outline) switches the page to 12+ first.
       const openTarget = (hash = location.hash) => {
         const id = decodeURIComponent(hash.replace(/^#/, ''))
         const el = id ? document.getElementById(id) : null
         if (!el) return
+        const fit = el.closest('[data-fit]')?.getAttribute('data-fit')
+        if (fit && !fit.split(/\s+/).includes(document.documentElement.dataset.age || '')) setAge('gross')
         for (let d = el.closest('details'); d; d = d.parentElement?.closest('details') ?? null) d.open = true
         requestAnimationFrame(() => el.scrollIntoView({ block: 'center', behavior: 'smooth' }))
       }
       window.addEventListener('hashchange', () => openTarget())
       document.addEventListener('click', (e) => {
         const a = (e.target as Element)?.closest?.('a[href^="#"]') as HTMLAnchorElement | null
-        if (a) setTimeout(() => openTarget(a.getAttribute('href') || ''), 0)
+        if (!a) return
+        // "Show everything (12+)": switch the age, then go to the part for older readers
+        const set = a.getAttribute('data-set-age')
+        if (set === 'klein' || set === 'kind' || set === 'gross') setAge(set)
+        setTimeout(() => openTarget(a.getAttribute('href') || ''), 0)
       })
+      // Printing: open every section that is visible for the chosen age, close them again afterwards
+      let opened: HTMLDetailsElement[] = []
+      window.addEventListener('beforeprint', () => {
+        opened = [...document.querySelectorAll<HTMLDetailsElement>('.sg-tale details:not([open]), .sg-world details:not([open])')]
+        opened.forEach((d) => { d.open = true })
+      })
+      window.addEventListener('afterprint', () => { opened.forEach((d) => { d.open = false }); opened = [] })
       const fixLangLinks = () => {
         const route = router.route as any
         document.querySelectorAll<HTMLAnchorElement>('a[hreflang]').forEach((a) => {

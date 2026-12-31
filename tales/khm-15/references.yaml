@@ -1,250 +1,157 @@
-# Quellen für das Kapitel zur Zeitgeschichte (de/zeitgeschichte.md, en/history.md).
-# Die Nummern entsprechen den Verweisen [n] in beiden Texten. Jede URL wurde am angegebenen Tag aufgerufen und geprüft.
+# Quellen für den märchenbezogenen Teil des Kapitels zur Zeitgeschichte (de/zeitgeschichte.md, en/history.md).
+# Die Nummern entsprechen den Verweisen [n] in beiden Texten; die allgemeinen Quellen zur Zeit der Grimms stehen in data/welt/references.yaml ([W1] ...).
+# Jede URL wurde am angegebenen Tag aufgerufen und geprüft.
 - nr: 1
-  autor: "Deutsches Historisches Museum"
-  titel: "Heiliges Römisches Reich Deutscher Nation 962 bis 1806, Das Ende"
-  url: "https://www.dhm.de/archiv/ausstellungen/heiliges-roemisches-reich/das_ende.html"
-  abgerufen: "2026-12-30"
-  belegt: "Franz II. legte am 6. August 1806 die Kaiserkrone nieder, nachdem sich einflussreiche Reichsfürsten mit Napoleon verbündet hatten."
-  supports: "Francis II laid down the imperial crown on 6 August 1806 after powerful imperial princes had allied with Napoleon."
+  autor: Deutsches Historisches Museum, LeMO
+  titel: Wilhelm Grimm 1786 bis 1859
+  url: https://www.dhm.de/lemo/biografie/wilhelm-grimm
+  abgerufen: 2026-12-30
+  belegt: Der erste Band der Kinder- und Hausmärchen erschien 1812 in 900 Exemplaren, ab 1819 war Wilhelm allein für die Sammlung verantwortlich, 1841 zog er nach Berlin.
+  supports: The first volume of the Kinder- und Hausmärchen appeared in 1812 in 900 copies, from 1819 Wilhelm alone was responsible for the collection, and he moved to Berlin in 1841.
 - nr: 2
-  autor: "German History in Documents and Images (Deutsches Historisches Institut Washington)"
-  titel: "Konstitution des Königreichs Westfalen, proklamiert von Napoleon Bonaparte zu Fontainebleau (15. November 1807)"
-  url: "https://germanhistorydocs.org/de/das-heilige-roemische-reich-1648-1815/konstitution-des-koenigreichs-westfalen-proklamiert-von-napoleon-bonaparte-zu-fontainebleau-15-november-1807"
-  abgerufen: "2026-12-30"
-  belegt: "Die westphälische Verfassung von 1807 sah Gleichheit vor dem Gesetz vor, hob die Leibeigenschaft auf und führte französische Münzen, Maße und Gewichte ein (Art. 10, 13, 17)."
-  supports: "The Westphalian constitution of 1807 provided for equality before the law, abolished serfdom and introduced French coinage, weights and measures (Art. 10, 13, 17)."
-- nr: 3
-  autor: "GRIMMWELT Kassel"
-  titel: "Grimms Cassel"
-  url: "https://www.grimmwelt.de/en/journal/grimms-cassel"
-  abgerufen: "2026-12-30"
-  belegt: "Sammelbeginn um 1806 in Kassel, Vertreibung des Kurfürsten 1806, Kassel als Hauptstadt des Königreichs Westphalen ab etwa 1807, Ende 1813, 17 Auflagen der Märchen zu Lebzeiten der Brüder."
-  supports: "Collecting began around 1806 in Kassel, the Elector was driven out in 1806, Kassel became capital of the Kingdom of Westphalia around 1807, which ended in 1813, and the tales saw 17 editions in the brothers' lifetime."
-- nr: 4
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Jacob Grimm 1785 bis 1863"
-  url: "https://www.dhm.de/lemo/biografie/jacob-grimm"
-  abgerufen: "2026-12-30"
-  belegt: "Jacob Grimm leitete 1808 bis 1813 die Privatbibliothek König Jérômes, wurde 1837 entlassen und des Landes verwiesen, kehrte nach Kassel zurück, lebte ab 1841 in Berlin und saß 1848 parteilos für Mülheim an der Ruhr in der Nationalversammlung, bis er im Oktober sein Mandat niederlegte."
-  supports: "Jacob Grimm ran King Jérôme's private library from 1808 to 1813, was dismissed and expelled in 1837, returned to Kassel, lived in Berlin from 1841 and sat in the 1848 National Assembly as an independent for Mülheim an der Ruhr until he resigned in October."
-- nr: 5
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Wilhelm Grimm 1786 bis 1859"
-  url: "https://www.dhm.de/lemo/biografie/wilhelm-grimm"
-  abgerufen: "2026-12-30"
-  belegt: "Der erste Band der Kinder- und Hausmärchen erschien 1812 in 900 Exemplaren, ab 1819 war Wilhelm allein für die Sammlung verantwortlich, 1841 zog er nach Berlin."
-  supports: "The first volume of the Kinder- und Hausmärchen appeared in 1812 in 900 copies, from 1819 Wilhelm alone was responsible for the collection, and he moved to Berlin in 1841."
-- nr: 6
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Der Deutsche Bund"
-  url: "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/der-deutsche-bund"
-  abgerufen: "2026-12-30"
-  belegt: "Die Bundesakte vom 8. Juni 1815 schuf den Deutschen Bund aus 35 Fürstentümern und vier Freien Städten, der unter Österreichs Führung zum Vollzugsorgan der Restauration wurde; die Seite gehört zum LeMO-Kapitel „Vormärz und Revolution“."
-  supports: "The Federal Act of 8 June 1815 created the German Confederation of 35 principalities and four free cities, which under Austrian leadership became an instrument of the Restoration; the page belongs to the LeMO chapter on the Vormärz and the revolution."
-- nr: 7
-  autor: "Georg-August-Universität Göttingen"
-  titel: "Die Göttinger Sieben"
-  url: "https://www.uni-goettingen.de/de/die+goettinger+sieben/30770.html"
-  abgerufen: "2026-12-30"
-  belegt: "Nach der Aufhebung des Staatsgrundgesetzes am 1. November 1837 protestierten sieben Professoren, darunter Jacob und Wilhelm Grimm, wurden am 14. Dezember 1837 entlassen, Jacob Grimm wurde des Landes verwiesen."
-  supports: "After the constitution was repealed on 1 November 1837, seven professors including Jacob and Wilhelm Grimm protested and were dismissed on 14 December 1837, and Jacob Grimm was expelled from the country."
-- nr: 8
-  autor: "Deutscher Bundestag"
-  titel: "Parlamentarismus: 1848"
-  url: "https://www.bundestag.de/parlament/geschichte/parlamentarismus/1848"
-  abgerufen: "2026-12-30"
-  belegt: "Die Nationalversammlung trat am 18. Mai 1848 in der Paulskirche zusammen, beschloss am 21. Dezember 1848 die Grundrechte und am 27. März 1849 die Reichsverfassung, die scheiterte, als Friedrich Wilhelm IV. die Kaiserkrone ablehnte."
-  supports: "The National Assembly met in St Paul's Church on 18 May 1848, passed basic rights on 21 December 1848 and the imperial constitution on 27 March 1849, which failed when Frederick William IV refused the imperial crown."
-- nr: 9
-  autor: "Deutsches Historisches Museum, Blog"
+  autor: Deutsches Historisches Museum, Blog
   titel: "Das Jahr ohne Sommer: Wie Europa im Klimachaos versank"
-  url: "https://www.dhm.de/blog/2016/12/05/das-jahr-ohne-sommer"
-  abgerufen: "2026-12-30"
-  belegt: "Ausbruch des Tambora im April 1815, Aerosole absorbierten 1816 Sonnenlicht, Schnee auf der Schwäbischen Alb im Juli, Missernte und stark steigende Getreidepreise, in Württemberg 1816/17 mehr Tote als Geburten, Auswanderung nach Russland und Amerika."
-  supports: "Tambora erupted in April 1815, aerosols absorbed sunlight in 1816, snow fell on the Swabian Jura in July, harvests failed and grain prices rose sharply, Württemberg had more deaths than births in 1816/17, and many emigrated to Russia and America."
+  url: https://www.dhm.de/blog/2016/12/05/das-jahr-ohne-sommer
+  abgerufen: 2026-12-30
+  belegt: Ausbruch des Tambora im April 1815, Aerosole absorbierten 1816 Sonnenlicht, Schnee auf der Schwäbischen Alb im Juli, Missernte und stark steigende Getreidepreise, in Württemberg 1816/17 mehr Tote als Geburten, Auswanderung nach Russland und Amerika.
+  supports: Tambora erupted in April 1815, aerosols absorbed sunlight in 1816, snow fell on the Swabian Jura in July, harvests failed and grain prices rose sharply, Württemberg had more deaths than births in 1816/17, and many emigrated to Russia and America.
+- nr: 3
+  autor: Deutsches Historisches Museum, LeMO
+  titel: Die Hungersnot 1816/17
+  url: https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/alltagsleben/die-hungersnot-1816/17
+  abgerufen: 2026-12-30
+  belegt: Die Lebensmittelpreise erreichten im Mai und Juni 1817 ihren Höhepunkt, Kurhessen verhängte im Juli 1816 eine Fruchtsperre, die den Getreidehandel auf kleinste Mengen beschränkte, die Sterblichkeit stieg.
+  supports: Food prices peaked in May and June 1817, the Electorate of Hesse imposed a grain blockade in July 1816 that limited the grain trade to very small quantities, and mortality rose.
+- nr: 4
+  autor: Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 1. Auflage
+  titel: Hänsel und Gretel (1812)
+  url: https://de.wikisource.org/wiki/H%C3%A4nsel_und_Gretel_(1812)
+  abgerufen: 2026-12-30
+  belegt: Hänsel und Gretel ist Nr. 15; der Text von 1812 spricht von „Noth“, nennt die Frau „Mutter“ und vergleicht die Kiesel mit „neugeschlagenen Batzen“.
+  supports: Hansel and Gretel is no. 15; the 1812 text speaks of “Noth”, need, calls the woman “Mutter”, mother, and compares the pebbles to newly minted Batzen.
+- nr: 5
+  autor: Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 4. Auflage
+  titel: Hänsel und Grethel (1840)
+  url: https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1840)
+  abgerufen: 2026-12-30
+  belegt: Der Text von 1840 nennt die Frau „Stiefmutter“, spricht weiter von „Noth“ und enthält das Wort „Theuerung“ nicht.
+  supports: The 1840 text calls the woman “Stiefmutter”, stepmother, still speaks of “Noth” and does not contain the word “Theuerung”.
+- nr: 6
+  autor: Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 5. Auflage
+  titel: Hänsel und Grethel (1843)
+  url: https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1843)
+  abgerufen: 2026-12-30
+  belegt: Der Text von 1843 beginnt damit, dass „große Theuerung ins Land kam“.
+  supports: The 1843 text opens with “große Theuerung”, great dearth, coming into the land.
+- nr: 7
+  autor: Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, Band 3 (1856)
+  titel: Kinder- und Haus-Märchen Band 3 (1856), Anmerkungen
+  url: https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_3_(1856)/Anmerkungen
+  abgerufen: 2026-12-30
+  belegt: Die Anmerkung zu Nr. 15 lautet „Nach verschiedenen Erzählungen aus Hessen“ und nennt „Das Eierkuchenhäuschen“ in Stöbers elsässischem Volksbuch.
+  supports: The note on no. 15 reads “after various tellings from Hesse” and names “Das Eierkuchenhäuschen” in Stöber's Alsatian folk book.
+- nr: 8
+  autor: Wikipedia (Sekundärquelle, stützt sich auf Jack Zipes 2013 und Christine Goldberg 2008)
+  titel: Hansel and Gretel
+  url: https://en.wikipedia.org/wiki/Hansel_and_Gretel
+  abgerufen: 2026-12-30
+  belegt: Die Frau heißt ab der 4. Auflage (1840) Stiefmutter, und Wilhelm Grimm übernahm Wendungen aus August Stöbers elsässischer Fassung von 1842; eine Begründung der Grimms für die Stiefmutter nennt der Artikel nicht.
+  supports: The woman is called stepmother from the 4th edition (1840), and Wilhelm Grimm took phrases from August Stöber's Alsatian version of 1842; the article gives no reason stated by the Grimms for the stepmother.
+- nr: 9
+  autor: GRIMMWELT Kassel
+  titel: The Children's and Household Tales
+  url: https://www.grimmwelt.de/en/journal/the-childrens-and-household-tales
+  abgerufen: 2026-12-30
+  belegt: Die Erstausgabe erschien kurz vor Weihnachten 1812; die Sammlung war als volkskundliches Dokument und Erziehungsbuch für Kinder gedacht, die bebilderte Kleine Ausgabe von 1825 machte die Brüder weltberühmt.
+  supports: The first edition appeared just before Christmas 1812; the collection was intended as a folklore record and an educational children's book, and the illustrated Small Edition of 1825 made the brothers famous worldwide.
 - nr: 10
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Die Hungersnot 1816/17"
-  url: "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/alltagsleben/die-hungersnot-1816/17"
-  abgerufen: "2026-12-30"
-  belegt: "Die Lebensmittelpreise erreichten im Mai und Juni 1817 ihren Höhepunkt, Kurhessen verhängte im Juli 1816 eine Fruchtsperre, die den Getreidehandel auf kleinste Mengen beschränkte, die Sterblichkeit stieg."
-  supports: "Food prices peaked in May and June 1817, the Electorate of Hesse imposed a grain blockade in July 1816 that limited the grain trade to very small quantities, and mortality rose."
+  autor: Statistisches Bundesamt (Destatis)
+  titel: Pressemitteilung Nr. 069 vom 22. Februar 2023
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/02/PD23_069_611.html
+  abgerufen: 2026-12-30
+  belegt: Nach Umstellung auf das Basisjahr 2020 lag die Inflationsrate 2022 bei 6,9 % (zuvor 7,9 %), im Oktober und November 2022 bei 8,8 % (zuvor 10,4 % und 10,0 %).
+  supports: After rebasing to 2020, inflation was 6.9% in 2022 (previously 7.9%) and 8.8% in October and November 2022 (previously 10.4% and 10.0%).
 - nr: 11
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Pauperismus"
-  url: "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/alltagsleben/pauperismus"
-  abgerufen: "2026-12-30"
-  belegt: "Pauperismus als Massenarmut: Bevölkerungswachstum nach 1815 schneller als die Produktivität, steigende Preise und sinkende Löhne, besonders betroffene Regionen einschließlich Hessen, 80.000 Auswanderer allein 1847."
-  supports: "Pauperism as mass poverty: population growth after 1815 outpaced productivity, prices rose and wages fell, regions hit hardest included Hesse, and 80,000 people emigrated in 1847 alone."
+  autor: Statistisches Bundesamt (Destatis)
+  titel: Pressemitteilung Nr. 020 vom Januar 2024, Inflationsrate im Jahr 2023
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/01/PD24_020_611.html
+  abgerufen: 2026-12-30
+  belegt: Inflationsrate 2023 bei 5,9 % nach 6,9 % im Jahr 2022, Nahrungsmittel 2023 plus 12,4 % nach plus 13,4 % im Jahr 2022.
+  supports: Inflation was 5.9% in 2023 after 6.9% in 2022, and food prices rose 12.4% in 2023 after 13.4% in 2022.
 - nr: 12
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Die Krisenjahre 1846/47"
-  url: "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/alltagsleben/die-krisenjahre-1846/47"
-  abgerufen: "2026-12-30"
-  belegt: "Kartoffelfäule seit 1844, Missernten 1846 und 1847, Roggen und Kartoffeln für viele unbezahlbar, Hungerunruhen ab Frühjahr 1847, Plünderung von 30 Berliner Bäckereien am 21. und 22. April 1847, Nährboden der Revolution von 1848/49."
-  supports: "Potato blight from 1844, failed harvests in 1846 and 1847, rye and potatoes unaffordable for many, hunger riots from spring 1847, 30 Berlin bakeries looted on 21 and 22 April 1847, and a breeding ground for the revolution of 1848/49."
+  autor: Statistisches Bundesamt (Destatis)
+  titel: Pressemitteilung Nr. 019 vom 16. Januar 2026, Inflationsrate im Jahr 2025
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html
+  abgerufen: 2026-12-30
+  belegt: Die Verbraucherpreise stiegen 2025 im Jahresdurchschnitt um 2,2 %.
+  supports: Consumer prices rose by 2.2% on annual average in 2025.
 - nr: 13
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Die Währungsunion 1871"
-  url: "https://www.dhm.de/lemo/rueckblick/die-waehrungsunion-1871"
-  abgerufen: "2026-12-30"
-  belegt: "Um 1850 prägten 38 deutsche Staaten und Städte eigene Münzen, Münzverträge von 1837, 1838 und 1857 reduzierten dies auf sieben Münzsysteme mit 119 Münzsorten wie Taler, Gulden, Kreuzer und Groschen, die einheitliche Mark kam 1871."
-  supports: "Around 1850, 38 German states and cities minted their own coins, the coinage treaties of 1837, 1838 and 1857 reduced this to seven coin systems with 119 kinds of coin such as taler, gulden, kreuzer and groschen, and the single mark came in 1871."
+  autor: Statistisches Bundesamt (Destatis)
+  titel: Pressemitteilung Nr. 429 vom 10. Dezember 2026, Inflationsrate im November 2026
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html
+  abgerufen: 2026-12-30
+  belegt: Inflationsrate im November 2026 bei 2,6 %, Energie plus 9,6 %, Begründung mit der Preisentwicklung am Rohölmarkt seit Beginn des Iran-Kriegs.
+  supports: Inflation was 2.6% in November 2026 and energy up 9.6%, attributed to crude oil price developments since the start of the Iran war.
 - nr: 14
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Karte des Deutschen Zollvereins, 1836"
-  url: "https://www.dhm.de/lemo/bestand/objekt/karte-des-deutschen-zollvereins-1836"
-  abgerufen: "2026-12-30"
-  belegt: "Der Zollverein trat am 1. Januar 1834 in Kraft, Kurhessen gehörte zu den Gründungsmitgliedern."
-  supports: "The Zollverein came into force on 1 January 1834, and the Electorate of Hesse was among its founding members."
-  pruefung: "Im Browser geprüft am 2026-12-30: Objektseite mit Beschreibung, nennt Zollvereinigungsvertrag 1833, gültig seit 1. Januar 1834, Kurhessen als Mitglied."
-- nr: 15
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Modell der Lokomotive „Adler“ mit Tender von 1835, 1959"
-  url: "https://www.dhm.de/lemo/bestand/objekt/modell-der-lokomotive-adler-mit-tender-von-1835-1959"
-  abgerufen: "2026-12-30"
-  belegt: "Die erste deutsche Eisenbahn zwischen Nürnberg und Fürth wurde am 7. Dezember 1835 eröffnet."
-  supports: "The first German railway, between Nuremberg and Fürth, opened on 7 December 1835."
-  pruefung: "Im Browser geprüft am 2026-12-30: Objektseite mit Beschreibung, nennt die Strecke Nürnberg nach Fürth, eröffnet am 7. Dezember 1835."
-- nr: 16
-  autor: "Historisches Lexikon der Schweiz"
-  titel: "Batzen"
-  url: "https://hls-dhs-dss.ch/de/articles/013677/2002-06-24/"
-  abgerufen: "2026-12-30"
-  belegt: "Der Batzen war eine Münze zu vier Kreuzern, vor allem in der Westschweiz gebräuchlich und auch in Süddeutschland verbreitet, bis 1850 in Gebrauch."
-  supports: "The Batzen was a coin worth four kreuzer, used mainly in western Switzerland and also circulating in southern Germany, in use until 1850."
-  pruefung: "Im Browser geprüft am 2026-12-30: Lexikonartikel Batzen (Anne-Marie Dubler), Wert 4 Kreuzer, bis 1850, Verbreitung auch in Süddeutschland; die Seite sperrt automatische Abrufe (HTTP 403)."
-- nr: 17
-  autor: "Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 1. Auflage"
-  titel: "Hänsel und Gretel (1812)"
-  url: "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Gretel_(1812)"
-  abgerufen: "2026-12-30"
-  belegt: "Hänsel und Gretel ist Nr. 15; der Text von 1812 spricht von „Noth“, nennt die Frau „Mutter“ und vergleicht die Kiesel mit „neugeschlagenen Batzen“."
-  supports: "Hansel and Gretel is no. 15; the 1812 text speaks of “Noth”, need, calls the woman “Mutter”, mother, and compares the pebbles to newly minted Batzen."
-- nr: 18
-  autor: "Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 4. Auflage"
-  titel: "Hänsel und Grethel (1840)"
-  url: "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1840)"
-  abgerufen: "2026-12-30"
-  belegt: "Der Text von 1840 nennt die Frau „Stiefmutter“, spricht weiter von „Noth“ und enthält das Wort „Theuerung“ nicht."
-  supports: "The 1840 text calls the woman “Stiefmutter”, stepmother, still speaks of “Noth” and does not contain the word “Theuerung”."
-- nr: 19
-  autor: "Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, 5. Auflage"
-  titel: "Hänsel und Grethel (1843)"
-  url: "https://de.wikisource.org/wiki/H%C3%A4nsel_und_Grethel_(1843)"
-  abgerufen: "2026-12-30"
-  belegt: "Der Text von 1843 beginnt damit, dass „große Theuerung ins Land kam“."
-  supports: "The 1843 text opens with “große Theuerung”, great dearth, coming into the land."
-- nr: 20
-  autor: "Wikisource, nach Brüder Grimm, Kinder- und Hausmärchen, Band 3 (1856)"
-  titel: "Kinder- und Haus-Märchen Band 3 (1856), Anmerkungen"
-  url: "https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_3_(1856)/Anmerkungen"
-  abgerufen: "2026-12-30"
-  belegt: "Die Anmerkung zu Nr. 15 lautet „Nach verschiedenen Erzählungen aus Hessen“ und nennt „Das Eierkuchenhäuschen“ in Stöbers elsässischem Volksbuch."
-  supports: "The note on no. 15 reads “after various tellings from Hesse” and names “Das Eierkuchenhäuschen” in Stöber's Alsatian folk book."
-- nr: 21
-  autor: "Wikipedia (Sekundärquelle, stützt sich auf Jack Zipes 2013 und Christine Goldberg 2008)"
-  titel: "Hansel and Gretel"
-  url: "https://en.wikipedia.org/wiki/Hansel_and_Gretel"
-  abgerufen: "2026-12-30"
-  belegt: "Die Frau heißt ab der 4. Auflage (1840) Stiefmutter, und Wilhelm Grimm übernahm Wendungen aus August Stöbers elsässischer Fassung von 1842; eine Begründung der Grimms für die Stiefmutter nennt der Artikel nicht."
-  supports: "The woman is called stepmother from the 4th edition (1840), and Wilhelm Grimm took phrases from August Stöber's Alsatian version of 1842; the article gives no reason stated by the Grimms for the stepmother."
-- nr: 22
-  autor: "GRIMMWELT Kassel"
-  titel: "The Children's and Household Tales"
-  url: "https://www.grimmwelt.de/en/journal/the-childrens-and-household-tales"
-  abgerufen: "2026-12-30"
-  belegt: "Die Erstausgabe erschien kurz vor Weihnachten 1812; die Sammlung war als volkskundliches Dokument und Erziehungsbuch für Kinder gedacht, die bebilderte Kleine Ausgabe von 1825 machte die Brüder weltberühmt."
-  supports: "The first edition appeared just before Christmas 1812; the collection was intended as a folklore record and an educational children's book, and the illustrated Small Edition of 1825 made the brothers famous worldwide."
-- nr: 23
-  autor: "Statistisches Bundesamt (Destatis)"
-  titel: "Pressemitteilung Nr. 069 vom 22. Februar 2023"
-  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/02/PD23_069_611.html"
-  abgerufen: "2026-12-30"
-  belegt: "Nach Umstellung auf das Basisjahr 2020 lag die Inflationsrate 2022 bei 6,9 % (zuvor 7,9 %), im Oktober und November 2022 bei 8,8 % (zuvor 10,4 % und 10,0 %)."
-  supports: "After rebasing to 2020, inflation was 6.9% in 2022 (previously 7.9%) and 8.8% in October and November 2022 (previously 10.4% and 10.0%)."
-- nr: 24
-  autor: "Statistisches Bundesamt (Destatis)"
-  titel: "Pressemitteilung Nr. 020 vom Januar 2024, Inflationsrate im Jahr 2023"
-  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/01/PD24_020_611.html"
-  abgerufen: "2026-12-30"
-  belegt: "Inflationsrate 2023 bei 5,9 % nach 6,9 % im Jahr 2022, Nahrungsmittel 2023 plus 12,4 % nach plus 13,4 % im Jahr 2022."
-  supports: "Inflation was 5.9% in 2023 after 6.9% in 2022, and food prices rose 12.4% in 2023 after 13.4% in 2022."
-- nr: 25
-  autor: "Statistisches Bundesamt (Destatis)"
-  titel: "Pressemitteilung Nr. 019 vom 16. Januar 2026, Inflationsrate im Jahr 2025"
-  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html"
-  abgerufen: "2026-12-30"
-  belegt: "Die Verbraucherpreise stiegen 2025 im Jahresdurchschnitt um 2,2 %."
-  supports: "Consumer prices rose by 2.2% on annual average in 2025."
-- nr: 26
-  autor: "Statistisches Bundesamt (Destatis)"
-  titel: "Pressemitteilung Nr. 429 vom 10. Dezember 2026, Inflationsrate im November 2026"
-  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
-  abgerufen: "2026-12-30"
-  belegt: "Inflationsrate im November 2026 bei 2,6 %, Energie plus 9,6 %, Begründung mit der Preisentwicklung am Rohölmarkt seit Beginn des Iran-Kriegs."
-  supports: "Inflation was 2.6% in November 2026 and energy up 9.6%, attributed to crude oil price developments since the start of the Iran war."
-- nr: 27
-  autor: "Eurostat"
+  autor: Eurostat
   titel: "Euro indicators: annual inflation in October 2022 (17 November 2022)"
-  url: "https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-17112022-ap"
-  abgerufen: "2026-12-30"
-  belegt: "Die jährliche Inflation im Euroraum lag im Oktober 2022 bei 10,6 %, in der EU bei 11,5 %."
-  supports: "Annual inflation was 10.6% in the euro area and 11.5% in the EU in October 2022."
-- nr: 28
-  autor: "Eurostat"
-  titel: "Annual inflation down to 3.7% in the euro area (Euro indicators, 17 December 2026)"
-  url: "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
-  abgerufen: "2026-12-30"
-  belegt: "Die jährliche Inflation im Euroraum lag im November 2026 bei 3,7 %, Energie bei 17,9 %."
-  supports: "Annual euro area inflation was 3.7% in November 2026, with energy at 17.9%."
-- nr: 29
-  autor: "Europäische Zentralbank"
-  titel: "Key ECB interest rates"
-  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
-  abgerufen: "2026-12-30"
-  belegt: "Der Einlagensatz lag bis 27. Juli 2022 bei minus 0,50 %, stieg bis 20. September 2023 auf 4,00 % und liegt seit 23. Dezember 2026 bei 2,75 %."
-  supports: "The deposit facility rate was minus 0.50% until 27 July 2022, rose to 4.00% by 20 September 2023 and has been 2.75% since 23 December 2026."
-- nr: 30
-  autor: "Europäische Zentralbank"
-  titel: "Monetary policy strategy"
-  url: "https://www.ecb.europa.eu/mopo/strategy/html/index.en.html"
-  abgerufen: "2026-12-30"
-  belegt: "Die EZB strebt Preisstabilität über eine Inflation von 2 % auf mittlere Sicht an."
-  supports: "The ECB aims to maintain price stability by targeting 2% inflation over the medium term."
-- nr: 31
-  autor: "Food and Agriculture Organization of the United Nations (FAO)"
-  titel: "FAO Food Price Index"
-  url: "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
-  abgerufen: "2026-12-30"
-  belegt: "Der FAO-Lebensmittelpreisindex lag im November 2026 bei 132,0 Punkten und damit 17,6 % unter dem Höchststand vom März 2022."
-  supports: "The FAO Food Price Index averaged 132.0 points in November 2026, 17.6% below its March 2022 peak."
-- nr: 32
-  autor: "Food and Agriculture Organization of the United Nations (FAO)"
+  url: https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-17112022-ap
+  abgerufen: 2026-12-30
+  belegt: Die jährliche Inflation im Euroraum lag im Oktober 2022 bei 10,6 %, in der EU bei 11,5 %.
+  supports: Annual inflation was 10.6% in the euro area and 11.5% in the EU in October 2022.
+- nr: 15
+  autor: Eurostat
+  titel: Annual inflation down to 3.7% in the euro area (Euro indicators, 17 December 2026)
+  url: https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap
+  abgerufen: 2026-12-30
+  belegt: Die jährliche Inflation im Euroraum lag im November 2026 bei 3,7 %, Energie bei 17,9 %.
+  supports: Annual euro area inflation was 3.7% in November 2026, with energy at 17.9%.
+- nr: 16
+  autor: Europäische Zentralbank
+  titel: Key ECB interest rates
+  url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  abgerufen: 2026-12-30
+  belegt: Der Einlagensatz lag bis 27. Juli 2022 bei minus 0,50 %, stieg bis 20. September 2023 auf 4,00 % und liegt seit 23. Dezember 2026 bei 2,75 %.
+  supports: The deposit facility rate was minus 0.50% until 27 July 2022, rose to 4.00% by 20 September 2023 and has been 2.75% since 23 December 2026.
+- nr: 17
+  autor: Europäische Zentralbank
+  titel: Monetary policy strategy
+  url: https://www.ecb.europa.eu/mopo/strategy/html/index.en.html
+  abgerufen: 2026-12-30
+  belegt: Die EZB strebt Preisstabilität über eine Inflation von 2 % auf mittlere Sicht an.
+  supports: The ECB aims to maintain price stability by targeting 2% inflation over the medium term.
+- nr: 18
+  autor: Food and Agriculture Organization of the United Nations (FAO)
+  titel: FAO Food Price Index
+  url: https://www.fao.org/worldfoodsituation/foodpricesindex/en/
+  abgerufen: 2026-12-30
+  belegt: Der FAO-Lebensmittelpreisindex lag im November 2026 bei 132,0 Punkten und damit 17,6 % unter dem Höchststand vom März 2022.
+  supports: The FAO Food Price Index averaged 132.0 points in November 2026, 17.6% below its March 2022 peak.
+- nr: 19
+  autor: Food and Agriculture Organization of the United Nations (FAO)
   titel: "UN report: Global hunger levels ease for third consecutive year as regional disparities persist"
-  url: "https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en"
-  abgerufen: "2026-12-30"
-  belegt: "Laut SOFI 2026 litten 2025 rund 645 Millionen Menschen (7,8 %) Hunger, Afrika hat mit rund 309 Millionen die größte Zahl."
-  supports: "According to SOFI 2026, about 645 million people (7.8%) faced hunger in 2025, with Africa having the largest number at about 309 million."
-- nr: 33
-  autor: "Deutsches Historisches Museum, LeMO"
-  titel: "Sozialgesetzgebung"
-  url: "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetzgebung"
-  abgerufen: "2026-12-30"
-  belegt: "Krankenversicherung 1883, Unfallversicherung 1884, Invaliditäts- und Altersversicherung 1889."
-  supports: "Health insurance in 1883, accident insurance in 1884, invalidity and old age insurance in 1889."
-- nr: 34
-  autor: "Verbraucherzentralen (verbraucherzentrale.de)"
+  url: https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en
+  abgerufen: 2026-12-30
+  belegt: Laut SOFI 2026 litten 2025 rund 645 Millionen Menschen (7,8 %) Hunger, Afrika hat mit rund 309 Millionen die größte Zahl.
+  supports: According to SOFI 2026, about 645 million people (7.8%) faced hunger in 2025, with Africa having the largest number at about 309 million.
+- nr: 20
+  autor: Deutsches Historisches Museum, LeMO
+  titel: Sozialgesetzgebung
+  url: https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetzgebung
+  abgerufen: 2026-12-30
+  belegt: Krankenversicherung 1883, Unfallversicherung 1884, Invaliditäts- und Altersversicherung 1889.
+  supports: Health insurance in 1883, accident insurance in 1884, invalidity and old age insurance in 1889.
+- nr: 21
+  autor: Verbraucherzentralen (verbraucherzentrale.de)
   titel: "Vorsicht: Betrügerisches Online-Trading"
-  url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/vorsicht-betruegerisches-onlinetrading-54699"
-  abgerufen: "2026-12-30"
-  belegt: "Betrügerische Plattformen werben mit gefälschten Prominentenvideos, verlangen anfangs 250 Euro, zeigen steigende Guthaben und zahlen nicht aus."
-  supports: "Fraudulent platforms advertise with fake celebrity videos, ask for 250 euros at first, show growing balances and do not pay out."
-- nr: 35
-  autor: "Presse- und Informationsamt der Bundesregierung"
-  titel: "Internetkriminalität auf hohem Niveau (Bundeslagebild Cybercrime 2025)"
-  url: "https://www.bundesregierung.de/breg-de/aktuelles/bundeslagebild-cybercrime-2025-2430048"
-  abgerufen: "2026-12-30"
-  belegt: "Das Bundeslagebild Cybercrime 2025 verzeichnet rund 334.000 Fälle."
-  supports: "The federal cybercrime report for 2025 records about 334,000 cases."
+  url: https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/vorsicht-betruegerisches-onlinetrading-54699
+  abgerufen: 2026-12-30
+  belegt: Betrügerische Plattformen werben mit gefälschten Prominentenvideos, verlangen anfangs 250 Euro, zeigen steigende Guthaben und zahlen nicht aus.
+  supports: Fraudulent platforms advertise with fake celebrity videos, ask for 250 euros at first, show growing balances and do not pay out.
+- nr: 22
+  autor: Presse- und Informationsamt der Bundesregierung
+  titel: Internetkriminalität auf hohem Niveau (Bundeslagebild Cybercrime 2025)
+  url: https://www.bundesregierung.de/breg-de/aktuelles/bundeslagebild-cybercrime-2025-2430048
+  abgerufen: 2026-12-30
+  belegt: Das Bundeslagebild Cybercrime 2025 verzeichnet rund 334.000 Fälle.
+  supports: The federal cybercrime report for 2025 records about 334,000 cases.

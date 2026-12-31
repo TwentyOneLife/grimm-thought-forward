@@ -13,7 +13,3 @@ The Brothers Grimm open the 1857 tale with a phrase that is easy to skip: *“gr
 **The duck.** Gretel lets the duck carry the children one at a time, *“that will be too heavy for the little duck”*. Respecting limits gets you safely across. Patience is a strategy, too.
 
 **And the jewels.** Hansel finds the pearls *“far better than pebbles”*. In our children’s version, Gretel keeps one pebble. A stone that brought you home has a value no jeweller can price. What is something worth, and why?
-
-### The bridge to Bitcoin
-
-Anyone who has looked into Bitcoin will recognise the patterns: rising prices that eat away savings. A store of value that survives time. Offers too sweet to be true. Verifying instead of believing. And the responsibility to help yourself instead of waiting to be rescued. The tale says nothing about Bitcoin. But in images that have worked for centuries, it explains why people keep looking for money that lasts.

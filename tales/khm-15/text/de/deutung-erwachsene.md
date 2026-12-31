@@ -13,7 +13,3 @@ Die Brüder Grimm beginnen das Märchen 1857 mit einem Wort, das wir heute gern 
 **Die Ente.** Gretel lässt die Ente die Kinder nacheinander tragen, *„es wird dem Entchen zu schwer“*. Wer Grenzen respektiert, kommt sicher ans Ziel. Geduld ist auch eine Strategie.
 
 **Und die Edelsteine.** Hänsel hält die Perlen für *„noch besser als Kieselsteine“*. In unserer Kinderfassung behält Gretel einen Kiesel. Ein Stein, der dich nach Hause gebracht hat, hat einen Wert, den kein Juwelier beziffert. Was ist etwas wert, und warum?
-
-### Die Brücke zu Bitcoin
-
-Wer sich mit Bitcoin beschäftigt, erkennt die Muster: Teuerung, die das Ersparte auffrisst. Ein Wertspeicher, der die Zeit übersteht. Angebote, die zu süß sind, um wahr zu sein. Prüfen statt glauben. Und die Verantwortung, sich selbst zu helfen, statt auf Rettung zu warten. Das Märchen sagt nichts über Bitcoin. Aber es erklärt in Bildern, die seit Jahrhunderten funktionieren, warum Menschen nach Geld suchen, das bleibt.

@@ -1,40 +1,74 @@
-/* Tale page v3: age-aware sections, how-to box, read aloud, full-screen picture book, talk guide, tale tiles. */
+/* Tale page v4: content by age (hidden, not greyed), tale colour accents, hero picture, read aloud, full-screen picture book,
+   talk guide, tale tiles, print. Ages: klein 3 to 6, kind 7 to 11, gross 12 and adults (html[data-age], set before first paint). */
 
-/* ---------- sections with the heading in the summary, greyed out when they do not fit the age ---------- */
-details.sg-sec > summary, details.sg-grownups > summary { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-details.sg-sec > summary::-webkit-details-marker, details.sg-grownups > summary::-webkit-details-marker { display: none; }
-details.sg-sec > summary::before, details.sg-grownups > summary::before { content: '▸'; color: var(--vp-c-brand-1); transition: transform .15s; display: inline-block; }
-details.sg-sec[open] > summary::before, details.sg-grownups[open] > summary::before { transform: rotate(90deg); }
-details.sg-sec:not([open]) > summary::after { content: none; }
-details.sg-sec > summary h2 { display: inline; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.35rem; color: var(--vp-c-text-1); }
-.sg-fit { font-size: 12px; border: 1px solid var(--vp-c-divider); border-radius: 999px; padding: 0 8px; color: var(--vp-c-text-2); font-weight: 500; }
+/* ---------- who sees what: elements with data-fit only for those ages (12+ sees all content, just not the hints meant for children's ages) ---------- */
+html[data-age="klein"] .sg-tale [data-fit]:not([data-fit~="klein"]),
+html[data-age="kind"] .sg-tale [data-fit]:not([data-fit~="kind"]),
+html[data-age="gross"] .sg-tale [data-fit]:not([data-fit~="gross"]) { display: none !important; }
+
+/* ---------- tale colour (data/farben.yaml), set as --tale on the page wrapper ---------- */
+.sg-tale-body { --tale-soft: color-mix(in srgb, var(--tale) 28%, transparent); }
+.sg-tale-body h1 { border-bottom: 6px solid var(--tale); padding-bottom: 6px; display: inline-block; }
+.sg-hero { margin: 18px 0 10px; }
+.sg-hero img { display: block; width: 100%; max-width: 1100px; height: auto; border-radius: 14px; border: 4px solid var(--tale); box-shadow: var(--vp-shadow-2); }
+
+/* ---------- sections with the heading in the summary ---------- */
+details.sg-sec { border: 1px solid var(--vp-c-divider); border-left: 6px solid var(--tale, var(--vp-c-brand-3)); border-radius: 10px; padding: 4px 18px; margin: 8px 0 18px; }
+details.sg-sec[open] { background: linear-gradient(to right, var(--tale-soft, transparent), transparent 40%); }
+details.sg-sec > summary { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; cursor: pointer; padding: 10px 0; }
+details.sg-sec > summary::-webkit-details-marker { display: none; }
+details.sg-sec > summary::before { content: '▸'; color: var(--vp-c-text-2); transition: transform .15s; display: inline-block; }
+details.sg-sec[open] > summary::before { transform: rotate(90deg); }
+details.sg-sec > summary h2 { flex: 1 1 0; min-width: 0; display: inline; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.35rem; color: var(--vp-c-text-1); }
 .sg-sec-note { flex-basis: 100%; font-size: 13px; font-weight: 400; color: var(--vp-c-text-3); padding-left: 22px; }
-html[data-age="klein"] .sg-tale details.sg-sec:not([data-fit~="klein"]),
-html[data-age="kind"] .sg-tale details.sg-sec:not([data-fit~="kind"]),
-html[data-age="gross"] .sg-tale details.sg-sec:not([data-fit~="gross"]) { opacity: .5; }
-html[data-age="klein"] .sg-tale details.sg-sec:not([data-fit~="klein"]):hover,
-html[data-age="kind"] .sg-tale details.sg-sec:not([data-fit~="kind"]):hover,
-html[data-age="gross"] .sg-tale details.sg-sec:not([data-fit~="gross"]):hover { opacity: .85; }
+.sg-about-sub { font-weight: 700; margin-bottom: 0 !important; }
 
-details.sg-grownups { margin: 32px 0 24px; border-top: 2px solid var(--vp-c-divider); padding-top: 12px; }
-details.sg-grownups > summary { cursor: pointer; padding: 8px 0 12px; }
-.sg-grownups-title { font-size: 1.15rem; font-weight: 700; color: var(--vp-c-text-1); }
-html[data-age="klein"] details.sg-grownups:not([open]), html[data-age="kind"] details.sg-grownups:not([open]) { opacity: .5; }
-/* Inside the open grown-ups group, the adult sections are not greyed again */
-html[data-age] details.sg-grownups[open] details.sg-sec { opacity: 1; }
+/* The part for older readers and adults: its own heading band in the tale colour */
+.sg-grownups { margin: 36px 0 24px; padding-top: 14px; border-top: 4px solid var(--tale, var(--vp-c-divider)); }
+.sg-grownups-title { font-size: 1.3rem; font-weight: 700; color: var(--vp-c-text-1); margin: 0 !important; scroll-margin-top: 90px; }
+.sg-grownups > .sg-sec-note { padding-left: 0; margin-top: 2px !important; }
+
+/* Hint for children's ages that there is more, with one button that switches to 12+ */
+.sg-more { border: 2px dashed var(--tale, var(--vp-c-divider)); border-radius: 12px; padding: 6px 18px; margin: 28px 0; }
+.sg-more-btn { display: inline-block; border-radius: 999px; padding: 6px 16px; background: var(--tale-soft); color: var(--vp-c-text-1) !important; font-weight: 600; text-decoration: none !important; border: 1px solid var(--tale); }
+
+/* Colouring page download */
+.sg-download { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 4px 0 14px; }
+.sg-download p { margin: 0 !important; }
+.sg-download a { font-weight: 600; }
+.sg-download span { font-size: 13px; color: var(--vp-c-text-3); }
 
 /* How to use this page: one text per age */
-.sg-howto { border-left: 4px solid var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-radius: 0 10px 10px 0; padding: 4px 18px; margin: 16px 0 24px; }
+.sg-howto { border-left: 4px solid var(--tale, var(--vp-c-brand-1)); background: var(--tale-soft, var(--vp-c-brand-soft)); border-radius: 0 10px 10px 0; padding: 4px 18px; margin: 16px 0 16px; }
 .sg-howto-title { font-weight: 700; margin-bottom: 0 !important; }
 .sg-howto-age { display: none; }
 html[data-age="klein"] .sg-howto-age[data-for="klein"], html[data-age="kind"] .sg-howto-age[data-for="kind"],
 html[data-age="gross"] .sg-howto-age[data-for="gross"], html:not([data-age]) .sg-howto-age[data-for="kind"] { display: block; }
 
+/* "Who is reading?" sits in the header on wide screens; on phones and tablets the tale page shows it under the picture */
+.sg-age-mobile { display: none; }
+@media (max-width: 960px) { .sg-age-mobile { display: block; } .sg-age-mobile .sg-age.compact { display: flex; margin: 8px 0 12px; } }
+
 /* Child-friendly tale page: no outline column, no concept chips for the youngest, bigger type */
 html[data-age="klein"] .sg-tale .VPDoc .aside, html[data-age="kind"] .sg-tale .VPDoc .aside { display: none; }
 html[data-age="klein"] .sg-tale .sg-chiprow { display: none; }
+.sg-kids p { font-size: 1.2rem; line-height: 1.85; font-family: Georgia, 'Times New Roman', serif; }
 html[data-age="klein"] .sg-kids p { font-size: 1.6rem; line-height: 1.85; }
-.sg-verse { font-style: italic; padding-left: 1em; border-left: 3px solid var(--vp-c-brand-soft); }
+.sg-verse { font-style: italic; padding-left: 1em; border-left: 3px solid var(--tale-soft, var(--vp-c-brand-soft)); }
+
+/* Shared page "The world of the Brothers Grimm" */
+.sg-lead { font-size: 1.15rem; line-height: 1.7; }
+
+/* ---------- print: no menus, outline, buttons or the picture book; sections are opened by the theme before printing ---------- */
+@media print {
+  .VPNav, .VPLocalNav, .VPSidebar, .VPDoc .aside, .VPDocFooter, .VPFooter, .sg-reader, .sg-age, .sg-age-mobile, .sg-more, .sg-download, .sg-book { display: none !important; }
+  .VPContent, .VPDoc, .VPDoc .content, .VPDoc .container { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  details.sg-sec { border: 0; padding: 0; background: none !important; break-inside: auto; }
+  details.sg-sec > summary::before { content: none; }
+  .sg-spread, .sg-q, figure, img { break-inside: avoid; }
+  a.sg-ref::after { display: none; }
+  .sg-hero img { max-width: 70%; }
+}
 
 /* ---------- read aloud ---------- */
 .sg-reader { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 4px; }
@@ -96,7 +130,7 @@ html[data-age="klein"] .sg-book-text { font-size: clamp(1.1rem, 2.3vw, 1.6rem); 
 .sg-wide .VPDoc .content-container { max-width: none !important; }
 .sg-wide .sg-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 /* Long adult texts keep a readable line length; the children's version and pictures use the full width */
-.sg-tale details.sg-sec:not(.sg-kids) p, .sg-tale details.sg-sec:not(.sg-kids) li, .sg-tale .sg-howto, .sg-tale .vp-doc > div > p { max-width: 90ch; }
+.sg-tale details.sg-sec:not(.sg-kids) p, .sg-tale details.sg-sec:not(.sg-kids) li, .sg-tale .sg-howto, .sg-tale .sg-tale-body > p { max-width: 90ch; }
 .sg-tale .sg-kids .sg-spread { max-width: 1100px; }
 
 /* ---------- voices page ---------- */
@@ -128,7 +162,8 @@ a.sg-ref::after {
   padding: 8px 10px; box-shadow: var(--vp-shadow-3); opacity: 0; pointer-events: none; transition: opacity .15s; vertical-align: baseline;
 }
 a.sg-ref:hover::after, a.sg-ref:focus-visible::after { opacity: 1; }
-ol.sg-refs { font-size: 14px; }
+ol.sg-refs { font-size: 14px; list-style: none; padding-left: 0 !important; }
+.sg-ref-nr { font-weight: 600; margin-right: 4px; }
 ol.sg-refs li { margin: 6px 0 !important; scroll-margin-top: 90px; }
 ol.sg-refs li:target { background: var(--vp-c-brand-soft); border-radius: 6px; }
 .sg-ref-host { font-size: 12px; color: var(--vp-c-text-3); }

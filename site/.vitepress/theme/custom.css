@@ -112,11 +112,6 @@ thead .sg-tip { top: calc(100% + 4px); }
 .sg-sub { font-size: 1.25rem; font-style: italic; color: var(--vp-c-text-2); margin-top: -8px !important; }
 .sg-meta { font-size: 14px; color: var(--vp-c-text-2); }
 .sg-lesson { font-size: 1.15rem; }
-details.sg-sec { border: 1px solid var(--vp-c-divider); border-radius: 10px; padding: 4px 18px; margin: 8px 0 24px; }
-details.sg-sec > summary { cursor: pointer; padding: 10px 0; color: var(--vp-c-brand-1); font-weight: 600; }
-details.sg-sec:not([open]) > summary::after { content: ' …'; }
-.sg-kids p { font-size: 1.2rem; line-height: 1.85; font-family: Georgia, 'Times New Roman', serif; }
-html[data-age="klein"] .sg-kids p { font-size: 1.45rem; line-height: 1.9; }
 .sg-kids em { color: var(--vp-c-brand-1); }
 img.sg-pic { display: block; width: 100%; border-radius: 12px; margin: 24px 0 12px; box-shadow: var(--vp-shadow-2); }
 img.sg-hist { display: block; max-height: 520px; width: auto; max-width: 100%; margin: 20px auto 4px; border-radius: 6px; box-shadow: var(--vp-shadow-2); }
@@ -141,8 +136,8 @@ img.sg-hist { display: block; max-height: 520px; width: auto; max-width: 100%; m
 
 /* ---------- index cards ---------- */
 .sg-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; margin-top: 20px; }
-.sg-card { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--vp-c-divider); border-radius: 10px; padding: 14px; }
-.sg-card.full { border-color: var(--vp-c-brand-1); box-shadow: 0 0 0 1px var(--vp-c-brand-1); }
+.sg-card { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--vp-c-divider); border-top: 8px solid var(--tale, var(--vp-c-divider)); border-radius: 10px; padding: 14px; background: linear-gradient(to bottom, color-mix(in srgb, var(--tale, transparent) 18%, transparent), transparent 120px); }
+.sg-card.full { box-shadow: 0 0 0 2px var(--tale, var(--vp-c-brand-1)); }
 .sg-card img { border-radius: 6px; margin: -4px 0 4px; }
 .sg-card-num { font-size: 12px; color: var(--vp-c-text-3); }
 .sg-card-title { font-size: 1.1rem; font-weight: 700; text-decoration: none; }

@@ -1,5 +1,5 @@
-// Generates the Markdown for tale and concept pages, per language, from the built data.
-// Used by the [slug].paths.mjs files of every locale, so all languages share one layout.
+// Generates the Markdown for tale, concept and shared pages, per language, from the built data.
+// Used by the [slug].paths.mjs / [page].paths.mjs files of every locale, so all languages share one layout.
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -26,8 +26,16 @@ const FILES = {
   en: { children: 'children.md', guide: 'reading-guide.md', original: 'original-1884.md', interpretation: 'interpretation.md', parents: 'for-parents.md', world: 'history.md' },
 }
 const ESC = (s) => String(s).replace(/</g, '&lt;').replace(/>/g, '&gt;')
+const ATTR = (s) => ESC(s).replace(/"/g, '&quot;')
+const fmt = (s) => ESC(s).replace(/\*([^*]+)\*/g, '<em>$1</em>')
 const chips = (ids) => `<p class="sg-chiprow">${ids.map((id) => `<Concept id="${id}" />`).join(' ')}</p>`
 const dedupe = (s) => { const h = s.length / 2; return s.length % 2 === 0 && s.slice(0, h) === s.slice(h) ? s.slice(0, h) : s }
+const cap = (s) => s[0].toUpperCase() + s.slice(1)
+const host = (u) => new URL(u).hostname.replace(/^www\./, '')
+
+// Ages: klein 3 to 6, kind 7 to 11, gross 12 and adults. An element with data-fit="..." is only shown for those ages
+// (reader.css hides the rest); 12+ sees everything. data-age-open: ages for which a <details> starts open.
+const AGE_FIT = { all: 'klein kind gross', older: 'kind gross', adults: 'gross' }
 
 function credit(tale, file, lang) {
   const list = JSON.parse(readFileSync(join(root, 'site', 'public', 'bilder', tale.slug, 'original', 'credits.json'), 'utf8'))
@@ -40,6 +48,22 @@ function credit(tale, file, lang) {
   return `${artist}${year ? `, ${year}` : ''}, ${t.publicDomain}, [Wikimedia Commons](${c.commons})`
 }
 
+// ---------- References: [3] or [3, 7] (tale) and [W3] (shared world page) become links with a tooltip ----------
+function citations(refs, lang, { anchor = 'ref', label = (nr) => nr } = {}) {
+  const t = ui[lang]
+  const byNr = Object.fromEntries(refs.map((r) => [String(r.nr), r]))
+  const list = refs.length ? `<p>${ESC(t.referencesNote.replace('{date}', refs[0].abgerufen))}</p>\n<ol class="sg-refs">${refs.map((r) => `<li id="${anchor}-${r.nr}"><span class="sg-ref-nr">[${ESC(label(String(r.nr)))}]</span> <em>${ESC(r.autor)}</em>: <a href="${ATTR(r.url)}" target="_blank" rel="noopener"><em>${ESC(r.titel)}</em></a> <span class="sg-ref-host">${ESC(host(r.url))}</span><br><span class="sg-ref-note">${ESC(lang === 'de' ? r.belegt : r.supports || r.belegt)}</span></li>`).join('')}</ol>` : ''
+  const cite = (text) => text.replace(/\[(W?\d+(?:\s*,\s*W?\d+)*)\](?!\()/g, (m, nums) => nums.split(/\s*,\s*/).map((n) => {
+    const r = byNr[n]
+    return r ? `<a class="sg-ref" href="#${anchor}-${n}" data-tip="${ATTR(`${r.autor}: ${r.titel} (${host(r.url)})`)}" aria-label="${ATTR(`${t.taleReferences} ${label(n)}: ${r.autor}, ${r.titel}`)}">[${ESC(label(n))}]</a>` : `[${n}]`
+  }).join(''))
+  return { list, cite }
+}
+const WORLD_REFS = existsSync(join(root, 'data', 'welt', 'references.yaml')) ? YAML.parse(read('data', 'welt', 'references.yaml')) || [] : []
+const worldText = (lang) => (existsSync(join(root, 'data', 'welt', `${lang}.md`)) ? read('data', 'welt', `${lang}.md`) : '')
+// The shared text starts with one summary paragraph (shown on every tale page), then ### sections.
+const worldSummary = (lang) => worldText(lang).split(/\n\n+/)[0] || ''
+
 // ---------- Search metadata (read by transformPageData and transformHead in config.mts) ----------
 // A description of at most about 160 characters, cut at a sentence or word end.
 export function short(text, n = 160) {
@@ -50,7 +74,9 @@ export function short(text, n = 160) {
   return dot > 80 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(' ')) + ' …'
 }
 // Preview image for social links: PNG per tale and language (tools/art/build-previews.mjs), else the site default.
-const preview = (tale, lang) => existsSync(join(root, 'site', 'public', 'bilder', tale.slug, `vorschau-${lang}.png`)) ? `/bilder/${tale.slug}/vorschau-${lang}.png` : '/bilder/vorschau-start.png'
+const previewFile = (tale, lang) => `/bilder/${tale.slug}/vorschau-${lang}.png`
+const hasPreview = (tale, lang) => existsSync(join(root, 'site', 'public', previewFile(tale, lang)))
+const preview = (tale, lang) => (hasPreview(tale, lang) ? previewFile(tale, lang) : '/bilder/vorschau-start.png')
 function seo(tale, lang) {
   return {
     kind: 'tale',
@@ -59,9 +85,21 @@ function seo(tale, lang) {
     image: preview(tale, lang),
     band: tale.band ?? null,
     khm: tale.num,
+    color: tale.color ?? null,
     // Same tale in every language, for the language switch and hreflang links.
     alt: Object.fromEntries(LANGS.map((l) => [l, `${pre(l)}/tales/${tale[l].slug}`])),
   }
+}
+
+// ---------- Questions, rendered as HTML so the site search indexes them (the hub page filters them in Vue) ----------
+function questionsHtml(tale, lang) {
+  const t = ui[lang]
+  const qs = ['klein', 'kind', 'gross'].flatMap((a) => questions.filter((q) => q.tale === tale.id && q.age === a))
+  return qs.map((q) => {
+    const Q = q[lang]
+    const talk = Q.talk ? `<p class="sg-q-sub">${ESC(t.qTalk)}</p><dl class="sg-q-talk">${Q.talk.map((l, i) => `<dt class="${i % 2 ? 'child' : 'adult'}">${ESC(i % 2 ? t.qTalkChild : t.qTalkAdult)}</dt><dd>${fmt(l)}</dd>`).join('')}</dl>` : ''
+    return `<article id="${q.id}" class="sg-q age-${q.age}" data-fit="${q.age}"><header class="sg-q-head"><span class="sg-q-age">${ESC(t[`age${cap(q.age)}`])}</span><span class="sg-q-concepts">${q.concepts.map((c) => `<Concept id="${c}" label="id" />`).join(' ')}</span></header><p class="sg-q-text">${fmt(Q.question)}</p><details class="sg-q-answer"><summary>${ESC(t.ourInterpretation)}</summary><p>${fmt(Q.answer)}</p>${Q.learn ? `<p class="sg-q-sub">${ESC(t.qLearn)}</p><p>${fmt(Q.learn)}</p>` : ''}${talk}${Q.next ? `<p class="sg-q-next"><strong>${ESC(t.qNext)}:</strong> ${fmt(Q.next)}</p>` : ''}</details></article>`
+  }).join('\n')
 }
 
 // ---------- Tale pages ----------
@@ -74,83 +112,92 @@ function renderTale(tale, lang) {
   const t = ui[lang]
   const L = tale[lang]
   const book = books[tale.key]
-  const khm = `<abbr title="${ESC(t.khmNote)}">KHM ${tale.num}</abbr>`
+  const khm = `<abbr title="${ATTR(t.khmNote)}">KHM ${tale.num}</abbr>`
   const series = tale.band ? `${t.seriesNo.replace('{n}', tale.band)} · ` : ''
+  // The whole page sits in one wrapper that carries the tale colour (data/farben.yaml) for accents.
+  const open = `<div class="sg-tale-body" style="--tale: ${tale.color || 'var(--vp-c-brand-3)'}">`
   const head = [
+    open,
     `# ${L.title}`,
     book ? `<p class="sg-sub">${ESC(book[lang].subtitle)}</p>` : '',
     `<p class="sg-meta">${series}${khm} · ${t.rating}: ${t.ratingLabels[tale.rating]}${tale.ageNote ? ` · ${t.ageNote}` : ''}</p>`,
+    // Main picture (the same spread as on the tale tile), as the 1200 x 630 preview so it loads fast on phones
+    hasPreview(tale, lang) ? `<div class="sg-hero">\n\n![${ATTR(L.title)}](${previewFile(tale, lang)}){width=1200 height=630}\n\n</div>` : '',
     chips(tale.concepts),
+    // On phones the header has no room for "Who is reading?", so the page shows it here (reader.css)
+    '<div class="sg-age-mobile"><AgeSelector compact /></div>',
   ]
+  const qBlock = (body) => `<div class="sg-tale-questions">\n${body}\n</div>\n\n[${t.allQuestions} →](${P}/questions?tale=${tale.id})`
   if (!book) {
     return [...head,
       `## ${t.taleIntro}`, L.intro,
       `## ${t.taleLesson}`, `<p class="sg-lesson">${ESC(L.lesson)}</p>`,
-      `## ${t.questionsFor}`, `<TaleQuestions tale="${tale.id}" />`,
+      `## ${t.questionsFor}`, qBlock(questionsHtml(tale, lang)),
       `## ${t.taleChapter}`, L.chapter.replace(/\b([MVCSPE]\d{1,2})\b/g, (m) => `<Concept id="${m}" />`),
       `::: info ${t.taleInProgress}`, `${t.taleInProgressText}: [${taleById.KHM15[lang].title}](${P}/tales/${taleById.KHM15[lang].slug}).`, ':::',
+      '</div>',
     ].filter(Boolean).join('\n\n') + '\n'
   }
 
   const dir = ['tales', book.folder, 'text']
   const f = FILES[lang]
+  const has = (file) => existsSync(join(root, ...dir, lang, file))
   const kids = storyHtml(read(...dir, lang, f.children), tale, t, book.fokus ?? {}, lang)
   // Original version: historical pictures after the paragraph that contains the anchor text.
-  const paras = read(...dir, lang, f.original).split(/\n\n+/)
   const out = []
-  for (const p of paras) {
+  for (const p of read(...dir, lang, f.original).split(/\n\n+/)) {
     out.push(p)
     for (const b of book.originalbilder ?? []) {
       if (p.includes(b.after[lang])) out.push(`![${credit(tale, b.file, lang).replace(/\[|\]\([^)]*\)/g, '')}](/bilder/${tale.slug}/original/${b.file}){.sg-hist}\n<p class="sg-caption">${credit(tale, b.file, lang).replace(/\[([^\]]+)\]\(([^)]+)\)/, '<a href="$2">$1</a>')}</p>`)
     }
   }
-  // One collapsible section. The heading sits inside the summary, so a closed section still shows its title.
-  // data-fit: ages the section is meant for (others see it greyed out). data-age-open: ages for which it starts open.
-  const FIT = { kids: ['klein kind', t.fitKids], all: ['klein kind gross', t.fitAll], adults: ['gross', t.fitAdults] }
-  const section = ({ title, id, fit, open = '', note = '', body, cls = '' }) => [
-    `<details class="sg-sec ${cls}" data-fit="${FIT[fit][0]}" data-age-open="${open}">`,
-    `<summary><h2 id="${id}" tabindex="-1">${ESC(title)}</h2><span class="sg-fit">${ESC(FIT[fit][1])}</span>${note ? `<span class="sg-sec-note">${ESC(note)}</span>` : ''}</summary>`,
+  // One collapsible section, the heading inside the summary so a closed section still shows its title. The anchor link
+  // in the heading is what the site search splits pages at, so every section is its own search result.
+  const section = ({ title, id, fit = 'all', open = '', note = '', body, cls = '' }) => [
+    `<details class="sg-sec ${cls}" data-fit="${AGE_FIT[fit]}" data-age-open="${open}">`,
+    `<summary><h2 id="${id}" tabindex="-1">${ESC(title)} <a class="header-anchor" href="#${id}" aria-label="${ATTR(title)}">&#8203;</a></h2>${note ? `<span class="sg-sec-note">${ESC(note)}</span>` : ''}</summary>`,
     '', body, '', '</details>',
   ].join('\n')
   const ids = lang === 'de'
-    ? { kids: 'kinderfassung', guide: 'erklärt', q: 'fragen', grown: 'für-erwachsene', parents: 'für-eltern', world: 'zeitgeschichte', refs: 'referenzen', orig: 'original', hist: 'textgeschichte', interp: 'deutung', src: 'quellen', book: 'bilderbuch' }
-    : { kids: 'children', guide: 'explained', q: 'questions', grown: 'for-adults', parents: 'for-parents', world: 'world', refs: 'references', orig: 'original', hist: 'history', interp: 'interpretation', src: 'sources', book: 'picture-book' }
-  const howTo = ['klein', 'kind', 'gross'].map((a) => `<div class="sg-howto-age" data-for="${a}">\n\n${t[`howTo${a[0].toUpperCase()}${a.slice(1)}`]}\n\n</div>`).join('\n')
-  // Optional files: history chapter and its checked references (tales/<id>/references.yaml).
-  const has = (file) => existsSync(join(root, ...dir, lang, file))
+    ? { about: 'über-diese-seite', kids: 'kinderfassung', guide: 'erklärt', q: 'fragen', grown: 'für-erwachsene', parents: 'für-eltern', world: 'zeitgeschichte', refs: 'referenzen', orig: 'original', hist: 'textgeschichte', interp: 'deutung', src: 'quellen' }
+    : { about: 'about-this-page', kids: 'children', guide: 'explained', q: 'questions', grown: 'for-adults', parents: 'for-parents', world: 'world', refs: 'references', orig: 'original', hist: 'history', interp: 'interpretation', src: 'sources' }
+  const howTo = ['klein', 'kind', 'gross'].map((a) => `<div class="sg-howto-age" data-for="${a}">\n\n${t[`howTo${cap(a)}`]}\n\n</div>`).join('\n')
+  // References of the tale-specific history (tales/<id>/references.yaml)
   const refsFile = join(root, 'tales', book.folder, 'references.yaml')
   const refs = existsSync(refsFile) ? YAML.parse(readFileSync(refsFile, 'utf8')) || [] : []
-  const host = (u) => new URL(u).hostname.replace(/^www\./, '')
-  const refById = Object.fromEntries(refs.map((r) => [String(r.nr), r]))
-  const ATTR = (s) => ESC(s).replace(/"/g, '&quot;')
-  // Reference list as HTML with an anchor per entry, so every [n] in the text can jump to it.
-  const refList = refs.length ? `<p>${ESC(t.referencesNote.replace('{date}', refs[0].abgerufen))}</p>\n<ol class="sg-refs">${refs.map((r) => `<li id="ref-${r.nr}" value="${r.nr}"><em>${ESC(r.autor)}</em>: <a href="${ATTR(r.url)}" target="_blank" rel="noopener"><em>${ESC(r.titel)}</em></a> <span class="sg-ref-host">${ESC(host(r.url))}</span><br><span class="sg-ref-note">${ESC(lang === 'de' ? r.belegt : r.supports || r.belegt)}</span></li>`).join('')}</ol>` : ''
-  // [3] or [3, 7] in a text: each number becomes a link to its entry with a tooltip (author, title, website).
-  const cite = (text) => text.replace(/\[(\d+(?:\s*,\s*\d+)*)\](?!\()/g, (m, nums) => nums.split(/\s*,\s*/).map((n) => {
-    const r = refById[n]
-    return r ? `<a class="sg-ref" href="#ref-${n}" data-tip="${ATTR(`${r.autor}: ${r.titel} (${host(r.url)})`)}" aria-label="${ATTR(`${t.taleReferences} ${n}: ${r.autor}, ${r.titel}`)}">[${n}]</a>` : `[${n}]`
-  }).join(''))
+  const { list: refList, cite } = citations(refs, lang)
+  // Colouring page as a printable PDF (tools/art/build-malbild-download.mjs)
+  const malbild = `/bilder/${tale.slug}/malbild-${lang}.pdf`
+  const download = existsSync(join(root, 'site', 'public', malbild)) ? `<div class="sg-download" data-fit="${AGE_FIT.all}">\n\n[${t.colouringDownload}](${malbild}){target="_blank" download=""}\n\n<span>${ESC(t.colouringNote)}</span>\n\n</div>` : ''
+  // The tale in its time: the shared summary and a link to the full page, then what belongs to this tale only
+  const worldBody = [worldSummary(lang), `[${t.worldMore} →](${P}/world)`, has(f.world) ? cite(read(...dir, lang, f.world)) : ''].filter(Boolean).join('\n\n')
   const grownups = [
+    has(f.parents) ? section({ title: t.taleParents, id: ids.parents, fit: 'adults', body: read(...dir, lang, f.parents) }) : '',
     section({ title: t.taleOriginal, id: ids.orig, fit: 'adults', note: t.taleOriginalNote, body: out.join('\n\n'), cls: 'sg-orig' }),
-    has(f.world) ? section({ title: t.taleWorld, id: ids.world, fit: 'adults', body: cite(read(...dir, lang, f.world)) }) : '',
-    book.history ? section({ title: t.taleHistory, id: ids.hist, fit: 'adults', body: `${book.textgeschichte[lang].trim()}\n\n<TextHistory tale="${tale.id}" />` }) : '',
     section({ title: t.taleInterpretation, id: ids.interp, fit: 'adults', body: read(...dir, lang, f.interpretation) }),
+    section({ title: t.taleWorld, id: ids.world, fit: 'adults', body: worldBody }),
+    book.history ? section({ title: t.taleHistory, id: ids.hist, fit: 'adults', body: `${book.textgeschichte[lang].trim()}\n\n<TextHistory tale="${tale.id}" />` }) : '',
     section({ title: t.taleSources, id: ids.src, fit: 'adults', body: `${book.quellen[lang].trim()}\n\n**${t.taleChanges}.** ${book[lang].changes.trim()}` }),
     refList ? section({ title: t.taleReferences, id: ids.refs, fit: 'adults', body: refList }) : '',
   ].filter(Boolean).join('\n\n')
   return [...head,
-    '<AgeSelector />',
-    `## ${t.taleIntro}`, L.intro,
-    `<div class="sg-howto">\n<p class="sg-howto-title">${ESC(t.howToTitle)}</p>\n${howTo}\n</div>`,
-    // Read me and the full-screen picture book, one tap away. Every section below starts closed, for every age.
+    // About: what the tale is about, how to use the page for the chosen age, the book. Open for 12+.
+    section({ title: t.aboutTitle, id: ids.about, open: 'gross', cls: 'sg-about', body: [
+      `<p class="sg-about-sub">${ESC(t.taleIntro)}</p>`, L.intro,
+      `<div class="sg-howto">\n<p class="sg-howto-title">${ESC(t.howToTitle)}</p>\n${howTo}\n</div>`,
+      `<p class="sg-about-sub">${ESC(t.taleBook)}</p>`, t.taleBookText,
+    ].join('\n\n') }),
+    // Read me and the full-screen picture book, one tap away
     '<StoryReader />',
-    section({ title: t.taleChildren, id: ids.kids, fit: 'kids', note: t.taleChildrenNote, body: kids, cls: 'sg-kids' }),
-    section({ title: t.taleGuide, id: ids.guide, fit: 'kids', body: read(...dir, lang, f.guide) }),
-    has(f.parents) ? section({ title: t.taleParents, id: ids.parents, fit: 'all', body: read(...dir, lang, f.parents) }) : '',
-    section({ title: t.questionsFor, id: ids.q, fit: 'all', body: `<TaleQuestions tale="${tale.id}" />` }),
-    // Everything for older readers in one group: greyed out and closed for children, open for 12+.
-    `<details class="sg-grownups" data-age-open="gross">\n<summary><span class="sg-grownups-title" id="${ids.grown}">${ESC(t.forGrownups)}</span><span class="sg-fit">${ESC(t.fitAdults)}</span><span class="sg-sec-note">${ESC(t.forGrownupsNote)}</span></summary>\n\n${grownups}\n\n</details>`,
-    section({ title: t.taleBook, id: ids.book, fit: 'all', body: t.taleBookText }),
+    download,
+    section({ title: t.taleChildren, id: ids.kids, open: 'klein kind', note: t.taleChildrenNote, body: kids, cls: 'sg-kids' }),
+    section({ title: t.taleGuide, id: ids.guide, fit: 'older', body: read(...dir, lang, f.guide) }),
+    section({ title: t.questionsFor, id: ids.q, body: qBlock(questionsHtml(tale, lang)) }),
+    // Hint for children's ages: there is more, one tap shows everything
+    `<div class="sg-more" data-fit="klein kind"><p>${ESC(t.moreForGrownups)}</p><p><a href="#${ids.grown}" data-set-age="gross" class="sg-more-btn">${ESC(t.showAll)}</a></p></div>`,
+    // Everything for older readers and adults; hidden for children's ages
+    `<div class="sg-grownups" data-fit="${AGE_FIT.adults}">\n<p class="sg-grownups-title" id="${ids.grown}">${ESC(t.forGrownups)}</p>\n<p class="sg-sec-note">${ESC(t.forGrownupsNote)}</p>\n\n${grownups}\n\n</div>`,
+    '</div>',
   ].filter(Boolean).join('\n\n') + '\n'
 }
 
@@ -177,6 +224,31 @@ function storyHtml(md, tale, t, focus, lang) {
     blocks.push(`<div class="sg-spread" data-n="${d}"${focus[d] ? ` data-focus="${focus[d]}"` : ''}>\n\n${pic}\n\n${text}\n\n</div>`)
   }
   return blocks.join('\n\n')
+}
+
+// ---------- Shared pages (one per language, same path in every language) ----------
+export function pagePaths(lang) {
+  const t = ui[lang]
+  const text = worldText(lang)
+  if (!text) return []
+  return [{ params: { page: 'world', title: t.worldTitle, description: short(t.worldDescription) }, content: renderWorld(lang) }]
+}
+
+function renderWorld(lang) {
+  const P = pre(lang)
+  const t = ui[lang]
+  const [summary, ...rest] = worldText(lang).split(/\n\n+/)
+  const { list, cite } = citations(WORLD_REFS, lang, { anchor: 'wref', label: (nr) => nr.replace(/^W/, '') })
+  const withTales = tales.filter((x) => x.strong && books[x.key])
+  return [
+    `# ${t.worldTitle}`,
+    `<p class="sg-lead">${fmt(summary)}</p>`,
+    // ### sections of the shared text become the page's own ## sections
+    cite(rest.join('\n\n')).replace(/^### /gm, '## '),
+    `## ${t.worldTales}`,
+    withTales.map((x) => `- [${x[lang].title}](${P}/tales/${x[lang].slug}#${lang === 'de' ? 'zeitgeschichte' : 'world'})`).join('\n'),
+    list ? `## ${t.taleReferences}\n\n${list}` : '',
+  ].filter(Boolean).join('\n\n') + '\n'
 }
 
 // ---------- Concept pages ----------

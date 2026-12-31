@@ -3,6 +3,7 @@
 //   data/begriffe.yaml   concept translations, tooltips, Sovereign Continuum links
 //   data/märchen.yaml    tale titles and translations, intros
 //   data/fragen-*.yaml   talk questions with interpretations
+//   data/farben.yaml     colour per strong tale (website accent, book spine)
 //   data/continuum.json  snapshot of card texts from twentyone.life/the-sovereign-continuum
 //   tales/*/meta.yaml      tales that have a full retelling
 // Usage: node tools/web/extract-catalogue.mjs [--check]
@@ -95,6 +96,13 @@ for (const [num, , lesson, question, chapter] of tableRows(section(/^## Strong t
 }
 const t28 = tales.find((t) => t.key === '28')
 if (t28) t28.ageNote = '8+'
+// Tale colours (data/farben.yaml): website accent and book spine, one per strong tale, all different
+const farben = yaml('data/farben.yaml')
+for (const t of tales.filter((x) => x.strong)) {
+  t.color = farben[t.key]
+  need(/^#[0-9a-f]{6}$/i.test(t.color || ''), `tale ${t.key}: missing colour in data/farben.yaml`)
+}
+need(new Set(Object.values(farben)).size === Object.keys(farben).length, 'data/farben.yaml: a colour is used twice')
 
 // ---------- Translations ----------
 const begriffe = yaml('data/begriffe.yaml')
