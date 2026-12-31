@@ -172,7 +172,7 @@ function renderTale(tale, lang) {
   const malbild = `/bilder/${tale.slug}/colouring-page-${lang}.pdf`
   const download = existsSync(join(root, 'site', 'public', malbild)) ? `<div class="sg-download" data-fit="${AGE_FIT.all}">\n\n[${t.colouringDownload}](${malbild}){target="_blank" download=""}\n\n<span>${ESC(t.colouringNote)}</span>\n\n</div>` : ''
   // The tale in its time: the shared summary and a link to the full page, then what belongs to this tale only
-  const worldBody = [worldSummary(lang), `[${t.worldMore} →](${P}/world)`, has(f.world) ? cite(read(...dir, lang, f.world)) : ''].filter(Boolean).join('\n\n')
+  const worldBody = [worldSummary(lang), `[${t.worldMore} →](${P}/world) · [${t.thenNowTitle}: ${t.thenNowLinkText} →](${P}/world#${lang === 'de' ? 'damals-und-heute' : 'then-and-now'})`, has(f.world) ? cite(read(...dir, lang, f.world)) : ''].filter(Boolean).join('\n\n')
   const grownups = [
     has(f.parents) ? section({ title: t.taleParents, id: ids.parents, fit: 'adults', body: read(...dir, lang, f.parents) }) : '',
     section({ title: t.taleOriginal, id: ids.orig, fit: 'adults', note: t.taleOriginalNote, body: out.join('\n\n'), cls: 'sg-orig' }),
@@ -248,6 +248,8 @@ function renderWorld(lang) {
     `<p class="sg-lead">${fmt(summary)}</p>`,
     // Interactive timeline and map (data/welt/zeitleiste.yaml); its events are also told in the text below
     `## ${t.timelineTitle}`, t.timelineIntro, '<WorldTimeline />',
+    // Then and now: working time and emigration (data/arbeitszeit.json, data/auswanderung.json)
+    `## ${t.thenNowTitle} {#${lang === 'de' ? 'damals-und-heute' : 'then-and-now'}}`, t.thenNowIntro, '<ThenNow />',
     // ### sections of the shared text become the page's own ## sections
     cite(rest.join('\n\n')).replace(/^### /gm, '## '),
     `## ${t.worldTales}`,

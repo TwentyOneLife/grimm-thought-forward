@@ -155,6 +155,28 @@ de:
   timelineKind_politik: Politik
   timelineKind_not: Hunger, Geld, Alltag
   timelineFilter: Anzeigen
+  thenNowTitle: Damals und heute
+  thenNowIntro: Wie lange musste ein einfacher Arbeiter für Brot, Butter, Fleisch, Bier, Gold oder ein Buch arbeiten, und wie viele Menschen wanderten aus? Wähle ein Jahr und vergleiche es mit heute. Arbeitszeit ist Preis geteilt durch Stundenlohn, so kürzen sich die Währungen heraus.
+  thenNowYear: Jahr
+  thenNowToday: Heute
+  thenNowLowest: Niedrigster Lohn
+  thenNowLowestNote: damals Tagelöhner, heute Mindestlohn
+  thenNowAverage: Durchschnittsverdiener
+  thenNowAverageNote: Nettolohn je Stunde
+  thenNowFarm: Landarbeiter
+  thenNowNoData: Für diese Zeit gibt es keine belastbare Quelle.
+  thenNowAsOf: Stand
+  thenNowTimes: "{n}-mal so lange wie heute"
+  thenNowLess: "heute {n}-mal so lange"
+  thenNowDays: "Arbeitstag {h} h"
+  thenNowDaysShort: Arbeitstage
+  thenNowEmigration: Auswanderung
+  thenNowPerThousand: von 1.000 Einwohnern
+  thenNowPeople: Menschen
+  thenNowDestinations: Wohin
+  thenNowAssumptions: Annahmen und Grenzen
+  thenNowSources: Quellen
+  thenNowLinkText: Arbeitsstunden für Brot, Gold und mehr, Auswanderung
   colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
   colouringDownload: Malbild zum Ausdrucken (PDF)
   showAll: Alles zeigen (ab 12)
@@ -344,6 +366,28 @@ en:
   timelineKind_politik: Politics
   timelineKind_not: Hunger, money, everyday life
   timelineFilter: Show
+  thenNowTitle: Then and now
+  thenNowIntro: How long did a simple worker have to work for bread, butter, meat, beer, gold or a book, and how many people emigrated? Choose a year and compare it with today. Working time is price divided by hourly wage, so the currencies cancel out.
+  thenNowYear: Year
+  thenNowToday: Today
+  thenNowLowest: Lowest wage
+  thenNowLowestNote: then a day labourer, today the minimum wage
+  thenNowAverage: Average earner
+  thenNowAverageNote: net wage per hour
+  thenNowFarm: Farm labourer
+  thenNowNoData: No reliable source for this period.
+  thenNowAsOf: as of
+  thenNowTimes: "{n} times as long as today"
+  thenNowLess: "today {n} times as long"
+  thenNowDays: "working day {h} h"
+  thenNowDaysShort: working days
+  thenNowEmigration: Emigration
+  thenNowPerThousand: in 1,000 inhabitants
+  thenNowPeople: people
+  thenNowDestinations: Where to
+  thenNowAssumptions: Assumptions and limits
+  thenNowSources: Sources
+  thenNowLinkText: hours of work for bread, gold and more, emigration
   colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
   colouringDownload: Colouring page to print (PDF)
   showAll: Show everything (12+)

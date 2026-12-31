@@ -120,61 +120,133 @@
       "year": 1960,
       "place": "West Germany",
       "who": "average employee, net",
+      "line": "B",
       "perDay": 10.56,
       "hoursPerDay": 8,
       "currency": "EUR (DM converted)",
       "source": "iw2012",
-      "note": "Net wages and salaries per hour worked: 1.32 EUR."
+      "note": "West Germany, net per hour worked 1.32 EUR (IW 2012 table)."
     },
     {
       "year": 1991,
       "place": "West Germany",
       "who": "average employee, net",
-      "perDay": 84.0,
+      "line": "B",
+      "perDay": 81.68,
       "hoursPerDay": 8,
       "currency": "EUR (DM converted)",
-      "source": "iw2012",
-      "note": "Net per hour worked: 10.50 EUR."
+      "source": "iw2026",
+      "note": "Former West Germany, net per hour 10.21 EUR (IW 2026 data; the 2012 table had 10.50)."
     },
     {
       "year": 2011,
       "place": "West Germany",
       "who": "average employee, net",
+      "line": "B",
       "perDay": 121.6,
       "hoursPerDay": 8,
       "currency": "EUR",
       "source": "iw2012",
-      "note": "Net per hour worked: 15.20 EUR (IW estimate)."
+      "note": "West Germany, net per hour worked 15.20 EUR (IW estimate, 2012 table)."
+    },
+    {
+      "year": 2015,
+      "place": "Germany",
+      "who": "minimum wage, gross",
+      "line": "A",
+      "perDay": 68.0,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "bpb-mindestlohn",
+      "note": "Statutory minimum wage 8.50 EUR/h, introduced 1 Jan 2015."
+    },
+    {
+      "year": 2019,
+      "place": "Germany",
+      "who": "minimum wage, gross",
+      "line": "A",
+      "perDay": 73.52,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "bpb-mindestlohn",
+      "note": "9.19 EUR/h from 1 Jan 2019."
+    },
+    {
+      "year": 2019,
+      "place": "Germany",
+      "who": "average employee, net",
+      "line": "B",
+      "perDay": 157.14,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "iw2026",
+      "note": "Net per hour 19.64 EUR (IW 2026 data)."
     },
     {
       "year": 2020,
       "place": "Germany",
       "who": "minimum wage, gross",
+      "line": "A",
       "perDay": 74.8,
       "hoursPerDay": 8,
       "currency": "EUR",
       "source": "bpb-mindestlohn",
-      "note": "Statutory minimum wage 9.35 EUR/h from 1 Jan 2020."
+      "note": "9.35 EUR/h from 1 Jan 2020."
+    },
+    {
+      "year": 2022,
+      "place": "Germany",
+      "who": "minimum wage, gross",
+      "line": "A",
+      "perDay": 84.18,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "bpb-mindestlohn",
+      "note": "Time-weighted annual average: 9.82 (Jan to Jun), 10.45 (Jul to Sep), 12.00 (from 1 Oct 2022) = 10.52 EUR/h."
     },
     {
       "year": 2025,
       "place": "Germany",
       "who": "minimum wage, gross",
+      "line": "A",
       "perDay": 102.56,
       "hoursPerDay": 8,
       "currency": "EUR",
       "source": "wsi-mindestlohn",
-      "note": "12.82 EUR/h. Average gross hourly earnings April 2025: 26.76 EUR (Destatis)."
+      "note": "12.82 EUR/h."
+    },
+    {
+      "year": 2025,
+      "place": "Germany",
+      "who": "average employee, net",
+      "line": "B",
+      "perDay": 204.4672,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "iw2026",
+      "note": "Net per hour 25.56 EUR (IW 2026 data)."
     },
     {
       "year": 2026,
       "place": "Germany",
       "who": "minimum wage, gross",
+      "line": "A",
       "perDay": 111.2,
       "hoursPerDay": 8,
       "currency": "EUR",
       "source": "breg-mindestlohn",
       "note": "13.90 EUR/h from 1 Jan 2026 (MiLoV5)."
+    },
+    {
+      "year": 2026,
+      "place": "Germany",
+      "who": "average employee, net",
+      "line": "B",
+      "perDay": 204.4672,
+      "hoursPerDay": 8,
+      "currency": "EUR",
+      "source": "iw2026",
+      "note": "2026 not published: latest IW value (2025) carried forward."
     },
     {
       "year": 2026,
@@ -207,6 +279,7 @@
           ],
           "note": "Computed rye bread from Leipzig rye price 1452 Pf/Scheffel (0.6025 g Ag/l) with Allen's bread equation; 1812 was a dear year and lies inside 1804 to 1817, the window Pfister excluded when estimating bread equations (monetary disturbances); least reliable bread point. Low: 1810 rye (675 Pf). High: steepest equation (Göttingen) and low wage. About 22 Leipzig Pfennig.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -226,6 +299,7 @@
           ],
           "note": "Computed from Leipzig rye 604 Pf/Scheffel (0.2506 g Ag/l). Range over the four bread equations and wage 3.3 to 4.1 g.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -246,6 +320,7 @@
           ],
           "note": "Computed: Munich rye 220.9 Mark/t (wholesale, Jacobs/Richter via Allen), mason 1.48 Mark/day (Leipzig), Allen's bread equation; range over four equations and wage range. Mixed cities.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.0863,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -266,6 +341,7 @@
           ],
           "note": "Computed: Munich rye 154.9 Mark/t (wholesale, Jacobs/Richter via Allen), mason 1.80 Mark/day (Leipzig), Allen's bread equation; range over four equations and wage range. Mixed cities.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.109,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -286,6 +362,7 @@
           ],
           "note": "Computed: Munich rye 131.6 Mark/t (wholesale, Jacobs/Richter via Allen), mason 2.14 Mark/day (Leipzig), Allen's bread equation; range over four equations and wage range. Mixed cities.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.1297,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -306,6 +383,7 @@
           ],
           "note": "Computed: Munich rye 218.9 Mark/t (wholesale, Jacobs/Richter via Allen), mason 2.69 Mark/day (Leipzig), Allen's bread equation; range over four equations and wage range. Mixed cities.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.1553,
           "wageCurrency": "Mark",
           "hoursPerDay": 11.27,
@@ -326,6 +404,7 @@
           ],
           "note": "Same computed bread price, farm labourer wage (Pomerania).",
           "basis": "farm",
+          "line": null,
           "wagePerHour": 0.083,
           "wageCurrency": "Mark (30 Silbergroschen = 1 Taler = 3 Mark)",
           "hoursPerDay": 11.27,
@@ -345,6 +424,7 @@
           ],
           "note": "Observed retail price, average Oct 1913 to Jul 1914, median of 17 cities (Frankfurt 27, Berlin 28, Munich 34 Pf); range 20 to 38 Pf. Wage Kassel 3.0 Mark (range 2.5 to 5.69).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3158,
           "wageCurrency": "Mark",
           "hoursPerDay": 9.5,
@@ -359,10 +439,12 @@
           "high": 0.31,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW price for 1 kg Mischbrot (mixed rye and wheat); net average wage per hour worked.",
+          "note": "IW 2012 table price. Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 1.32,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
@@ -370,18 +452,20 @@
         },
         {
           "year": 1991,
-          "price": 1.82,
+          "price": 1.8151,
           "currency": "EUR per kg",
-          "hours": 0.17,
-          "low": 0.17,
-          "high": 0.17,
-          "source": "iw2012",
+          "hours": 0.18,
+          "low": 0.18,
+          "high": 0.18,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW price for 1 kg Mischbrot (mixed rye and wheat); net average wage per hour worked.",
+          "note": "IW 2026 data price. Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
           "days": 0.02
@@ -395,73 +479,202 @@
           "high": 0.17,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW price for 1 kg Mischbrot (mixed rye and wheat); net average wage per hour worked.",
+          "note": "IW 2012 table price. Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.02
         },
         {
-          "year": 2020,
-          "price": 3.1605,
+          "year": 2015,
+          "price": 2.8336,
           "currency": "EUR per kg",
-          "hours": 0.34,
-          "low": 0.34,
-          "high": 0.34,
-          "source": "iw2012",
+          "hours": 0.33,
+          "low": 0.33,
+          "high": 0.33,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
           ],
-          "note": "IW 2011 price carried forward with HICP (annual average 2020); minimum wage. No average-wage range: no comparable average hourly earnings figure retrieved for 2020.",
+          "note": "IW 2019 price carried back with HICP (2015 = 100). Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.04
+        },
+        {
+          "year": 2019,
+          "price": 3.0489,
+          "currency": "EUR per kg",
+          "hours": 0.33,
+          "low": 0.33,
+          "high": 0.33,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2026 data price. Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.19,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.04
+        },
+        {
+          "year": 2019,
+          "price": 3.0489,
+          "currency": "EUR per kg",
+          "hours": 0.16,
+          "low": 0.16,
+          "high": 0.16,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "iw2026"
+          ],
+          "note": "IW 2026 data price. Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
+        },
+        {
+          "year": 2020,
+          "price": 3.0971,
+          "currency": "EUR per kg",
+          "hours": 0.33,
+          "low": 0.33,
+          "high": 0.33,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2020. Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 9.35,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.04
         },
         {
-          "year": 2025,
-          "price": 4.401,
+          "year": 2022,
+          "price": 3.6723,
           "currency": "EUR per kg",
-          "hours": 0.34,
-          "low": 0.16,
-          "high": 0.34,
-          "source": "iw2012",
+          "hours": 0.35,
+          "low": 0.35,
+          "high": 0.35,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
+            "iw2026",
             "eurostat-hicp",
-            "destatis-verdienst"
+            "bpb-mindestlohn",
+            "miloeg2022"
           ],
-          "note": "IW 2011 price 2.64 EUR carried forward with HICP Germany (CP0111 2011 to 2015, CP01113 bread from 2015), annual average 2025. Main: minimum wage; low: average gross hourly earnings 26.76 EUR.",
+          "note": "IW 2019 price carried forward with HICP, annual average 2022. Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 10.5225,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.04
+        },
+        {
+          "year": 2025,
+          "price": 4.2504,
+          "currency": "EUR per kg",
+          "hours": 0.33,
+          "low": 0.33,
+          "high": 0.33,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "wsi-mindestlohn"
+          ],
+          "note": "IW 2026 data price. Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 12.82,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.04
         },
         {
-          "year": 2026,
-          "price": 4.4299,
+          "year": 2025,
+          "price": 4.2504,
           "currency": "EUR per kg",
-          "hours": 0.32,
+          "hours": 0.17,
           "low": 0.17,
-          "high": 0.32,
-          "source": "iw2012",
+          "high": 0.17,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp",
-            "destatis-verdienst"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW 2011 price 2.64 EUR carried forward with HICP Germany (CP0111 2011 to 2015, CP01113 bread from 2015), price level December 2025, latest index available. Main: minimum wage; low: average gross hourly earnings 26.76 EUR.",
+          "note": "IW 2026 data price. Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
+        },
+        {
+          "year": 2026,
+          "price": 4.2783,
+          "currency": "EUR per kg",
+          "hours": 0.31,
+          "low": 0.31,
+          "high": 0.31,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "breg-mindestlohn"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Roggenbrot oder Mischbrot, 1 kg.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.04
+        },
+        {
+          "year": 2026,
+          "price": 4.2783,
+          "currency": "EUR per kg",
+          "hours": 0.17,
+          "low": 0.17,
+          "high": 0.17,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "iw2026"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Roggenbrot oder Mischbrot, 1 kg.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
         }
       ]
     },
@@ -483,6 +696,7 @@
           ],
           "note": "Leipzig market price 162 Pf per Pfund (0.467 kg), Elsas via Allen.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -501,6 +715,7 @@
           ],
           "note": "Leipzig market price 120 Pf per Pfund (0.467 kg), Elsas via Allen.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -520,6 +735,7 @@
           ],
           "note": "Domestic dairy butter, average Oct 1913 to Jul 1914; Frankfurt and Berlin 270 Pf, median of 17 cities 271, range 260 to 298.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3158,
           "wageCurrency": "Mark",
           "hoursPerDay": 9.5,
@@ -534,10 +750,12 @@
           "high": 2.52,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: Markenbutter 250 g x 4.",
+          "note": "IW 2012 table price. IW price per 250 g x 4.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 1.32,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
@@ -545,18 +763,20 @@
         },
         {
           "year": 1991,
-          "price": 4.24,
+          "price": 4.2335,
           "currency": "EUR per kg",
-          "hours": 0.4,
-          "low": 0.4,
-          "high": 0.4,
-          "source": "iw2012",
+          "hours": 0.41,
+          "low": 0.41,
+          "high": 0.41,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW: Markenbutter 250 g x 4.",
+          "note": "IW 2026 data price. IW price per 250 g x 4.",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
           "days": 0.05
@@ -570,71 +790,202 @@
           "high": 0.35,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: Markenbutter 250 g x 4.",
+          "note": "IW 2012 table price. IW price per 250 g x 4.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.04
         },
         {
-          "year": 2020,
-          "price": 7.3131,
+          "year": 2015,
+          "price": 4.7369,
+          "currency": "EUR per kg",
+          "hours": 0.56,
+          "low": 0.56,
+          "high": 0.56,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2019 price carried back with HICP (2015 = 100). IW price per 250 g x 4.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.07
+        },
+        {
+          "year": 2019,
+          "price": 7.1527,
           "currency": "EUR per kg",
           "hours": 0.78,
           "low": 0.78,
           "high": 0.78,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "bpb-mindestlohn"
           ],
-          "note": "IW 2011 price carried forward with HICP Germany (CP0115 to 2015, CP01151 butter from 2015), annual average 2020.",
+          "note": "IW 2026 data price. IW price per 250 g x 4.",
           "basis": "minimum-wage",
-          "wagePerHour": 9.35,
+          "line": "A",
+          "wagePerHour": 9.19,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.1
         },
         {
-          "year": 2025,
-          "price": 10.723,
+          "year": 2019,
+          "price": 7.1527,
           "currency": "EUR per kg",
-          "hours": 0.84,
-          "low": 0.4,
-          "high": 0.84,
-          "source": "iw2012",
+          "hours": 0.36,
+          "low": 0.36,
+          "high": 0.36,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW 2011 price carried forward with HICP Germany (CP0115 to 2015, CP01151 butter from 2015), annual average 2025.",
+          "note": "IW 2026 data price. IW price per 250 g x 4.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.04
+        },
+        {
+          "year": 2020,
+          "price": 6.6742,
+          "currency": "EUR per kg",
+          "hours": 0.71,
+          "low": 0.71,
+          "high": 0.71,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2020. IW price per 250 g x 4.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.35,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.09
+        },
+        {
+          "year": 2022,
+          "price": 9.7437,
+          "currency": "EUR per kg",
+          "hours": 0.93,
+          "low": 0.93,
+          "high": 0.93,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn",
+            "miloeg2022"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2022. IW price per 250 g x 4.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 10.5225,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.12
+        },
+        {
+          "year": 2025,
+          "price": 9.8187,
+          "currency": "EUR per kg",
+          "hours": 0.77,
+          "low": 0.77,
+          "high": 0.77,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "wsi-mindestlohn"
+          ],
+          "note": "IW 2026 data price. IW price per 250 g x 4.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 12.82,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.1
         },
         {
-          "year": 2026,
-          "price": 8.2525,
+          "year": 2025,
+          "price": 9.8187,
           "currency": "EUR per kg",
-          "hours": 0.59,
-          "low": 0.31,
-          "high": 0.59,
-          "source": "iw2012",
+          "hours": 0.38,
+          "low": 0.38,
+          "high": 0.38,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW 2011 price carried forward with HICP Germany (CP0115 to 2015, CP01151 butter from 2015), price level December 2025, after a sharp fall.",
+          "note": "IW 2026 data price. IW price per 250 g x 4.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.05
+        },
+        {
+          "year": 2026,
+          "price": 7.5565,
+          "currency": "EUR per kg",
+          "hours": 0.54,
+          "low": 0.54,
+          "high": 0.54,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "breg-mindestlohn"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). IW price per 250 g x 4.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.07
+        },
+        {
+          "year": 2026,
+          "price": 7.5565,
+          "currency": "EUR per kg",
+          "hours": 0.3,
+          "low": 0.3,
+          "high": 0.3,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "iw2026"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). IW price per 250 g x 4.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.04
         }
       ]
     },
@@ -656,6 +1007,7 @@
           ],
           "note": "Leipzig pork 34.2 Pf per Pfund (0.467 kg), Elsas via Allen.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -674,6 +1026,7 @@
           ],
           "note": "Leipzig pork 32 Pf per Pfund (0.467 kg), Elsas via Allen.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -693,6 +1046,7 @@
           ],
           "note": "Fresh pork, average Oct 1913 to Jul 1914, median of 17 cities 165 Pf (Frankfurt 186, Berlin 155), range 138 to 186.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3158,
           "wageCurrency": "Mark",
           "hoursPerDay": 9.5,
@@ -707,10 +1061,12 @@
           "high": 2.52,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: Schweinekotelett (pork chop), a better cut than the historical average pork.",
+          "note": "IW 2012 table price. Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 1.32,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
@@ -718,21 +1074,23 @@
         },
         {
           "year": 1991,
-          "price": 6.31,
+          "price": 6.3093,
           "currency": "EUR per kg",
-          "hours": 0.6,
-          "low": 0.6,
-          "high": 0.6,
-          "source": "iw2012",
+          "hours": 0.62,
+          "low": 0.62,
+          "high": 0.62,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW: Schweinekotelett (pork chop), a better cut than the historical average pork.",
+          "note": "IW 2026 data price. Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
-          "days": 0.07
+          "days": 0.08
         },
         {
           "year": 2011,
@@ -743,71 +1101,204 @@
           "high": 0.51,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: Schweinekotelett (pork chop), a better cut than the historical average pork.",
+          "note": "IW 2012 table price. Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.06
         },
         {
-          "year": 2020,
-          "price": 10.0297,
+          "year": 2015,
+          "price": 7.8759,
           "currency": "EUR per kg",
-          "hours": 1.07,
-          "low": 1.07,
-          "high": 1.07,
-          "source": "iw2012",
+          "hours": 0.93,
+          "low": 0.93,
+          "high": 0.93,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
           ],
-          "note": "IW 2011 pork chop price carried forward with HICP Germany (CP0112 to 2015, CP01122 pork from 2015), annual average 2020.",
+          "note": "IW 2019 price carried back with HICP (2015 = 100). Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.12
+        },
+        {
+          "year": 2019,
+          "price": 8.632,
+          "currency": "EUR per kg",
+          "hours": 0.94,
+          "low": 0.94,
+          "high": 0.94,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2026 data price. Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.19,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.12
+        },
+        {
+          "year": 2019,
+          "price": 8.632,
+          "currency": "EUR per kg",
+          "hours": 0.44,
+          "low": 0.44,
+          "high": 0.44,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "iw2026"
+          ],
+          "note": "IW 2026 data price. Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.06
+        },
+        {
+          "year": 2020,
+          "price": 9.4196,
+          "currency": "EUR per kg",
+          "hours": 1.01,
+          "low": 1.01,
+          "high": 1.01,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2020. Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 9.35,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.13
         },
         {
-          "year": 2025,
-          "price": 13.5518,
+          "year": 2022,
+          "price": 11.231,
           "currency": "EUR per kg",
-          "hours": 1.06,
-          "low": 0.51,
-          "high": 1.06,
-          "source": "iw2012",
+          "hours": 1.07,
+          "low": 1.07,
+          "high": 1.07,
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn",
+            "miloeg2022"
           ],
-          "note": "IW 2011 pork chop price carried forward with HICP Germany (CP0112 to 2015, CP01122 pork from 2015), annual average 2025.",
+          "note": "IW 2019 price carried forward with HICP, annual average 2022. Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "minimum-wage",
-          "wagePerHour": 12.82,
+          "line": "A",
+          "wagePerHour": 10.5225,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.13
         },
         {
-          "year": 2026,
-          "price": 13.8286,
+          "year": 2025,
+          "price": 12.7274,
           "currency": "EUR per kg",
           "hours": 0.99,
-          "low": 0.52,
+          "low": 0.99,
           "high": 0.99,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "wsi-mindestlohn"
           ],
-          "note": "IW 2011 pork chop price carried forward with HICP Germany (CP0112 to 2015, CP01122 pork from 2015), price level December 2025.",
+          "note": "IW 2019 price carried forward with HICP, annual average 2025 (IW gives no 2025 price). Pork chop or schnitzel, a better cut than the historical average pork.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 12.82,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.12
+        },
+        {
+          "year": 2025,
+          "price": 12.7274,
+          "currency": "EUR per kg",
+          "hours": 0.5,
+          "low": 0.5,
+          "high": 0.5,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "iw2026"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2025 (IW gives no 2025 price). Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.06
+        },
+        {
+          "year": 2026,
+          "price": 12.9873,
+          "currency": "EUR per kg",
+          "hours": 0.93,
+          "low": 0.93,
+          "high": 0.93,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "breg-mindestlohn"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.12
+        },
+        {
+          "year": 2026,
+          "price": 12.9873,
+          "currency": "EUR per kg",
+          "hours": 0.51,
+          "low": 0.51,
+          "high": 0.51,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "iw2026"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Pork chop or schnitzel, a better cut than the historical average pork.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.06
         }
       ]
     },
@@ -829,6 +1320,7 @@
           ],
           "note": "Leipzig beer 8 Pf per Kanne (1.204 l), Elsas via Allen. Local beer, probably weaker than today's.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -847,6 +1339,7 @@
           ],
           "note": "Leipzig beer 8 Pf per Kanne (1.204 l), Elsas via Allen. Local beer, probably weaker than today's.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -861,10 +1354,12 @@
           "high": 0.48,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: bottled beer 0.5 l x 2, shop price.",
+          "note": "IW 2012 table price. Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 1.32,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
@@ -872,18 +1367,20 @@
         },
         {
           "year": 1991,
-          "price": 1.04,
+          "price": 1.0328,
           "currency": "EUR per litre",
           "hours": 0.1,
           "low": 0.1,
           "high": 0.1,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012"
+            "iw2026",
+            "iw2026"
           ],
-          "note": "IW: bottled beer 0.5 l x 2, shop price.",
+          "note": "IW 2026 data price. Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
           "days": 0.01
@@ -897,71 +1394,202 @@
           "high": 0.09,
           "source": "iw2012",
           "sourceIds": [
+            "iw2012",
             "iw2012"
           ],
-          "note": "IW: bottled beer 0.5 l x 2, shop price.",
+          "note": "IW 2012 table price. Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.01
         },
         {
-          "year": 2020,
-          "price": 1.5549,
+          "year": 2015,
+          "price": 1.4692,
           "currency": "EUR per litre",
           "hours": 0.17,
           "low": 0.17,
           "high": 0.17,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
           ],
-          "note": "IW 2011 bottled beer price carried forward with HICP Germany beer (CP0213), annual average 2020. Shop price, not tavern.",
+          "note": "IW 2019 price carried back with HICP (2015 = 100). Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
+        },
+        {
+          "year": 2019,
+          "price": 1.5691,
+          "currency": "EUR per litre",
+          "hours": 0.17,
+          "low": 0.17,
+          "high": 0.17,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2026 data price. Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.19,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
+        },
+        {
+          "year": 2019,
+          "price": 1.5691,
+          "currency": "EUR per litre",
+          "hours": 0.08,
+          "low": 0.08,
+          "high": 0.08,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "iw2026"
+          ],
+          "note": "IW 2026 data price. Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.01
+        },
+        {
+          "year": 2020,
+          "price": 1.5545,
+          "currency": "EUR per litre",
+          "hours": 0.17,
+          "low": 0.17,
+          "high": 0.17,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2020. Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 9.35,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.02
         },
         {
+          "year": 2022,
+          "price": 1.6661,
+          "currency": "EUR per litre",
+          "hours": 0.16,
+          "low": 0.16,
+          "high": 0.16,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "bpb-mindestlohn",
+            "miloeg2022"
+          ],
+          "note": "IW 2019 price carried forward with HICP, annual average 2022. Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 10.5225,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.02
+        },
+        {
           "year": 2025,
-          "price": 1.9708,
+          "price": 1.9263,
           "currency": "EUR per litre",
           "hours": 0.15,
-          "low": 0.07,
+          "low": 0.15,
           "high": 0.15,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "wsi-mindestlohn"
           ],
-          "note": "IW 2011 bottled beer price carried forward with HICP Germany beer (CP0213), annual average 2025. Shop price, not tavern.",
+          "note": "IW 2026 data price. Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 12.82,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.02
         },
         {
+          "year": 2025,
+          "price": 1.9263,
+          "currency": "EUR per litre",
+          "hours": 0.08,
+          "low": 0.08,
+          "high": 0.08,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "iw2026"
+          ],
+          "note": "IW 2026 data price. Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.01
+        },
+        {
           "year": 2026,
-          "price": 1.9943,
+          "price": 1.9492,
           "currency": "EUR per litre",
           "hours": 0.14,
-          "low": 0.07,
+          "low": 0.14,
           "high": 0.14,
-          "source": "iw2012",
+          "source": "iw2026",
           "sourceIds": [
-            "iw2012",
-            "eurostat-hicp"
+            "iw2026",
+            "eurostat-hicp",
+            "breg-mindestlohn"
           ],
-          "note": "IW 2011 bottled beer price carried forward with HICP Germany beer (CP0213), price level December 2025. Shop price, not tavern.",
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Bottled beer, IW price per 0.5 l x 2, shop price.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.02
+        },
+        {
+          "year": 2026,
+          "price": 1.9492,
+          "currency": "EUR per litre",
+          "hours": 0.08,
+          "low": 0.08,
+          "high": 0.08,
+          "source": "iw2026",
+          "sourceIds": [
+            "iw2026",
+            "eurostat-hicp",
+            "iw2026"
+          ],
+          "note": "2025 price carried forward to the December 2025 HICP level (latest available). Bottled beer, IW price per 0.5 l x 2, shop price.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.01
         }
       ]
     },
@@ -974,16 +1602,18 @@
           "year": 1991,
           "price": 4.21,
           "currency": "EUR per Mass (1 l)",
-          "hours": 0.4,
-          "low": 0.4,
-          "high": 0.4,
+          "hours": 0.41,
+          "low": 0.41,
+          "high": 0.41,
           "source": "muenchen-wiesn-opendata",
           "sourceIds": [
-            "muenchen-wiesn-opendata"
+            "muenchen-wiesn-opendata",
+            "iw2026"
           ],
-          "note": "Average Mass price in the festival tents.",
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
           "days": 0.05
@@ -997,50 +1627,177 @@
           "high": 0.6,
           "source": "muenchen-wiesn-opendata",
           "sourceIds": [
-            "muenchen-wiesn-opendata"
+            "muenchen-wiesn-opendata",
+            "iw2012"
           ],
-          "note": "Average Mass price in the festival tents.",
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.07
         },
         {
+          "year": 2015,
+          "price": 10.27,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 1.21,
+          "low": 1.21,
+          "high": 1.21,
+          "source": "muenchen-wiesn-opendata",
+          "sourceIds": [
+            "muenchen-wiesn-opendata",
+            "bpb-mindestlohn"
+          ],
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.15
+        },
+        {
+          "year": 2019,
+          "price": 11.71,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 1.27,
+          "low": 1.27,
+          "high": 1.27,
+          "source": "muenchen-wiesn-opendata",
+          "sourceIds": [
+            "muenchen-wiesn-opendata",
+            "bpb-mindestlohn"
+          ],
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.19,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.16
+        },
+        {
+          "year": 2019,
+          "price": 11.71,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 0.6,
+          "low": 0.6,
+          "high": 0.6,
+          "source": "muenchen-wiesn-opendata",
+          "sourceIds": [
+            "muenchen-wiesn-opendata",
+            "iw2026"
+          ],
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.07
+        },
+        {
+          "year": 2022,
+          "price": 13.45,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 1.28,
+          "low": 1.28,
+          "high": 1.28,
+          "source": "muenchen-wiesn-opendata",
+          "sourceIds": [
+            "muenchen-wiesn-opendata",
+            "bpb-mindestlohn",
+            "miloeg2022"
+          ],
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 10.5225,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.16
+        },
+        {
           "year": 2025,
           "price": 15.33,
           "currency": "EUR per Mass (1 l)",
           "hours": 1.2,
-          "low": 0.57,
+          "low": 1.2,
           "high": 1.2,
           "source": "muenchen-wiesn-opendata",
           "sourceIds": [
-            "muenchen-wiesn-opendata"
+            "muenchen-wiesn-opendata",
+            "wsi-mindestlohn"
           ],
-          "note": "Average Mass price in the festival tents.",
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 12.82,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.15
         },
         {
+          "year": 2025,
+          "price": 15.33,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 0.6,
+          "low": 0.6,
+          "high": 0.6,
+          "source": "muenchen-wiesn-opendata",
+          "sourceIds": [
+            "muenchen-wiesn-opendata",
+            "iw2026"
+          ],
+          "note": "Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.07
+        },
+        {
           "year": 2026,
           "price": 15.35,
           "currency": "EUR per Mass (1 l)",
           "hours": 1.1,
-          "low": 0.55,
+          "low": 1.06,
           "high": 1.14,
           "source": "muenchen-wiesn-2026",
           "sourceIds": [
-            "muenchen-wiesn-2026"
+            "muenchen-wiesn-2026",
+            "breg-mindestlohn"
           ],
-          "note": "Midpoint of the 2026 range 14.80 to 15.90 EUR.",
+          "note": "Midpoint of the 2026 range 14.80 to 15.90 EUR. Average Mass price in the festival tents (no festival in 2020 and 2021).",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.14
+        },
+        {
+          "year": 2026,
+          "price": 15.35,
+          "currency": "EUR per Mass (1 l)",
+          "hours": 0.6,
+          "low": 0.58,
+          "high": 0.62,
+          "source": "muenchen-wiesn-2026",
+          "sourceIds": [
+            "muenchen-wiesn-2026",
+            "iw2026"
+          ],
+          "note": "Midpoint of the 2026 range 14.80 to 15.90 EUR. Average Mass price in the festival tents (no festival in 2020 and 2021).",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.07
         }
       ]
     },
@@ -1063,6 +1820,7 @@
           ],
           "note": "Gold/silver ratio 16.11 (Hamburg) x 31.1035 g. About 30.0 Prussian Taler.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -1082,6 +1840,7 @@
           ],
           "note": "Gold/silver ratio 15.62 (Hamburg) x 31.1035 g. About 29.1 Prussian Taler.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -1101,6 +1860,7 @@
           ],
           "note": "Gold/silver ratio 15.8 (London) x 31.1035 g Ag, 1 Mark = 5.568 g Ag (one third of a Taler).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.0863,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -1120,6 +1880,7 @@
           ],
           "note": "Gold/silver ratio 15.27 (London) x 31.1035 g Ag, 1 Mark = 5.568 g Ag (one third of a Taler).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.109,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -1139,6 +1900,7 @@
           ],
           "note": "Gold/silver ratio 15.37 (London) x 31.1035 g Ag, 1 Mark = 5.568 g Ag (one third of a Taler).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.1297,
           "wageCurrency": "Mark (1 Taler = 3 Mark)",
           "hoursPerDay": 12,
@@ -1158,6 +1920,7 @@
           ],
           "note": "Fixed by the gold standard: 1395 Mark per 500 g fine gold, so 1 ounce = 86.78 Mark (1873 to 1914).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.1553,
           "wageCurrency": "Mark",
           "hoursPerDay": 11.27,
@@ -1177,6 +1940,7 @@
           ],
           "note": "Farm labourer, Pomerania.",
           "basis": "farm",
+          "line": null,
           "wagePerHour": 0.083,
           "wageCurrency": "Mark (30 Silbergroschen = 1 Taler = 3 Mark)",
           "hoursPerDay": 11.27,
@@ -1196,6 +1960,7 @@
           ],
           "note": "Fixed by the gold standard: 1395 Mark per 500 g fine gold, so 1 ounce = 86.78 Mark (1873 to 1914).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.1919,
           "wageCurrency": "Mark",
           "hoursPerDay": 11.05,
@@ -1215,6 +1980,7 @@
           ],
           "note": "Fixed by the gold standard: 1395 Mark per 500 g fine gold, so 1 ounce = 86.78 Mark (1873 to 1914).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.2343,
           "wageCurrency": "Mark",
           "hoursPerDay": 10.67,
@@ -1234,6 +2000,7 @@
           ],
           "note": "Fixed by the gold standard: 1395 Mark per 500 g fine gold, so 1 ounce = 86.78 Mark (1873 to 1914).",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3158,
           "wageCurrency": "Mark",
           "hoursPerDay": 9.5,
@@ -1242,7 +2009,7 @@
         {
           "year": 1960,
           "price": 75.7612,
-          "currency": "EUR per troy ounce (DM converted)",
+          "currency": "EUR per troy ounce",
           "hours": 57.39,
           "low": 57.39,
           "high": 57.39,
@@ -1252,8 +2019,9 @@
             "bundesbank-dm",
             "iw2012"
           ],
-          "note": "London price 35.28 USD, official parity 4.20 DM per USD, converted at 1.95583 DM per EUR.",
+          "note": "London 35.28 USD x official parity 4.20 DM per USD, 1.95583 DM per EUR.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 1.32,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
@@ -1262,22 +2030,23 @@
         {
           "year": 1991,
           "price": 307.6205,
-          "currency": "EUR per troy ounce (DM converted)",
-          "hours": 29.3,
-          "low": 29.3,
-          "high": 29.3,
+          "currency": "EUR per troy ounce",
+          "hours": 30.13,
+          "low": 30.13,
+          "high": 30.13,
           "source": "measuringworth-gold",
           "sourceIds": [
             "measuringworth-gold",
             "bundesbank-dm",
-            "iw2012"
+            "iw2026"
           ],
-          "note": "London price 362.18 USD, 1.6612 DM per USD (Bundesbank annual average), converted at 1.95583 DM per EUR.",
+          "note": "London 362.18 USD x 1.6612 DM per USD (Bundesbank annual average), 1.95583 DM per EUR.",
           "basis": "average-net",
-          "wagePerHour": 10.5,
+          "line": "B",
+          "wagePerHour": 10.21,
           "wageCurrency": "EUR (DM converted)",
           "hoursPerDay": 8,
-          "days": 3.66
+          "days": 3.77
         },
         {
           "year": 2011,
@@ -1289,14 +2058,79 @@
           "source": "measuringworth-gold",
           "sourceIds": [
             "measuringworth-gold",
-            "ecb-exr"
+            "ecb-exr",
+            "iw2012"
           ],
           "note": "London annual average 1571.52 USD / ECB annual EUR/USD 1.3920.",
           "basis": "average-net",
+          "line": "B",
           "wagePerHour": 15.2,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 9.29
+        },
+        {
+          "year": 2015,
+          "price": 1045.5579,
+          "currency": "EUR per troy ounce",
+          "hours": 123.01,
+          "low": 123.01,
+          "high": 123.01,
+          "source": "measuringworth-gold",
+          "sourceIds": [
+            "measuringworth-gold",
+            "ecb-exr",
+            "bpb-mindestlohn"
+          ],
+          "note": "London annual average 1160.06 USD / ECB annual EUR/USD 1.1095.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 8.5,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 15.38
+        },
+        {
+          "year": 2019,
+          "price": 1244.6375,
+          "currency": "EUR per troy ounce",
+          "hours": 135.43,
+          "low": 135.43,
+          "high": 135.43,
+          "source": "measuringworth-gold",
+          "sourceIds": [
+            "measuringworth-gold",
+            "ecb-exr",
+            "bpb-mindestlohn"
+          ],
+          "note": "London annual average 1393.34 USD / ECB annual EUR/USD 1.1195.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 9.19,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 16.93
+        },
+        {
+          "year": 2019,
+          "price": 1244.6375,
+          "currency": "EUR per troy ounce",
+          "hours": 63.36,
+          "low": 63.36,
+          "high": 63.36,
+          "source": "measuringworth-gold",
+          "sourceIds": [
+            "measuringworth-gold",
+            "ecb-exr",
+            "iw2026"
+          ],
+          "note": "London annual average 1393.34 USD / ECB annual EUR/USD 1.1195.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 19.6425,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 7.92
         },
         {
           "year": 2020,
@@ -1308,51 +2142,120 @@
           "source": "measuringworth-gold",
           "sourceIds": [
             "measuringworth-gold",
-            "ecb-exr"
+            "ecb-exr",
+            "bpb-mindestlohn"
           ],
           "note": "London annual average 1771.54 USD / ECB annual EUR/USD 1.1422.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 9.35,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 20.73
         },
         {
+          "year": 2022,
+          "price": 1710.2724,
+          "currency": "EUR per troy ounce",
+          "hours": 162.53,
+          "low": 162.53,
+          "high": 162.53,
+          "source": "measuringworth-gold",
+          "sourceIds": [
+            "measuringworth-gold",
+            "ecb-exr",
+            "bpb-mindestlohn",
+            "miloeg2022"
+          ],
+          "note": "London annual average 1801.0 USD / ECB annual EUR/USD 1.0530.",
+          "basis": "minimum-wage",
+          "line": "A",
+          "wagePerHour": 10.5225,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 20.32
+        },
+        {
           "year": 2025,
           "price": 3050.9659,
           "currency": "EUR per troy ounce",
           "hours": 237.98,
-          "low": 114.01,
+          "low": 237.98,
           "high": 237.98,
           "source": "measuringworth-gold",
           "sourceIds": [
             "measuringworth-gold",
-            "ecb-exr"
+            "ecb-exr",
+            "wsi-mindestlohn"
           ],
           "note": "London annual average 3447.54 USD / ECB annual EUR/USD 1.1300.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 12.82,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 29.75
         },
         {
+          "year": 2025,
+          "price": 3050.9659,
+          "currency": "EUR per troy ounce",
+          "hours": 119.37,
+          "low": 119.37,
+          "high": 119.37,
+          "source": "measuringworth-gold",
+          "sourceIds": [
+            "measuringworth-gold",
+            "ecb-exr",
+            "iw2026"
+          ],
+          "note": "London annual average 3447.54 USD / ECB annual EUR/USD 1.1300.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 14.92
+        },
+        {
           "year": 2026,
           "price": 3400,
           "currency": "EUR per troy ounce",
           "hours": 244.6,
-          "low": 125.45,
+          "low": 241.51,
           "high": 252.45,
           "source": "gold-dec2026",
           "sourceIds": [
-            "gold-dec2026"
+            "gold-dec2026",
+            "breg-mindestlohn"
           ],
           "note": "Mid December 2026 spot about 3,357 to 3,438 EUR (LBMA PM 30 Oct 2026: 3,509 EUR); rounded 3,400. Not an annual average.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 30.57
+        },
+        {
+          "year": 2026,
+          "price": 3400,
+          "currency": "EUR per troy ounce",
+          "hours": 133.03,
+          "low": 131.35,
+          "high": 137.29,
+          "source": "gold-dec2026",
+          "sourceIds": [
+            "gold-dec2026",
+            "iw2026"
+          ],
+          "note": "Mid December 2026 spot about 3,357 to 3,438 EUR (LBMA PM 30 Oct 2026: 3,509 EUR); rounded 3,400. Not an annual average.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 16.63
         }
       ]
     },
@@ -1375,6 +2278,7 @@
           ],
           "note": "First edition, vol. 1 (1812), Reimer, Berlin: reported price 1 Taler 18 Groschen (1.75 Prussian Taler, 24 Groschen per Taler) per volume. Berlin price, Leipzig wage. Crane reports the price for vol. 2 as the same as vol. 1.",
           "basis": "unskilled",
+          "line": "A",
           "wagePerHour": 0.3417,
           "wageCurrency": "g Ag",
           "hoursPerDay": 12,
@@ -1385,19 +2289,42 @@
           "price": 19.9,
           "currency": "EUR",
           "hours": 1.43,
-          "low": 0.74,
+          "low": 0.72,
           "high": 3.59,
           "source": "book-liwi",
           "sourceIds": [
             "book-liwi",
-            "book-fk"
+            "book-fk",
+            "breg-mindestlohn"
           ],
-          "note": "Complete edition paperback (LIWI, 576 pages) 19.90 EUR. High: facsimile-type hardcover of the 1825 Kleine Ausgabe, 49.95 EUR; special edition of the same 9.95 EUR.",
+          "note": "Complete edition paperback (LIWI, 576 pages) 19.90 EUR. Low: special edition of the 1825 Kleine Ausgabe 9.95 EUR; high: its original edition 49.95 EUR.",
           "basis": "minimum-wage",
+          "line": "A",
           "wagePerHour": 13.9,
           "wageCurrency": "EUR",
           "hoursPerDay": 8,
           "days": 0.18
+        },
+        {
+          "year": 2026,
+          "price": 19.9,
+          "currency": "EUR",
+          "hours": 0.78,
+          "low": 0.39,
+          "high": 1.95,
+          "source": "book-liwi",
+          "sourceIds": [
+            "book-liwi",
+            "book-fk",
+            "iw2026"
+          ],
+          "note": "Complete edition paperback (LIWI, 576 pages) 19.90 EUR. Low: special edition of the 1825 Kleine Ausgabe 9.95 EUR; high: its original edition 49.95 EUR.",
+          "basis": "average-net",
+          "line": "B",
+          "wagePerHour": 25.5584,
+          "wageCurrency": "EUR",
+          "hoursPerDay": 8,
+          "days": 0.1
         }
       ]
     }
@@ -1494,6 +2421,18 @@
       "retrieved": "2026-12-31"
     },
     {
+      "id": "iw2026",
+      "title": "Institut der deutschen Wirtschaft Köln: Kaufkraft der Lohnminute 1991, 2019, 2025 (IW-Nachricht 27 March 2026, raw data; Nettolohn je Stunde 10.21, 19.64, 25.56 EUR)",
+      "url": "https://www.iwkoeln.de/fileadmin/user_upload/Presse/IW-Nachrichten/Rohdaten_IW-Nachricht_Kaufkraft_der_Lohnminute.xlsx",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "miloeg2022",
+      "title": "Mindestlohnerhöhungsgesetz (MiLoEG) of 28 June 2022, BGBl. I p. 969: 12.00 EUR/h from 1 October 2022",
+      "url": "https://www.buzer.de/gesetz/11256/v287996-2022-07-01.htm",
+      "retrieved": "2026-12-31"
+    },
+    {
       "id": "wsi-mindestlohn",
       "title": "WSI/IMK Policy Brief 88 (2025): minimum wage 12.82 EUR in January 2025",
       "url": "https://www.wsi.de/fpdf/HBS-009089/p_wsi_pb_88_2025.pdf",
@@ -1553,11 +2492,11 @@
       "Arbeitszeit = Preis / Stundenlohn; Stundenlohn = Tageslohn / Stunden pro Tag. Die Währungen kürzen sich heraus, eine Inflationsumrechnung ist nicht nötig.",
       "Arbeitstag: 12 Stunden vor 1870 (Spanne 11 bis 14), danach Wochenarbeitszeit von Arbeitern in Deutschland geteilt durch 6 Tage: 1870 67,6 Stunden, 1880 66,3, 1900 64, 1913 57 (Huberman und Minns 2007); heute 8 Stunden.",
       "Löhne sind Tageslöhne ungelernter städtischer Arbeiter: bis 1873 Leipziger Marktlöhne, ab 1885 der amtlich festgestellte ortsübliche Tagelohn in Kassel, eine Lohnuntergrenze ähnlich dem heutigen Mindestlohn. Sie sind brutto, doch für solche Arbeiter gab es im 19. Jahrhundert praktisch keine Lohnsteuer und keine Sozialabgaben.",
-      "1960, 1991 und 2011 rechnen mit dem durchschnittlichen Nettolohn je geleisteter Arbeitsstunde (IW Köln), weil es keinen Mindestlohn gab. 2020, 2025 und 2026 rechnen mit dem gesetzlichen Mindestlohn (brutto) als nächster Entsprechung zum ungelernten Tagelöhner; das untere Ende der Spanne nutzt den durchschnittlichen Bruttostundenverdienst (26,76 Euro, April 2025). Dieser Wechsel der Grundlage zeigt sich als Sprung.",
+      "Zwei Linien, nie vermischt (Feld line): A, niedrigster Lohn = Tageslohn ungelernter Arbeiter 1812 bis 1913 und gesetzlicher Mindestlohn brutto 2015 bis 2026 (2022 als zeitgewichteter Jahresdurchschnitt 10,52 Euro); B, Durchschnittsverdiener = durchschnittlicher Nettolohn je Arbeitsstunde (IW Köln) 1960 bis 2026. Die IW-Werte für 1960 und 2011 stammen aus der Tabelle von 2012, 1991, 2019 und 2025 aus den Daten von 2026; 2026 wiederholt den Wert von 2025, weil kein neuerer veröffentlicht ist.",
       "Vor 1873 werden Preise und Löhne in Gramm Feinsilber (Allen) oder in Mark umgerechnet, mit 1 Taler = 3 Mark = 16,704 g Silber, damit Quellen aus verschiedenen Staaten vergleichbar sind.",
       "Brotpreise vor 1913 sind nicht beobachtet, sondern aus Roggenpreisen mit veröffentlichten Brotgleichungen berechnet (Allen; Pfister 2010); die Spanne umfasst vier Gleichungen. Schüttgewicht Roggen 0,72 kg je Liter.",
       "1847 bis 1873 verbinden Münchner Großhandelspreise für Roggen mit Leipziger Löhnen; der Buchpreis 1812 stammt aus Berlin, der Lohn aus Leipzig.",
-      "Heutige Preise nach 2011 sind die IW-Referenzpreise von 2011, fortgeschrieben mit den Teilindizes des HVPI für Deutschland (Eurostat); 2026 nutzt den letzten verfügbaren Index (Dezember 2025).",
+      "Heutige Preise sind Erhebungspreise des IW Köln (1960, 1991, 2011, 2019, 2025); 2015, 2020 und 2022 sind der IW-Preis von 2019, fortgeschrieben mit dem Teilindex des HVPI für Deutschland (Eurostat), 2026 ist der Preis von 2025 auf dem Indexstand Dezember 2025 (letzter verfügbarer). Beide Linien nutzen im selben Jahr denselben Preis.",
       "Die Leipziger Lohnwerte für 1812 und 1820 sind in Allens Reihe fortgeschrieben und daher unsicher; die Spannen sind bewusst weit.",
       "Die Qualität unterscheidet sich: Brot, Bier und Fleisch sind heute andere Produkte; das Buch von 1812 war eine gelehrte Erstausgabe, heute vergleichen wir mit einer günstigen Gesamtausgabe."
     ],
@@ -1565,11 +2504,11 @@
       "Working time = price / hourly wage; hourly wage = day wage / hours per day. Currencies cancel out, so no inflation conversion is needed.",
       "Working day: 12 hours before 1870 (range 11 to 14), then weekly hours of German production workers / 6 days: 1870 67.6 h, 1880 66.3 h, 1900 64 h, 1913 57 h (Huberman and Minns 2007); 8 hours today.",
       "Wages are day wages of unskilled urban labourers: Leipzig market wages to 1873, from 1885 the official lowest customary day wage in Kassel (ortsüblicher Tagelohn), a floor comparable to the minimum wage of today. They are gross, but in the 19th century there was practically no income tax or social insurance deduction for such workers.",
-      "1960, 1991 and 2011 use the average net wage per hour worked (IW Köln), because there was no minimum wage. 2020, 2025 and 2026 use the gross statutory minimum wage as the closest modern equivalent of an unskilled day labourer; the low end of the range uses average gross hourly earnings (26.76 EUR, April 2025). This change of basis is visible as a step.",
+      "Two lines, never mixed (field line): A, lowest wage = unskilled day wage 1812 to 1913 and gross statutory minimum wage 2015 to 2026 (2022 as time-weighted annual average 10.52 EUR); B, average earner = average net wage per hour worked (IW Köln) 1960 to 2026. IW values for 1960 and 2011 come from its 2012 table, 1991, 2019 and 2025 from its 2026 data; 2026 repeats the 2025 value because no newer figure is published.",
       "Before 1873 prices and wages are converted to grams of fine silver (Allen) or to Mark at 1 Taler = 3 Mark = 16.704 g silver, so that sources from different states can be compared.",
       "Bread before 1913 is not observed but computed from rye prices with published bread equations (Allen; Pfister 2010); the range covers four alternative equations. Rye bulk density 0.72 kg per litre.",
       "1847 to 1873 combine Munich wholesale rye prices with Leipzig wages; 1812 book price is from Berlin, the wage from Leipzig.",
-      "Modern prices after 2011 are the IW 2011 reference prices carried forward with the Eurostat HICP sub-indices for Germany; 2026 uses the latest available index (December 2025).",
+      "Modern prices are IW Köln survey prices (1960, 1991, 2011, 2019, 2025); 2015, 2020 and 2022 are the IW 2019 price moved with the Eurostat HICP sub-index for Germany, 2026 is the 2025 price moved to the December 2025 index level (latest available). Both lines use the same price in a given year.",
       "Wage values for Leipzig 1812 and 1820 are carried forward in Allen's series and therefore uncertain; ranges are wide on purpose.",
       "Quality differs: bread, beer and meat today are not the same products; the 1812 book was a scholarly first edition, today's comparison is a cheap complete edition."
     ]

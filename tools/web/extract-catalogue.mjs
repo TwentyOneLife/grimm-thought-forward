@@ -250,6 +250,7 @@ if (zeitleiste) {
 }
 
 const allText = JSON.stringify({ families, concepts, tales, questions, ui, zeitleiste })
+for (const f of ['arbeitszeit.json', 'auswanderung.json']) if (existsSync(join(root, 'data', f))) need(!/[–—]/.test(readFileSync(join(root, 'data', f), 'utf8')), `data/${f}: em or en dash`)
 
 need(!/[–—]/.test(allText), 'em or en dash found in data')
 
@@ -287,6 +288,8 @@ if (!process.argv.includes('--check') && !problems.length) {
   write('books.json', books)
   write('ui.json', ui)
   if (zeitleiste) write('zeitleiste.json', zeitleiste)
+  // Then and now on the world page: working time (npm run arbeitszeit) and emigration, copied as they are
+  for (const f of ['arbeitszeit.json', 'auswanderung.json']) if (existsSync(join(root, 'data', f))) writeFileSync(join(OUT, f), readFileSync(join(root, 'data', f), 'utf8'))
   write('continuum.json', { source: continuum.source, scales: continuum.scales, pillars: continuum.pillars, stages: continuum.stages })
   console.log('wrote site/.vitepress/data')
 }
