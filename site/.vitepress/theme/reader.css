@@ -21,17 +21,19 @@ details.sg-sec > summary { list-style: none; display: flex; flex-wrap: wrap; ali
 details.sg-sec > summary::-webkit-details-marker { display: none; }
 details.sg-sec > summary::before { content: '▸'; color: var(--vp-c-text-2); transition: transform .15s; display: inline-block; }
 details.sg-sec[open] > summary::before { transform: rotate(90deg); }
-details.sg-sec > summary h2 { flex: 1 1 0; min-width: 0; display: inline; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.35rem; color: var(--vp-c-text-1); }
+details.sg-sec > summary :is(h2, h3) { flex: 1 1 0; min-width: 0; display: inline; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.35rem; color: var(--vp-c-text-1); }
 .sg-sec-note { flex-basis: 100%; font-size: 13px; font-weight: 400; color: var(--vp-c-text-3); padding-left: 22px; }
 .sg-about-sub { font-weight: 700; margin-bottom: 0 !important; }
 
 /* Two groups like the contents page of the print book: "For the children" (reading tips, questions) and "For adults".
    A band in the tale colour, the group label in small caps, the sections indented under it. */
 .sg-group { margin: 36px 0 24px; padding-top: 12px; border-top: 4px solid var(--tale, var(--vp-c-divider)); }
-.sg-group-title { font-size: .95rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--vp-c-text-1); margin: 0 !important; scroll-margin-top: 90px; }
+/* the group heading is a real h2 (outline, search); the sections inside are h3, a bit smaller than on top */
+.vp-doc h2.sg-group-title { font-size: 1.4rem; line-height: 1.3; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--vp-c-text-1); margin: 0 !important; padding: 0 !important; border: 0 !important; scroll-margin-top: 90px; }
+.sg-group details.sg-sec > summary h3 { font-size: 1.22rem; }
 .sg-group > .sg-sec-note { display: block; padding-left: 0; margin: 2px 0 10px !important; }
-.sg-group > details.sg-sec { margin-left: 22px; }
-@media (max-width: 560px) { .sg-group > details.sg-sec { margin-left: 8px; } details.sg-sec { padding: 4px 12px; } }
+.sg-group > details.sg-sec, .sg-group > .sg-reader, .sg-group > .sg-download { margin-left: 22px; }
+@media (max-width: 560px) { .vp-doc h2.sg-group-title { font-size: 1.2rem; } .sg-group > details.sg-sec, .sg-group > .sg-reader, .sg-group > .sg-download { margin-left: 8px; } details.sg-sec { padding: 4px 12px; } }
 /* the concepts of this tale: one line each */
 ul.sg-tale-concepts { list-style: none; padding-left: 0 !important; }
 ul.sg-tale-concepts li { margin: 6px 0 !important; }

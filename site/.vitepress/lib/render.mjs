@@ -155,11 +155,15 @@ function renderTale(tale, lang) {
   }
   // One collapsible section, the heading inside the summary so a closed section still shows its title. The anchor link
   // in the heading is what the site search splits pages at, so every section is its own search result.
-  const section = ({ title, id, fit = 'all', open = '', note = '', body, cls = '' }) => [
+  // level 2: on top of the page (about); level 3: inside one of the two groups below, so the outline shows it indented
+  // under its group, and the text's own ### headings move one level deeper (their ids stay the same).
+  const section = ({ title, id, fit = 'all', open = '', note = '', body, cls = '', level = 3 }) => [
     `<details class="sg-sec ${cls}" data-fit="${AGE_FIT[fit]}" data-age-open="${open}">`,
-    `<summary><h2 id="${id}" tabindex="-1">${ESC(title)} <a class="header-anchor" href="#${id}" aria-label="${ATTR(title)}">&#8203;</a></h2>${note ? `<span class="sg-sec-note">${ESC(note)}</span>` : ''}</summary>`,
-    '', body, '', '</details>',
+    `<summary><h${level} id="${id}" tabindex="-1">${ESC(title)} <a class="header-anchor" href="#${id}" aria-label="${ATTR(title)}">&#8203;</a></h${level}>${note ? `<span class="sg-sec-note">${ESC(note)}</span>` : ''}</summary>`,
+    '', level > 2 ? body.replace(/^(#{3,5}) /gm, '#$1 ') : body, '', '</details>',
   ].join('\n')
+  // Group heading ("For the children", "For adults"): a real h2 (outline, search, anchor link) with a note line under it
+  const groupHead = (id, title, note) => `<h2 id="${id}" class="sg-group-title" tabindex="-1">${ESC(title)} <a class="header-anchor" href="#${id}" aria-label="${ATTR(title)}">&#8203;</a></h2>\n<p class="sg-sec-note">${ESC(note)}</p>`
   const ids = lang === 'de'
     ? { about: 'über-diese-seite', kids: 'kinderfassung', guide: 'erklärt', q: 'fragen', kidsGroup: 'für-die-kinder', grown: 'für-erwachsene', concepts: 'begriffe', parents: 'für-eltern', world: 'zeitgeschichte', refs: 'referenzen', orig: 'original', hist: 'textgeschichte', interp: 'deutung', src: 'quellen' }
     : { about: 'about-this-page', kids: 'children', guide: 'explained', q: 'questions', kidsGroup: 'for-the-children', grown: 'for-adults', concepts: 'concepts', parents: 'for-parents', world: 'world', refs: 'references', orig: 'original', hist: 'history', interp: 'interpretation', src: 'sources' }
@@ -197,25 +201,24 @@ function renderTale(tale, lang) {
   ].filter(Boolean).join('\n\n')
   return [...head,
     // About: what the tale is about, how to use the page for the chosen age, the book. Starts closed for every age.
-    section({ title: t.aboutTitle, id: ids.about, cls: 'sg-about', body: [
+    section({ title: t.aboutTitle, id: ids.about, cls: 'sg-about', level: 2, body: [
       `<p class="sg-about-sub">${ESC(t.taleIntro)}</p>`, L.intro,
       `<div class="sg-howto">\n<p class="sg-howto-title">${ESC(t.howToTitle)}</p>\n${howTo}\n</div>`,
       `<p class="sg-about-sub">${ESC(t.taleBook)}</p>`, t.taleBookText,
     ].join('\n\n') }),
-    // Read me and the full-screen picture book, one tap away
-    '<StoryReader />',
-    download,
-    section({ title: t.taleChildren, id: ids.kids, open: 'klein kind', note: t.taleChildrenNote, body: kids, cls: 'sg-kids' }),
-    // Part for reading with the children: reading tips and the questions (the print book has the same two chapters).
-    // No data-fit on the group: every age sees it, the guide inside keeps its own (7 to 11 and 12+).
-    `<div class="sg-group sg-group-kids">\n<p class="sg-group-title" id="${ids.kidsGroup}">${ESC(t.groupKids)}</p>\n<p class="sg-sec-note">${ESC(t.groupKidsNote)}</p>\n\n${[
+    // Part for the children, every age sees it: Read me and the full-screen picture book, the colouring page, the
+    // children's version, then reading tips and the questions (the print book has the same two chapters)
+    `<div class="sg-group sg-group-kids">\n${groupHead(ids.kidsGroup, t.groupKids, t.groupKidsNote)}\n\n${[
+      '<StoryReader />',
+      download,
+      section({ title: t.taleChildren, id: ids.kids, open: 'klein kind', note: t.taleChildrenNote, body: kids, cls: 'sg-kids' }),
       section({ title: t.taleGuideTips, id: ids.guide, fit: 'all', body: read(...dir, lang, f.guide) }),
       section({ title: t.taleQuestions, id: ids.q, body: `${qLegend}\n\n${qBlock(questionsHtml(tale, lang))}` }),
-    ].join('\n\n')}\n\n</div>`,
+    ].filter(Boolean).join('\n\n')}\n\n</div>`,
     // Hint for children's ages: there is more, one tap shows everything
     `<div class="sg-more" data-fit="klein kind"><p>${ESC(t.moreForGrownups)}</p><p><a href="#${ids.grown}" data-set-age="gross" class="sg-more-btn">${ESC(t.showAll)}</a></p></div>`,
     // Everything for older readers and adults; hidden for children's ages
-    `<div class="sg-group sg-grownups" data-fit="${AGE_FIT.adults}">\n<p class="sg-group-title sg-grownups-title" id="${ids.grown}">${ESC(t.forGrownups)}</p>\n<p class="sg-sec-note">${ESC(t.forGrownupsNote)}</p>\n\n${grownups}\n\n</div>`,
+    `<div class="sg-group sg-grownups" data-fit="${AGE_FIT.adults}">\n${groupHead(ids.grown, t.forGrownups, t.forGrownupsNote)}\n\n${grownups}\n\n</div>`,
     '</div>',
   ].filter(Boolean).join('\n\n') + '\n'
 }

@@ -111,3 +111,79 @@ textgeschichte:
     Die Brüder Grimm haben Hänsel und Gretel zwischen 1812 und 1857 sieben Mal herausgegeben und dabei immer wieder verändert, vor allem Wilhelm Grimm. Wir haben alle sieben Fassungen von Wikisource geladen und gezählt, was sich ändert. Drei Schritte fallen auf: 1819 kommt die Ente hinzu, die die Kinder über das Wasser trägt. 1840 wird aus der leiblichen Mutter eine Stiefmutter. 1843 wächst der Text um rund ein Viertel, und erst jetzt nennt er die „Theuerung“ als Ursache der Not. Eine Spur der alten Fassung ist geblieben: Auch 1857 heißt die Stiefmutter an zwei Stellen noch „die Mutter“.
   en: >-
     The Brothers Grimm published Hansel and Gretel seven times between 1812 and 1857 and kept changing it, mostly Wilhelm Grimm. We loaded all seven German editions from Wikisource and counted what changes. Three steps stand out: in 1819 the duck appears that carries the children across the water. In 1840 the children's own mother becomes a stepmother. In 1843 the text grows by about a quarter, and only now does it name “Theuerung”, rising prices, as the cause of the hardship. One trace of the old version remains: even in 1857 the stepmother is still called “die Mutter”, the mother, in two places.
+# Print book only (tools/print/build-kdp-buch.mjs), per language: imprint source lines, the title of the original chapter,
+# what the book leaves out of the shared texts because another chapter already says it (kürzen, by anchor text), and
+# where the interpretation marks its concepts (begriffsmarken: phrase, concept). Layout rules stay in the builder.
+buch:
+  de:
+    quelleKinder: "Nacherzählung nach „Hänsel und Grethel“, Kinder- und Hausmärchen der Brüder Grimm, 7. Auflage 1857 (gemeinfrei). Historische Bilder: Liebig-Sammelbilder 1896 und Arthur Rackham 1920, gemeinfrei."
+    quelleErwachsene: "Originaltext: „Hänsel und Grethel“, Kinder- und Hausmärchen der Brüder Grimm, 7. Auflage 1857 (gemeinfrei). Historische Bilder: Liebig-Sammelbilder 1896 und Arthur Rackham 1920, gemeinfrei."
+    original: Hänsel und Grethel, Ausgabe 1857
+    originalIntro: Vollständiger Text der 7. Auflage, Rechtschreibung wie im Original. Mit allen harten Stellen, für ältere Leser und Erwachsene.
+    kürzen:
+      parentsHow: So ist dieses Buch gebaut
+      parentsDrop:
+        - Weiter auf der Webseite
+      guideFrom: Für alle, die vorlesen
+      guideDrop:
+        - Die schwierigen Stellen
+        - Die Maus
+      sourcesDrop:
+        - Warum nicht 1812?
+      sourcesEdit:
+        - - " Was wir für Kinder von 3 bis 8 geändert haben, steht oben bei den Änderungen."
+          - ""
+        - - " und liegen auf dieser Website selbst, damit dein Browser keine fremden Server aufruft."
+          - .
+      changesEdit:
+        - - "Änderungen in der Kinderfassung: "
+          - ""
+        - - " Die Originalfassung steht unverändert darunter."
+          - ""
+    begriffsmarken:
+      - - Inflation ist kein abstraktes Thema
+        - M3
+      - - Wertspeicher
+        - M5
+      - - Honeypot
+        - V5
+      - - Nicht vertrauen, nachprüfen</em>
+        - V1
+      - - Ich kann mir selbst helfen
+        - S1
+  en:
+    quelleKinder: "Retold from “Hänsel und Grethel”, Kinder- und Hausmärchen of the Brothers Grimm, 7th edition 1857 (public domain). Historical pictures: Liebig trade cards 1896 and Arthur Rackham 1920, public domain."
+    quelleErwachsene: "Original text: “Hänsel and Grethel” from Grimm’s Household Tales, translated by Margaret Hunt, 1884, after the 7th German edition of 1857 (public domain). Historical pictures: Liebig trade cards 1896 and Arthur Rackham 1920, public domain."
+    original: Hänsel and Grethel, translated by Margaret Hunt, 1884
+    originalIntro: The complete tale in Margaret Hunt’s English translation of 1884, made from the 7th German edition of 1857, as she wrote it. With all the hard passages, for older readers and adults.
+    kürzen:
+      parentsHow: How this book works
+      parentsDrop:
+        - More on the website
+      guideFrom: For everyone who reads aloud
+      guideDrop:
+        - The hard parts
+        - The mouse
+      sourcesDrop:
+        - Why not 1812?
+      sourcesEdit:
+        - - " What we changed for ages 3 to 8 is listed above."
+          - ""
+        - - " and are hosted on this website, so your browser does not contact other servers."
+          - .
+      changesEdit:
+        - - "Changes in the children's version: the"
+          - The
+        - - " The original version follows below, unchanged."
+          - ""
+    begriffsmarken:
+      - - Inflation is not an abstract topic
+        - M3
+      - - store of value
+        - M5
+      - - honeypot
+        - V5
+      - - Don’t trust, verify</em>
+        - V1
+      - - I can help myself
+        - S1
