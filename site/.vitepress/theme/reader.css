@@ -25,10 +25,16 @@ details.sg-sec > summary h2 { flex: 1 1 0; min-width: 0; display: inline; margin
 .sg-sec-note { flex-basis: 100%; font-size: 13px; font-weight: 400; color: var(--vp-c-text-3); padding-left: 22px; }
 .sg-about-sub { font-weight: 700; margin-bottom: 0 !important; }
 
-/* The part for older readers and adults: its own heading band in the tale colour */
-.sg-grownups { margin: 36px 0 24px; padding-top: 14px; border-top: 4px solid var(--tale, var(--vp-c-divider)); }
-.sg-grownups-title { font-size: 1.3rem; font-weight: 700; color: var(--vp-c-text-1); margin: 0 !important; scroll-margin-top: 90px; }
-.sg-grownups > .sg-sec-note { padding-left: 0; margin-top: 2px !important; }
+/* Two groups like the contents page of the print book: "For the children" (reading tips, questions) and "For adults".
+   A band in the tale colour, the group label in small caps, the sections indented under it. */
+.sg-group { margin: 36px 0 24px; padding-top: 12px; border-top: 4px solid var(--tale, var(--vp-c-divider)); }
+.sg-group-title { font-size: .95rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--vp-c-text-1); margin: 0 !important; scroll-margin-top: 90px; }
+.sg-group > .sg-sec-note { display: block; padding-left: 0; margin: 2px 0 10px !important; }
+.sg-group > details.sg-sec { margin-left: 22px; }
+@media (max-width: 560px) { .sg-group > details.sg-sec { margin-left: 8px; } details.sg-sec { padding: 4px 12px; } }
+/* the concepts of this tale: one line each */
+ul.sg-tale-concepts { list-style: none; padding-left: 0 !important; }
+ul.sg-tale-concepts li { margin: 6px 0 !important; }
 
 /* Hint for children's ages that there is more, with one button that switches to 12+ */
 .sg-more { border: 2px dashed var(--tale, var(--vp-c-divider)); border-radius: 12px; padding: 6px 18px; margin: 28px 0; }

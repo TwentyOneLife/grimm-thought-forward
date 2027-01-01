@@ -112,12 +112,20 @@ de:
   fitKids: 3 bis 11
   fitAll: alle Alter
   fitAdults: ab 12
-  forGrownups: Für Ältere und Erwachsene
-  forGrownupsNote: Das Original mit allen grausamen Stellen, die Deutung, die Zeit der Grimms, wie sich das Märchen verändert hat, und alle Quellen.
+  forGrownups: Für Erwachsene
+  forGrownupsNote: Für Eltern, das Original mit allen grausamen Stellen, die Begriffe, die Deutung, die Zeit der Grimms, die Quellen und wie sich das Märchen verändert hat.
+  groupKids: Für die Kinder
+  groupKidsNote: "Vorlesen und miteinander reden: Tipps, Fragen und Antworten."
+  taleGuideTips: Tipps zum Vorlesen
+  taleQuestions: Fragen zum Gespräch
+  qLegend: "Farbe am Rand: das Alter, für das die Frage gedacht ist."
+  taleConcepts: Die Begriffe dieses Märchens
+  taleConceptsIntro: Jedes Märchen der Reihe ist mit Begriffen verknüpft, über die es sich zu sprechen lohnt. Das sind die Begriffe von {title}. Jeder hat eine eigene Seite, erklärt für Erwachsene und für Kinder, mit allen Märchen, die ihn tragen.
+  taleConceptsAll: Alle Begriffe
   howToTitle: So nutzen Sie diese Seite
-  howToKlein: Sie haben 3 bis 6 gewählt. Lesen Sie die **Kinderfassung** gemeinsam, oder drücken Sie **Lies mir vor** und hören Sie zusammen zu. Im **Bilderbuch im Vollbild** füllt jedes Bild den Bildschirm. Danach passen die **Fragen zum Gespräch** für dieses Alter. Mehr zeigt die Seite, wenn Sie oben ein höheres Alter wählen.
-  howToKind: Du bist zwischen 7 und 11? Lies die **Kinderfassung** selbst, oder drück **Lies mir vor**. Mit **Bilderbuch im Vollbild** wird jedes Bild groß. **Für Kinder erklärt** sagt in einfachen Worten, worum es geht, und die **Fragen zum Gespräch** besprichst du am besten mit jemandem, der mitredet. Denk erst selbst nach, bevor du die Antwort liest.
-  howToGross: "Sie sehen alles. Oben die Kinderfassung und die Fragen für jedes Alter, darunter der Teil **für Ältere und Erwachsene**: das **Original von 1857** mit allen grausamen Stellen und den alten Bildern, die **Deutung**, **das Märchen in seiner Zeit**, **wie sich das Märchen verändert hat** und alle **Quellen**. Wenn Sie einem Kind vorlesen, wählen Sie oben sein Alter, dann zeigt die Seite nur, was dazu passt."
+  howToKlein: Sie haben 3 bis 6 gewählt. Lesen Sie die **Kinderfassung** gemeinsam, oder drücken Sie **Lies mir vor** und hören Sie zusammen zu. Im **Bilderbuch im Vollbild** füllt jedes Bild den Bildschirm. Die **Tipps zum Vorlesen** helfen Ihnen bei den schweren Stellen, danach passen die **Fragen zum Gespräch** für dieses Alter. Mehr zeigt die Seite, wenn Sie oben ein höheres Alter wählen.
+  howToKind: Du bist zwischen 7 und 11? Lies die **Kinderfassung** selbst, oder drück **Lies mir vor**. Mit **Bilderbuch im Vollbild** wird jedes Bild groß. **Tipps zum Vorlesen** sagen in einfachen Worten, worum es geht, und die **Fragen zum Gespräch** besprichst du am besten mit jemandem, der mitredet. Denk erst selbst nach, bevor du die Antwort liest.
+  howToGross: "Sie sehen alles. Oben die Kinderfassung, darunter **für die Kinder** die Tipps zum Vorlesen und die Fragen für jedes Alter, dann der Teil **für Erwachsene**: **für Eltern**, das **Original von 1857** mit allen grausamen Stellen und den alten Bildern, **die Begriffe**, die **Deutung**, **das Märchen in seiner Zeit**, die **Quellen**, **wie sich das Märchen verändert hat** und alle **Referenzen**. Wenn Sie einem Kind vorlesen, wählen Sie oben sein Alter, dann zeigt die Seite nur, was dazu passt."
   readMe: Lies mir vor
   readPause: Pause
   readContinue: Weiterlesen
@@ -187,7 +195,7 @@ de:
   colouringNote: Das ganze Märchen in einem Bild, zum Ausmalen. Querformat, passt auf A4 und Letter.
   colouringDownload: Malbild zum Ausdrucken (PDF)
   showAll: Alles zeigen (ab 12)
-  moreForGrownups: "Für Ältere und Erwachsene gibt es hier noch mehr: das Original, die Deutung, die Zeit der Grimms und alle Quellen."
+  moreForGrownups: "Für Erwachsene gibt es hier noch mehr: Hinweise für Eltern, das Original, die Begriffe, die Deutung, die Zeit der Grimms und alle Quellen."
   worldTales: Märchen mit eigenem Kapitel zu ihrer Zeit
   worldMore: "Mehr dazu: Die Welt der Brüder Grimm"
   worldDescription: "Kriege, Kleinstaaten mit eigenen Münzen, Hungerjahre und Revolution: die Zeit, in der die Brüder Grimm ihre Märchen sammelten, von 1806 bis 1857, mit geprüften Quellen."
@@ -330,12 +338,20 @@ en:
   fitKids: 3 to 11
   fitAll: all ages
   fitAdults: 12+
-  forGrownups: For older readers and adults
-  forGrownupsNote: "The original with all its cruel parts, the interpretation, the Grimms' time, how the tale changed, and all sources."
+  forGrownups: For adults
+  forGrownupsNote: "For parents, the original with all its cruel parts, the concepts, the interpretation, the Grimms' time, the sources and how the tale changed."
+  groupKids: For the children
+  groupKidsNote: "Reading aloud and talking together: tips, questions and answers."
+  taleGuideTips: Tips for reading aloud
+  taleQuestions: Questions for conversation
+  qLegend: "Colour at the edge: the age a question is meant for."
+  taleConcepts: The concepts of this tale
+  taleConceptsIntro: Every tale in the series is linked to concepts worth talking about. These are the concepts of {title}. Each has its own page, explained for adults and for children, with all the tales that carry it.
+  taleConceptsAll: All concepts
   howToTitle: How to use this page
-  howToKlein: "You chose 3 to 6. Read the **children's version** together, or press **Read me** and listen together. **Picture book, full screen** fills the screen with each picture. Then the **Questions to talk about** for this age are waiting. Choose an older age at the top to see more."
-  howToKind: "Are you between 7 and 11? Read the **children's version** yourself, or press **Read me**. **Picture book, full screen** makes every picture big. **Explained for children** says in simple words what the story is about, and the **Questions to talk about** are best with someone who joins in. Think for yourself before you read our answer."
-  howToGross: "You see everything. At the top the children's version and the questions for every age, below them the part **for older readers and adults**: **the original** with all its cruel parts and the old pictures, the **interpretation**, **the tale in its time**, **how the tale changed** and all **sources**. If you are reading to a child, choose the child's age at the top and the page shows only what fits."
+  howToKlein: "You chose 3 to 6. Read the **children's version** together, or press **Read me** and listen together. **Picture book, full screen** fills the screen with each picture. The **Tips for reading aloud** help you with the hard parts, then the **Questions for conversation** for this age are waiting. Choose an older age at the top to see more."
+  howToKind: "Are you between 7 and 11? Read the **children's version** yourself, or press **Read me**. **Picture book, full screen** makes every picture big. **Tips for reading aloud** say in simple words what the story is about, and the **Questions for conversation** are best with someone who joins in. Think for yourself before you read our answer."
+  howToGross: "You see everything. At the top the children's version, below it **for the children** the tips for reading aloud and the questions for every age, then the part **for adults**: **for parents**, **the original** with all its cruel parts and the old pictures, **the concepts**, the **interpretation**, **the tale in its time**, the **sources**, **how the tale changed** and all **references**. If you are reading to a child, choose the child's age at the top and the page shows only what fits."
   readMe: Read me
   readPause: Pause
   readContinue: Continue
@@ -405,7 +421,7 @@ en:
   colouringNote: The whole tale in one picture, to colour in. Landscape, fits A4 and Letter.
   colouringDownload: Colouring page to print (PDF)
   showAll: Show everything (12+)
-  moreForGrownups: "There is more here for older readers and adults: the original, the interpretation, the Grimms' time and all sources."
+  moreForGrownups: "There is more here for adults: notes for parents, the original, the concepts, the interpretation, the Grimms' time and all sources."
   worldTales: Tales with their own chapter on their time
   worldMore: "Read more: The World of the Brothers Grimm"
   worldDescription: "Wars, small states with their own coins, years of hunger and revolution: the time in which the Brothers Grimm collected their tales, from 1806 to 1857, with checked sources."

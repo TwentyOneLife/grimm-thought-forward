@@ -6,8 +6,9 @@ band: 1
 isbn: { de: "9798158995033", en: "9798159341655" }
 # Series name (decided 2026-12-30), per language; KDP needs one series per language
 reihe: { de: "Grimms Märchen - Weitergedacht", en: "Grimm's Tales - Thought Forward" }
-# Title vignette: strip cut from this spread (the pebble path in the moonlight)
-titelbild: { doppelseite: 6, ausschnitt: 50% 78% }
+# Title vignette: strip cut from this spread (the pebble path in the moonlight). ausschnitt = x y width height in the
+# 1600 x 800 drawing, inside the drawn frame, width:height = 5.4:2.2 (the box on the title pages), whole children from hair to shoes.
+titelbild: { doppelseite: 6, ausschnitt: 398 235 1151 469 }
 concepts: [ M3, M5, V5, V1, S1 ]
 cover: /bilder/khm-15/kinder/ds09.svg
 fokus:

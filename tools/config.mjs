@@ -13,3 +13,12 @@ export const REPO = 'grimm-thought-forward'
 export const BASE = `/${REPO}/`
 export const SITE = `https://twentyonelife.github.io${BASE}`
 export const REPO_URL = `https://github.com/TwentyOneLife/${REPO}`
+
+// Build folder of one book: <band>-khm-<tale>-<title in the root language>, for example
+// 01-khm-15-hansel-and-gretel, so build/ sorts by series number with 20+ books.
+// meta = tales/khm-<N>/meta.yaml. The tale source folder stays tales/khm-<N>/.
+export const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+export const bookDir = (meta) => {
+  if (meta.band == null) throw new Error(`tale ${meta.tale}: no band (series number) in meta.yaml`)
+  return `${String(meta.band).padStart(2, '0')}-khm-${meta.tale}-${slugify(meta[ROOT].title)}`
+}

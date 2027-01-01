@@ -161,8 +161,10 @@ function renderTale(tale, lang) {
     '', body, '', '</details>',
   ].join('\n')
   const ids = lang === 'de'
-    ? { about: 'über-diese-seite', kids: 'kinderfassung', guide: 'erklärt', q: 'fragen', grown: 'für-erwachsene', parents: 'für-eltern', world: 'zeitgeschichte', refs: 'referenzen', orig: 'original', hist: 'textgeschichte', interp: 'deutung', src: 'quellen' }
-    : { about: 'about-this-page', kids: 'children', guide: 'explained', q: 'questions', grown: 'for-adults', parents: 'for-parents', world: 'world', refs: 'references', orig: 'original', hist: 'history', interp: 'interpretation', src: 'sources' }
+    ? { about: 'über-diese-seite', kids: 'kinderfassung', guide: 'erklärt', q: 'fragen', kidsGroup: 'für-die-kinder', grown: 'für-erwachsene', concepts: 'begriffe', parents: 'für-eltern', world: 'zeitgeschichte', refs: 'referenzen', orig: 'original', hist: 'textgeschichte', interp: 'deutung', src: 'quellen' }
+    : { about: 'about-this-page', kids: 'children', guide: 'explained', q: 'questions', kidsGroup: 'for-the-children', grown: 'for-adults', concepts: 'concepts', parents: 'for-parents', world: 'world', refs: 'references', orig: 'original', hist: 'history', interp: 'interpretation', src: 'sources' }
+  // Legend for the coloured left edge of the question cards (custom.css .sg-q.age-*), all three ages
+  const qLegend = `<p class="sg-q-legend">${ESC(t.qLegend)} ${['klein', 'kind', 'gross'].map((a) => `<span class="sg-q-key age-${a}"><span class="sw"></span>${ESC(t[`age${cap(a)}`])}</span>`).join(' ')}</p>`
   const howTo = ['klein', 'kind', 'gross'].map((a) => `<div class="sg-howto-age" data-for="${a}">\n\n${t[`howTo${cap(a)}`]}\n\n</div>`).join('\n')
   // References of the tale-specific history (tales/<id>/references.yaml)
   const refsFile = join(root, 'tales', book.folder, 'references.yaml')
@@ -173,13 +175,24 @@ function renderTale(tale, lang) {
   const download = existsSync(join(root, 'site', 'public', malbild)) ? `<div class="sg-download" data-fit="${AGE_FIT.all}">\n\n[${t.colouringDownload}](${malbild}){target="_blank" download=""}\n\n<span>${ESC(t.colouringNote)}</span>\n\n</div>` : ''
   // The tale in its time: the shared summary and a link to the full page, then what belongs to this tale only
   const worldBody = [worldSummary(lang), `[${t.worldMore} →](${P}/world) · [${t.thenNowTitle}: ${t.thenNowLinkText} →](${P}/world#${lang === 'de' ? 'damals-und-heute' : 'then-and-now'})`, has(f.world) ? cite(read(...dir, lang, f.world)) : ''].filter(Boolean).join('\n\n')
+  // The concepts of this tale: one line each (name and the children's sentence), linking to the concept pages
+  const conceptList = tale.concepts.map((id) => concepts.find((c) => c.id === id)).filter(Boolean)
+  const conceptsBody = [
+    `<p>${ESC(t.taleConceptsIntro.replace('{title}', L.title))}</p>`,
+    `<ul class="sg-tale-concepts">${conceptList.map((c) => `<li><Concept id="${c.id}" label="id" /> <a href="${P}/concepts/${c.slug}"><strong>${ESC(c[lang].name)}</strong></a>. <em>${ESC(c[lang].child)}</em></li>`).join('')}</ul>`,
+    `[${t.taleConceptsAll} →](${P}/concepts/)`,
+  ].join('\n\n')
+  // Part for adults (same grouping as the print book's part for grown-ups): for parents, the original, the concepts,
+  // the interpretation, the tale in its time (short: the shared teaser links to the world page, plus this tale's own part),
+  // sources, how the tale changed, references
   const grownups = [
     has(f.parents) ? section({ title: t.taleParents, id: ids.parents, fit: 'adults', body: read(...dir, lang, f.parents) }) : '',
     section({ title: t.taleOriginal, id: ids.orig, fit: 'adults', note: t.taleOriginalNote, body: out.join('\n\n'), cls: 'sg-orig' }),
+    conceptList.length ? section({ title: t.taleConcepts, id: ids.concepts, fit: 'adults', body: conceptsBody }) : '',
     section({ title: t.taleInterpretation, id: ids.interp, fit: 'adults', body: read(...dir, lang, f.interpretation) }),
     section({ title: t.taleWorld, id: ids.world, fit: 'adults', body: worldBody }),
-    book.history ? section({ title: t.taleHistory, id: ids.hist, fit: 'adults', body: `${book.textgeschichte[lang].trim()}\n\n<TextHistory tale="${tale.id}" />` }) : '',
     section({ title: t.taleSources, id: ids.src, fit: 'adults', body: `${book.quellen[lang].trim()}\n\n**${t.taleChanges}.** ${book[lang].changes.trim()}` }),
+    book.history ? section({ title: t.taleHistory, id: ids.hist, fit: 'adults', body: `${book.textgeschichte[lang].trim()}\n\n<TextHistory tale="${tale.id}" />` }) : '',
     refList ? section({ title: t.taleReferences, id: ids.refs, fit: 'adults', body: refList }) : '',
   ].filter(Boolean).join('\n\n')
   return [...head,
@@ -193,12 +206,16 @@ function renderTale(tale, lang) {
     '<StoryReader />',
     download,
     section({ title: t.taleChildren, id: ids.kids, open: 'klein kind', note: t.taleChildrenNote, body: kids, cls: 'sg-kids' }),
-    section({ title: t.taleGuide, id: ids.guide, fit: 'older', body: read(...dir, lang, f.guide) }),
-    section({ title: t.questionsFor, id: ids.q, body: qBlock(questionsHtml(tale, lang)) }),
+    // Part for reading with the children: reading tips and the questions (the print book has the same two chapters).
+    // No data-fit on the group: every age sees it, the guide inside keeps its own (7 to 11 and 12+).
+    `<div class="sg-group sg-group-kids">\n<p class="sg-group-title" id="${ids.kidsGroup}">${ESC(t.groupKids)}</p>\n<p class="sg-sec-note">${ESC(t.groupKidsNote)}</p>\n\n${[
+      section({ title: t.taleGuideTips, id: ids.guide, fit: 'all', body: read(...dir, lang, f.guide) }),
+      section({ title: t.taleQuestions, id: ids.q, body: `${qLegend}\n\n${qBlock(questionsHtml(tale, lang))}` }),
+    ].join('\n\n')}\n\n</div>`,
     // Hint for children's ages: there is more, one tap shows everything
     `<div class="sg-more" data-fit="klein kind"><p>${ESC(t.moreForGrownups)}</p><p><a href="#${ids.grown}" data-set-age="gross" class="sg-more-btn">${ESC(t.showAll)}</a></p></div>`,
     // Everything for older readers and adults; hidden for children's ages
-    `<div class="sg-grownups" data-fit="${AGE_FIT.adults}">\n<p class="sg-grownups-title" id="${ids.grown}">${ESC(t.forGrownups)}</p>\n<p class="sg-sec-note">${ESC(t.forGrownupsNote)}</p>\n\n${grownups}\n\n</div>`,
+    `<div class="sg-group sg-grownups" data-fit="${AGE_FIT.adults}">\n<p class="sg-group-title sg-grownups-title" id="${ids.grown}">${ESC(t.forGrownups)}</p>\n<p class="sg-sec-note">${ESC(t.forGrownupsNote)}</p>\n\n${grownups}\n\n</div>`,
     '</div>',
   ].filter(Boolean).join('\n\n') + '\n'
 }
