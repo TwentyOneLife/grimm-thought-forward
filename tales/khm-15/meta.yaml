@@ -111,7 +111,7 @@ textgeschichte:
     Die Brüder Grimm haben Hänsel und Gretel zwischen 1812 und 1857 sieben Mal herausgegeben und dabei immer wieder verändert, vor allem Wilhelm Grimm. Wir haben alle sieben Fassungen von Wikisource geladen und gezählt, was sich ändert. Drei Schritte fallen auf: 1819 kommt die Ente hinzu, die die Kinder über das Wasser trägt. 1840 wird aus der leiblichen Mutter eine Stiefmutter. 1843 wächst der Text um rund ein Viertel, und erst jetzt nennt er die „Theuerung“ als Ursache der Not. Eine Spur der alten Fassung ist geblieben: Auch 1857 heißt die Stiefmutter an zwei Stellen noch „die Mutter“.
   en: >-
     The Brothers Grimm published Hansel and Gretel seven times between 1812 and 1857 and kept changing it, mostly Wilhelm Grimm. We loaded all seven German editions from Wikisource and counted what changes. Three steps stand out: in 1819 the duck appears that carries the children across the water. In 1840 the children's own mother becomes a stepmother. In 1843 the text grows by about a quarter, and only now does it name “Theuerung”, rising prices, as the cause of the hardship. One trace of the old version remains: even in 1857 the stepmother is still called “die Mutter”, the mother, in two places.
-# Print book only (tools/print/build-kdp-buch.mjs), per language: imprint source lines, the title of the original chapter,
+# Print book only (read by the book builder), per language: imprint source lines, the title of the original chapter,
 # what the book leaves out of the shared texts because another chapter already says it (kürzen, by anchor text), and
 # where the interpretation marks its concepts (begriffsmarken: phrase, concept). Layout rules stay in the builder.
 buch:
