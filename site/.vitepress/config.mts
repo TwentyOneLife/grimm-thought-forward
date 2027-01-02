@@ -88,6 +88,10 @@ export default defineConfig({
   srcExclude: ['**/README.md'],
   head: [
     ['meta', { name: 'robots', content: 'index,follow' }],
+    // Favicon: the author's monogram in Bitcoin orange (tools/art/build-favicon.mjs)
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${BASE}favicon.svg` }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: `${BASE}favicon-32.png` }],
+    ['link', { rel: 'apple-touch-icon', href: `${BASE}apple-touch-icon.png` }],
     // Apply the chosen reader age before the first paint, so adult sections never flash for children (see theme/age.ts).
     ['script', {}, "try{var a=new URLSearchParams(location.search).get('age')||localStorage.getItem('sg-age');document.documentElement.dataset.age=/^(klein|kind|gross)$/.test(a)?a:'kind'}catch(e){document.documentElement.dataset.age='kind'}"],
   ],
